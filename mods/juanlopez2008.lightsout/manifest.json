@@ -8,12 +8,12 @@
   ],
   "rights": {
     "translation": {
-      "status": "permission_requested",
-      "license": null,
-      "evidence": null,
-      "attribution": null,
+      "status": "confirmed",
+      "license": "Author permission for an independent text-only Workshop translation",
+      "evidence": "https://github.com/NathanIkola/LightsOut/pull/9#issuecomment-6722083405",
+      "attribution": "LightsOut by juanlopez2008 (NathanIkola). Independent Russian wording by Antyhc with OpenAI Codex assistance.",
       "request_url": "https://github.com/NathanIkola/LightsOut/pull/9#issuecomment-6710826028",
-      "permission_received": false
+      "permission_received": true
     },
     "icon": {
       "status": "unknown",
@@ -37,11 +37,20 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "translation_coordination_and_permission_requested",
-    "pr_url": null,
+    "status": "open",
+    "pr_url": "https://github.com/NathanIkola/LightsOut/pull/21",
     "contact_url": "https://github.com/NathanIkola/LightsOut/pull/9#issuecomment-6710826028",
-    "contact_status": "awaiting_response",
-    "response_evidence": "community/author-actions-2026-11-07.json"
+    "contact_status": "author_replied",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "head_sha": "a5b5ee01f3729844f6f9dcc8d678b6547df0190b",
+    "target_kind": "original_mod",
+    "native_xml_submitted": true,
+    "entries_submitted": 21,
+    "submitted_at": "2026-12-02T12:34:46.090163+00:00",
+    "checked_at": "2026-12-02",
+    "fresh_game_test_claimed": false,
+    "original_native_accepted": false,
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json"
   },
   "original": {
     "author": "juanlopez2008",

@@ -361,6 +361,144 @@ class ProjectTests(unittest.TestCase):
         (self.ru / "Main.xml").write_text("<LanguageData><Greeting>Привет!</Greeting></LanguageData>", encoding="utf-8")
         self.assertIn("placeholder_mismatch:Keyed|Greeting", rw.validate_payload(self.folder, self.mod, True)[0])
 
+    def literal_prefix_fixture(self, source="[Recommended] Hello, {0}!", translated="[Рекомендуется] Привет, {0}!", with_texts=False):
+        document = rw.ET.Element("LanguageData")
+        rw.ET.SubElement(document, "Greeting").text = translated
+        (self.ru / "Main.xml").write_text(rw.ET.tostring(document, encoding="unicode"), encoding="utf-8")
+        texts = {"Keyed|Greeting": source}
+        snapshot = {"strings": rw.hashes(texts), "signatures": rw.signatures(texts)}
+        if with_texts:
+            snapshot["texts"] = texts
+        rw.write_json(self.folder / "source.snapshot.json", snapshot)
+        entry = {"key": "Keyed|Greeting", "source_hash": rw.hashes(texts)["Keyed|Greeting"],
+                 "source_prefix": "[Recommended]", "translated_prefix": "[Рекомендуется]"}
+        proof = {"schema": 1, "package_id": "author.mod", "review_type": "literal_ui_prefix", "entries": [dict(entry,
+            source_text=source, literal_ui_prefix_confirmed=True, reviewer="OpenAI Codex",
+            review_reason="Reviewed source uses a visible recommendation label before the tooltip body.", game_ui_inspected=False)]}
+        evidence = self.folder / "literal-prefix-review.json"
+        rw.write_json(evidence, proof)
+        self.mod["literal_ui_prefix_exceptions"] = {"evidence": evidence.name,
+            "evidence_sha256": rw.hashlib.sha256(evidence.read_bytes()).hexdigest(), "entries": [entry]}
+        self.mod["qa"]["payload_sha256"] = rw.payload_digest(self.payload)
+        self.mod["qa"]["source_snapshot_sha256"] = rw.hashlib.sha256((self.folder / "source.snapshot.json").read_bytes()).hexdigest()
+        self.save()
+        return evidence
+
+    def test_reviewed_literal_prefix_stages_without_changing_payload_or_signatures(self):
+        self.literal_prefix_fixture()
+        before_payload = rw.file_hashes(self.payload)
+        before_source = (self.folder / "source.snapshot.json").read_bytes()
+        declaration = self.mod.pop("literal_ui_prefix_exceptions")
+        self.assertIn("placeholder_mismatch:Keyed|Greeting", rw.validate_payload(self.folder, self.mod, True)[0])
+        self.mod["literal_ui_prefix_exceptions"] = declaration
+        self.save()
+        self.assertEqual(rw.validate_payload(self.folder, self.mod, True)[0], [])
+        destination = rw.stage(self.root, "author.mod", self.root / "dist")
+        self.assertEqual(rw.file_hashes(destination), before_payload)
+        self.assertEqual((self.folder / "source.snapshot.json").read_bytes(), before_source)
+        signature = rw.read_json(self.folder / "source.snapshot.json")["signatures"]["Keyed|Greeting"]
+        self.assertEqual(signature["tokens"], ["[Recommended]", "{0}"])
+
+    def test_reviewed_literal_prefix_also_checks_private_original_texts(self):
+        self.literal_prefix_fixture(with_texts=True)
+        self.assertEqual(rw.validate_payload(self.folder, self.mod, True)[0], [])
+
+    def test_literal_prefix_never_hides_real_placeholder_damage(self):
+        for with_texts in (False, True):
+            with self.subTest(with_texts=with_texts):
+                self.literal_prefix_fixture(source="[Recommended] Hello, [PAWN_name], {0}!",
+                    translated="[Рекомендуется] Привет, [PAWN_name], {1}!", with_texts=with_texts)
+                self.assertIn("placeholder_mismatch:Keyed|Greeting", rw.validate_payload(self.folder, self.mod, True)[0])
+
+    def test_literal_prefix_never_hides_format_tag_or_balance_damage(self):
+        for translated, finding in (("[Рекомендуется] <color=blue>Привет, {0}!</color>", "format_tag_mismatch"),
+                                    ("[Рекомендуется] <color=red>Привет, {0}!", "format_tags_unbalanced")):
+            with self.subTest(finding=finding):
+                self.literal_prefix_fixture(source="[Recommended] <color=red>Hello, {0}!</color>", translated=translated, with_texts=True)
+                errors = rw.validate_payload(self.folder, self.mod, True)[0]
+                self.assertIn(finding + ":Keyed|Greeting", errors)
+                self.assertNotIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_must_be_hash_bound(self):
+        evidence = self.literal_prefix_fixture()
+        proof = rw.read_json(evidence)
+        proof["entries"][0]["review_reason"] += " Changed after review."
+        rw.write_json(evidence, proof)
+        errors = rw.validate_payload(self.folder, self.mod, True)[0]
+        self.assertIn("literal_ui_prefix_evidence_missing_changed_or_unbound", errors)
+        self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_cannot_escape_mod_directory(self):
+        self.literal_prefix_fixture()
+        self.mod["literal_ui_prefix_exceptions"]["evidence"] = "../literal-prefix-review.json"
+        errors = rw.validate_payload(self.folder, self.mod, True)[0]
+        self.assertIn("literal_ui_prefix_evidence_invalid", errors)
+        self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_rejects_changed_source_or_other_key(self):
+        for change in ("source", "key"):
+            with self.subTest(change=change):
+                evidence = self.literal_prefix_fixture()
+                proof = rw.read_json(evidence)
+                if change == "source":
+                    proof["entries"][0]["source_text"] = "[Recommended] Different source, {0}!"
+                else:
+                    proof["entries"][0]["key"] = "Keyed|Different"
+                    self.mod["literal_ui_prefix_exceptions"]["entries"][0]["key"] = "Keyed|Different"
+                rw.write_json(evidence, proof)
+                self.mod["literal_ui_prefix_exceptions"]["evidence_sha256"] = rw.hashlib.sha256(evidence.read_bytes()).hexdigest()
+                errors = rw.validate_payload(self.folder, self.mod, True)[0]
+                self.assertIn("literal_ui_prefix_evidence_missing_changed_or_unbound", errors)
+                self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_does_not_accept_modified_source_signatures(self):
+        self.literal_prefix_fixture()
+        path = self.folder / "source.snapshot.json"
+        snapshot = rw.read_json(path)
+        snapshot["signatures"]["Keyed|Greeting"]["tokens"] = []
+        rw.write_json(path, snapshot)
+        errors = rw.validate_payload(self.folder, self.mod, True)[0]
+        self.assertIn("literal_ui_prefix_evidence_missing_changed_or_unbound", errors)
+        self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_rejects_misplaced_or_repeated_translation_prefix(self):
+        for translated in ("Привет, [Рекомендуется] {0}!", "[Рекомендуется] Привет, {0}! [Рекомендуется]"):
+            with self.subTest(translated=translated):
+                self.literal_prefix_fixture(translated=translated)
+                errors = rw.validate_payload(self.folder, self.mod, True)[0]
+                self.assertIn("literal_ui_prefix_evidence_missing_changed_or_unbound", errors)
+                self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_rejects_repeated_source_literal(self):
+        self.literal_prefix_fixture(source="[Recommended] Hello, {0}! [Recommended]")
+        errors = rw.validate_payload(self.folder, self.mod, True)[0]
+        self.assertIn("literal_ui_prefix_evidence_missing_changed_or_unbound", errors)
+        self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_cannot_turn_grammar_variables_into_labels(self):
+        evidence = self.literal_prefix_fixture(source="[PAWN_name] Hello, {0}!")
+        proof = rw.read_json(evidence)
+        proof["entries"][0]["source_prefix"] = "[PAWN_name]"
+        self.mod["literal_ui_prefix_exceptions"]["entries"][0]["source_prefix"] = "[PAWN_name]"
+        rw.write_json(evidence, proof)
+        self.mod["literal_ui_prefix_exceptions"]["evidence_sha256"] = rw.hashlib.sha256(evidence.read_bytes()).hexdigest()
+        errors = rw.validate_payload(self.folder, self.mod, True)[0]
+        self.assertIn("literal_ui_prefix_evidence_missing_changed_or_unbound", errors)
+        self.assertIn("placeholder_mismatch:Keyed|Greeting", errors)
+
+    def test_literal_prefix_review_cannot_cover_unreviewed_keys(self):
+        self.literal_prefix_fixture()
+        (self.ru / "Other.xml").write_text("<LanguageData><Other>[Рекомендуется] Другое, {1}!</Other></LanguageData>", encoding="utf-8")
+        path = self.folder / "source.snapshot.json"
+        snapshot = rw.read_json(path)
+        texts = {"Keyed|Other": "[Recommended] Other, {0}!"}
+        snapshot["strings"].update(rw.hashes(texts))
+        snapshot["signatures"].update(rw.signatures(texts))
+        rw.write_json(path, snapshot)
+        errors = rw.validate_payload(self.folder, self.mod, True)[0]
+        self.assertIn("placeholder_mismatch:Keyed|Other", errors)
+        self.assertNotIn("placeholder_mismatch:Keyed|Greeting", errors)
+
     def test_formatting_damage_detected(self):
         self.assertEqual(rw.compare_tokens("<color=red>{0}</color>", "<color=blue>{0}</color>"), ["format_tag_mismatch"])
 

@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-02T13:47:46.549639+00:00",
+  "published_original_id": "3559292908",
+  "steam_content_handle": "5608663736040251368",
+  "steam_source_updated_unix": 1794030130,
+  "public_steam_revision_matches_installed_manifest": true,
+  "english_key_hashes_matched": 54,
+  "source_keys_total": 54,
+  "payload_file_hashes_matched": 5,
+  "payload_sha256": "dcd9ea64951c5f3e26259f2b28c7e03678beb04c2b7d10ba52f151497c8cf0af",
+  "automated_source_and_xml_checks": true,
+  "fresh_game_run": false,
+  "historical_game_evidence": "game-test-evidence.json",
+  "scope": "Reviewed the original English and released Russian XML, the five package file hashes and the published revision. The isolated November 8 game test remains dated to that run."
+}

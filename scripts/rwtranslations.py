@@ -329,6 +329,89 @@ def extract_payload_language(folder, manifest, conditional_roots=None):
     return rows, sorted(set(errors))
 
 
+def reviewed_literal_ui_prefixes(folder, manifest, snapshot, rows):
+    """Bind a reviewed literal prefix to one exact source and translation key.
+
+    Bracketed UI labels can resemble grammar tokens. An exception never changes
+    their stored source signature: a hashed review supplies the original text,
+    and only its single leading literal may be excluded from token comparison.
+    """
+    declared = manifest.get("literal_ui_prefix_exceptions")
+    if declared is None:
+        return {}, []
+    if (not isinstance(declared, dict)
+            or set(declared) != {"evidence", "evidence_sha256", "entries"}
+            or not isinstance(declared.get("entries"), list) or not declared["entries"]):
+        return {}, ["literal_ui_prefix_exceptions_invalid"]
+    evidence, digest = declared.get("evidence"), declared.get("evidence_sha256")
+    if (not isinstance(evidence, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*\.json", evidence)
+            or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+        return {}, ["literal_ui_prefix_evidence_invalid"]
+    try:
+        path = within(Path(folder) / evidence, folder)
+        data = path.read_bytes()
+        if len(data) > 256 * 1024 or hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError("Review evidence changed or exceeded its bound")
+        proof = json.loads(data.decode("utf-8-sig"))
+        if (not isinstance(proof, dict) or proof.get("schema") != 1
+                or proof.get("package_id") != manifest.get("package_id")
+                or proof.get("review_type") != "literal_ui_prefix"
+                or not isinstance(proof.get("entries"), list)):
+            raise ValueError("Review does not identify this package and literal-prefix scope")
+        fields = {"key", "source_hash", "source_prefix", "translated_prefix"}
+        reviewed, normalized = {}, {}
+        for item in proof["entries"]:
+            if not isinstance(item, dict) or not isinstance(item.get("key"), str) or item["key"] in reviewed:
+                raise ValueError("Duplicate or malformed reviewed key")
+            reviewed[item["key"]] = item
+        for item in declared["entries"]:
+            if (not isinstance(item, dict) or set(item) != fields
+                    or not all(isinstance(item.get(field), str) for field in fields)
+                    or item["key"] in normalized):
+                raise ValueError("Duplicate or malformed declared key")
+            normalized[item["key"]] = item
+        if set(reviewed) != set(normalized):
+            raise ValueError("Reviewed and declared keys differ")
+        source_hashes = snapshot.get("strings", {})
+        source_texts = snapshot.get("texts", {})
+        source_signatures = snapshot.get("signatures", signatures(source_texts))
+        result = {}
+        for key, item in normalized.items():
+            review = reviewed[key]
+            if any(review.get(field) != item[field] for field in fields):
+                raise ValueError("Review and declared binding differ")
+            source_prefix, translated_prefix = item["source_prefix"], item["translated_prefix"]
+            # Exclude grammar-variable punctuation such as underscores and colons.
+            # The Russian prefix is plain bracketed text, never a token or tag.
+            if (not re.fullmatch(r"\[[A-Za-z][A-Za-z ]{0,78}\]", source_prefix)
+                    or TOKEN.fullmatch(source_prefix) is None
+                    or not re.fullmatch(r"\[[^\[\]\r\n<>{}\\%]+\]", translated_prefix)
+                    or not re.search(r"[\u0400-\u04ff]", translated_prefix)
+                    or TOKEN.findall(translated_prefix) or TAG.findall(translated_prefix)):
+                raise ValueError("Only plain English/Russian bracketed literal prefixes are supported")
+            source_text = review.get("source_text")
+            if (review.get("literal_ui_prefix_confirmed") is not True
+                    or not isinstance(review.get("reviewer"), str) or not review["reviewer"].strip()
+                    or not isinstance(review.get("review_reason"), str) or not review["review_reason"].strip()
+                    or not isinstance(source_text, str) or not source_text.startswith(source_prefix)
+                    or source_text.count(source_prefix) != 1 or key not in rows
+                    or not re.fullmatch(r"[0-9a-f]{64}", item["source_hash"])
+                    or hashlib.sha256(source_text.encode("utf-8")).hexdigest() != item["source_hash"]
+                    or source_hashes.get(key) != item["source_hash"]
+                    or key in source_texts and source_texts[key] != source_text):
+                raise ValueError("Review is not bound to the exact source and one leading literal")
+            expected = signatures({key: source_text})[key]
+            if source_signatures.get(key) != expected:
+                raise ValueError("Review must retain every original source token and tag")
+            if not rows[key].startswith(translated_prefix) or rows[key].count(translated_prefix) != 1:
+                raise ValueError("Translation must contain exactly one reviewed leading prefix")
+            result[key] = (source_prefix, translated_prefix)
+        return result, []
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        # Never let invalid review metadata disable the ordinary token checks.
+        return {}, ["literal_ui_prefix_evidence_missing_changed_or_unbound"]
+
+
 def validate_payload(folder, manifest, release=False):
     folder = Path(folder)
     errors, warnings = [], []
@@ -410,14 +493,28 @@ def validate_payload(folder, manifest, release=False):
         # Public hash-only snapshots are deliberately insufficient to claim that check.
         texts = snapshot.get("texts", {})
         source_signatures = snapshot.get("signatures", signatures(texts))
+        literal_prefixes, prefix_errors = reviewed_literal_ui_prefixes(folder, manifest, snapshot, rows)
+        errors.extend(prefix_errors)
         for key in rows.keys() & texts.keys():
-            errors.extend(f"{kind}:{key}" for kind in compare_tokens(texts[key], rows[key]))
+            findings = compare_tokens(texts[key], rows[key])
+            if key in literal_prefixes:
+                source_prefix, translated_prefix = literal_prefixes[key]
+                if Counter(TOKEN.findall(texts[key][len(source_prefix):])) == Counter(TOKEN.findall(rows[key][len(translated_prefix):])):
+                    findings = [kind for kind in findings if kind != "placeholder_mismatch"]
+            errors.extend(f"{kind}:{key}" for kind in findings)
         for key, value in rows.items():
             signature = source_signatures.get(key)
             if key not in source_hashes or not signature or signature.get("source_hash") != source_hashes[key]:
                 (errors if release else warnings).append(f"source_signature_missing_or_unbound:{key}")
                 continue
-            if sorted(TOKEN.findall(value)) != signature.get("tokens"):
+            expected_tokens = signature.get("tokens")
+            token_value = value
+            if key in literal_prefixes:
+                source_prefix, translated_prefix = literal_prefixes[key]
+                expected_tokens = list(expected_tokens)
+                expected_tokens.remove(source_prefix)
+                token_value = value[len(translated_prefix):]
+            if sorted(TOKEN.findall(token_value)) != expected_tokens:
                 errors.append(f"placeholder_mismatch:{key}")
             if sorted(TAG.findall(value)) != signature.get("tags"):
                 errors.append(f"format_tag_mismatch:{key}")
@@ -427,6 +524,8 @@ def validate_payload(folder, manifest, release=False):
                 errors.append(f"empty_translation:{key}")
     else:
         warnings.append("source_snapshot_missing")
+        if manifest.get("literal_ui_prefix_exceptions") is not None:
+            errors.append("literal_ui_prefix_source_snapshot_missing")
     if release:
         if not confirmed_rights(manifest, "translation"):
             errors.append("translation_rights_unconfirmed")

@@ -24,7 +24,11 @@
       "original_workshop_integration_verified": true,
       "review_reported_by_contributor": "https://github.com/merthsoft/designator-shapes/pull/15#issuecomment-6572082725",
       "artwork_reply_url": "https://github.com/merthsoft/designator-shapes/pull/15#issuecomment-6562621425",
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-02T09:12:06Z",
+      "merged": true
     },
     {
       "package_id": "unon.noburnmetal",
@@ -44,14 +48,19 @@
         "independent_human_proofreading": false
       },
       "merged_at": "2026-10-29T19:36:32Z",
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-10-29T19:36:32Z",
+      "merged": true,
+      "merge_commit": "0f1423173edfa007c0f85a03336b7e628f48c391"
     },
     {
       "package_id": "seohyeon.yart",
       "channel": "github_pull_request",
       "url": "https://github.com/csh1668/YetAnotherResearchTree/pull/6",
       "date": "2026-10-28",
-      "status": "awaiting_response",
+      "status": "accepted",
       "ai_disclosed": true,
       "fresh_game_test_claimed": true,
       "head_sha": "79d41e0f5f1356d122141050bed1d90035ab90e7",
@@ -63,7 +72,13 @@
         "gameplay_tested": false,
         "independent_human_proofreading": false
       },
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-09T09:50:07Z",
+      "merged": true,
+      "merged_at": "2026-11-09T09:50:07Z",
+      "merge_commit": "9025cb40e41356d88e8ad619e4c1ea062770f14f"
     },
     {
       "package_id": "regrowth.botr.core",
@@ -74,7 +89,7 @@
       "status": "accepted_into_community_translation",
       "ai_disclosed": true,
       "fresh_game_test_claimed": true,
-      "head_sha": "256ce8f6cc06c909bf24be1f73ad8b505a8f1b34",
+      "head_sha": "95a43b772322e8e1410014a6503a86d657088a3d",
       "original_native_accepted": false,
       "game_test": {
         "version": "1.7.4990 rev1069",
@@ -85,7 +100,12 @@
         "independent_human_proofreading": false
       },
       "merged_at": "2026-10-28T15:26:12Z",
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-10-28T15:26:12Z",
+      "merged": true,
+      "merge_commit": "00d88eb3815e3a2c001f9b8fea698fbfc1ab61b5"
     },
     {
       "package_id": "aoba.exosuit.framework",
@@ -154,17 +174,23 @@
       "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
       "date": "2026-10-30",
       "target_kind": "community_translation",
-      "status": "awaiting_response",
+      "status": "accepted_into_community_translation",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
-      "head_sha": "c2a348f7e7cbf66c09f677469738e6e3349721e0",
+      "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
       "scope": "16own strings across VEF9,Gravship3,Events2,Landmarks2;7XMLfiles. Existing translations/format/license preserved; AI disclosed; static-only QA, no fresh game/human claim.",
       "related_package_ids": [
         "vanillaexpanded.gravship",
         "vanillaexpanded.vee",
         "vanillaexpanded.vexploratione"
       ],
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-08T06:20:23Z",
+      "merged": true,
+      "merged_at": "2026-11-08T06:20:23Z",
+      "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc"
     },
     {
       "package_id": "adaptive.storage.framework",
@@ -172,12 +198,18 @@
       "target_kind": "original_mod",
       "url": "https://github.com/bbradson/Adaptive-Storage-Framework/pull/41",
       "date": "2026-10-30",
-      "status": "awaiting_response",
+      "status": "closed_unmerged",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "head_sha": "4d8c34b6362f3a436c73ac942d985195b5435fa5",
       "scope": "42native current XMLentries (41Russian+retainedVanilla),2files; static source/semantic QA only, no1.7support or freshgame or independenthuman claim. MIT; no third-partyRussian copied.",
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-22T13:13:54Z",
+      "merged": false,
+      "merged_at": null,
+      "merge_commit": null
     },
     {
       "package_id": "ilyvion.loadingprogress",
@@ -193,7 +225,11 @@
       "scope": "Link to the existing 399-entry Russian Workshop pack in the author's README list of standalone translations.",
       "merged_at": "2026-11-05T06:39:55Z",
       "merge_commit": "7232b7fa83e42fd891a106ff001a3015aad1a545",
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-05T06:39:55Z",
+      "merged": true
     },
     {
       "package_id": "dubwise.dubsbadhygiene",
@@ -240,14 +276,16 @@
       "channel": "github_pull_request",
       "url": "https://github.com/Ilarion33/BulkLoadForTransporters/pull/1",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "open",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "1ae9fd59ff1f3d705f12a83cd827cd7a65970f8e",
       "entries_submitted": 52,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json"
     },
     {
       "package_id": "m00nl1ght.mappreview",
@@ -262,7 +300,13 @@
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "1049cd4ea02546a7af3eab3e13ee8784a8af20ed",
       "entries_submitted": 71,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-07T12:02:15Z",
+      "merged": false,
+      "merged_at": null,
+      "merge_commit": null
     },
     {
       "package_id": "memegoddess.smartmedicine",
@@ -270,14 +314,20 @@
       "channel": "github_pull_request",
       "url": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "closed_unmerged",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "6cefa204c32dfc7e6b5c53bdc5ead93b1c238f8c",
       "entries_submitted": 7,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-22T14:25:55Z",
+      "merged": false,
+      "merged_at": null,
+      "merge_commit": null
     },
     {
       "package_id": "redmattis.bettergeneinheritance",
@@ -329,7 +379,7 @@
       "channel": "github_pull_request",
       "url": "https://github.com/realloon/CustomizeWeapon/pull/10",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "open",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": true,
@@ -347,7 +397,9 @@
         "independent_human_proofreading": false,
         "evidence_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/blob/main/mods/vortex.customizeweapon/game-test-evidence.json"
       },
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json"
     },
     {
       "package_id": "wvc.sergkart.biotech.moremechanoidsworkmodes",
@@ -362,7 +414,13 @@
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "dd820d445b9beb2307555bd9628f6b19bc1d26ab",
       "entries_submitted": 21,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-06T19:26:53Z",
+      "merged": true,
+      "merged_at": "2026-11-06T19:26:53Z",
+      "merge_commit": "d8fc61b6a8070e9b52ee17c1e55a866b11149c2b"
     },
     {
       "package_id": "adamas.hospital",
@@ -370,7 +428,7 @@
       "channel": "github_pull_request",
       "url": "https://github.com/tomvd/Hospital/pull/66",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "accepted",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": true,
@@ -387,7 +445,13 @@
         "scope": "Actual isolated startup and physical value readback. No patient-dialog layout, colony gameplay or independent human proofreading claim.",
         "gameplay_tested": false
       },
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-18T16:54:15Z",
+      "merged": true,
+      "merged_at": "2026-11-18T16:54:15Z",
+      "merge_commit": "fe0cd5c6684152a6455cb5d74500f6e04aad58d5"
     },
     {
       "package_id": "fuu.bloodanimations",
@@ -395,14 +459,16 @@
       "channel": "github_pull_request",
       "url": "https://github.com/tenguin/Rimworld_BloodAnimations/pull/3",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "open",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "2a3aef9365e8fdc29eae4e7e30f00c1fd523c541",
       "entries_submitted": 2,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json"
     },
     {
       "package_id": "orion.hospitality",
@@ -422,14 +488,16 @@
       "channel": "github_pull_request",
       "url": "https://github.com/15adhami/XmlExtensions/pull/26",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "open",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "250e6c59793dcc092d31fa4e1271e5ba816681c4",
       "entries_submitted": 24,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json"
     },
     {
       "package_id": "mehni.pickupandhaul",
@@ -437,14 +505,20 @@
       "channel": "github_pull_request",
       "url": "https://github.com/Mehni/PickUpAndHaul/pull/72",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "accepted",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "674fad7aeed3df99c9312eccd8e32a6a405b8d50",
       "entries_submitted": 8,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-29T13:26:45Z",
+      "merged": true,
+      "merged_at": "2026-11-29T13:26:45Z",
+      "merge_commit": "63b21c54d2c88b341c0c100b85a62350cf8b2f7e"
     },
     {
       "package_id": "smashphil.vehicleframework",
@@ -464,14 +538,20 @@
       "channel": "github_pull_request",
       "url": "https://github.com/Zeracronius/DynamicTradeInterface/pull/79",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "accepted",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "1be2bab4e573295a4830ee7f296046c2e9263ae7",
       "entries_submitted": 98,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-14T19:01:49Z",
+      "merged": true,
+      "merged_at": "2026-11-14T19:01:49Z",
+      "merge_commit": "32afa000b35be155fa267605ae75d492d33d4b18"
     },
     {
       "package_id": "aoba.framework",
@@ -533,14 +613,20 @@
       "channel": "github_pull_request",
       "url": "https://github.com/emipa606/ShowMeYourHands/pull/12",
       "date": "2026-11-06",
-      "status": "awaiting_response",
+      "status": "accepted",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
       "receipt_evidence": "community/outreach-2026-11-06.json",
       "head_sha": "45edd53382397aa5cdd02b0ea984911979c21ee9",
       "entries_submitted": 3,
-      "response_evidence": "community/author-status-2026-11-07.json"
+      "response_evidence": "community/author-status-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-26T19:17:25Z",
+      "merged": true,
+      "merged_at": "2026-11-26T19:17:25Z",
+      "merge_commit": "f3c0a97fb88eba51424e10feac6a8aaff1b2c6c8"
     },
     {
       "package_id": "wvc.sergkart.biotech.moremechanoidsworkmodes",
@@ -548,11 +634,18 @@
       "url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/9",
       "channel": "github_pull_request",
       "date": "2026-11-07",
-      "status": "awaiting_response",
+      "status": "accepted",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
-      "receipt_evidence": "community/author-actions-2026-11-07.json"
+      "receipt_evidence": "community/author-actions-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "head_sha": "772a66e2863430974efbf8b7577f22fa65949569",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-08T05:07:33Z",
+      "merged": true,
+      "merged_at": "2026-11-08T05:07:32Z",
+      "merge_commit": "6c2e05c52b440083431693b55f70cae09239cbca"
     },
     {
       "package_id": "orion.hospitality",
@@ -560,11 +653,18 @@
       "url": "https://github.com/Zaljerem/Hospitality/pull/16",
       "channel": "github_pull_request",
       "date": "2026-11-07",
-      "status": "awaiting_response",
+      "status": "accepted",
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false,
-      "receipt_evidence": "community/author-actions-2026-11-07.json"
+      "receipt_evidence": "community/author-actions-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "head_sha": "417ea7b76e1725d60b7a1ed4d3a8d5d90e37172e",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-13T01:15:18Z",
+      "merged": true,
+      "merged_at": "2026-11-13T01:15:18Z",
+      "merge_commit": "233cff8735bdb2da2da046751a24ae976fc7bc19"
     },
     {
       "package_id": "smashphil.vehicleframework",
@@ -608,18 +708,100 @@
       "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
       "channel": "github_pull_request",
       "date": "2026-11-07",
-      "status": "awaiting_response",
+      "status": "accepted_into_community_translation",
       "target_kind": "community_translation",
-      "receipt_evidence": "community/author-actions-2026-11-07.json"
+      "receipt_evidence": "community/author-actions-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-08T06:20:23Z",
+      "merged": true,
+      "merged_at": "2026-11-08T06:20:23Z",
+      "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc"
     },
     {
       "package_id": "vanillaexpanded.vpsycastse",
       "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
       "channel": "github_pull_request",
       "date": "2026-11-07",
-      "status": "awaiting_response",
+      "status": "accepted_into_community_translation",
       "target_kind": "community_translation",
-      "receipt_evidence": "community/author-actions-2026-11-07.json"
+      "receipt_evidence": "community/author-actions-2026-11-07.json",
+      "checked_at": "2026-12-02",
+      "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
+      "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+      "closed_at": "2026-11-08T06:20:23Z",
+      "merged": true,
+      "merged_at": "2026-11-08T06:20:23Z",
+      "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc"
+    },
+    {
+      "package_id": "erdelf.humanoidalienraces",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713642245",
+      "status": "awaiting_response",
+      "date": "2026-12-02",
+      "target_kind": "community_translation",
+      "physical_key": "HAR_StartingHumanlikes.label",
+      "runtime_key": "StartingHumanlikes.label"
+    },
+    {
+      "package_id": "ferny.betterarchitect",
+      "channel": "github_pull_request",
+      "url": "https://github.com/fernyrepos/Better-Architect-Menu/pull/224",
+      "date": "2026-12-02",
+      "status": "open",
+      "head_sha": "d345d63f76c12f044fc269fb9d2bbef222faef6a",
+      "entries_submitted": 4,
+      "target_kind": "original_mod",
+      "ai_disclosed": true,
+      "fresh_game_test_claimed": false
+    },
+    {
+      "package_id": "forti.rimmarket",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660#comment_562549249178382317",
+      "status": "awaiting_response",
+      "date": "2026-12-02",
+      "target_kind": "original_author",
+      "original_version": "1.0.21",
+      "sample_key": "RimMarket.AuctionPausedLine",
+      "permission_received": false
+    },
+    {
+      "package_id": "juanlopez2008.lightsout",
+      "channel": "github_pull_request",
+      "url": "https://github.com/NathanIkola/LightsOut/pull/21",
+      "date": "2026-12-02",
+      "status": "open",
+      "head_sha": "a5b5ee01f3729844f6f9dcc8d678b6547df0190b",
+      "entries_submitted": 21,
+      "target_kind": "original_mod",
+      "ai_disclosed": true,
+      "fresh_game_test_claimed": false
+    },
+    {
+      "package_id": "vanillaexpanded.vfecore",
+      "channel": "github_pull_request",
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48",
+      "date": "2026-12-02",
+      "status": "open",
+      "head_sha": "1ae45165417f34a1f5805cdc7b0d8649780d1b9d",
+      "entries_submitted": 1,
+      "target_kind": "community_translation",
+      "ai_disclosed": true,
+      "fresh_game_test_claimed": false
+    },
+    {
+      "package_id": "gm.hotspring",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3733404700#comment_563675149083170472",
+      "target_kind": "community_translation",
+      "status": "awaiting_response",
+      "date": "2026-12-02",
+      "entries_offered": 1,
+      "field": "Ferny_GMHotSpring.label",
+      "provider_workshop_id": "3733404700"
     }
   ]
 }

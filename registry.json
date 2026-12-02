@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-07T18:34:00+00:00",
+  "generated_at": "2026-12-02T13:48:02+00:00",
   "mods": [
     {
       "schema_version": 1,
@@ -159,31 +159,32 @@
         "github_status": "translation_published",
         "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834810607",
         "workshop_id": "3834810607",
-        "workshop_status": "published_public_page_verification_pending",
+        "workshop_status": "published",
         "release_blockers": [],
         "workshop_title": "Hospital — Russian Translation",
         "workshop_visibility": "public",
         "workshop_submitted_at": "2026-11-06T17:43:50.460715+00:00",
         "steam_sdk_verified_at": "2026-11-06T17:44:02.100754+00:00",
-        "anonymous_page_verified": false,
+        "anonymous_page_verified": true,
         "website_verification_blocker": "Steam Community website returned HTTP 429 during this session.",
         "collection_id": "3830036321",
         "collection_member_verified": true,
         "installation_tested": true,
-        "installation_scope": "Official Steam subscription/download verified all 10 payload files byte-exact, followed by actual isolated Workshop-root game load."
+        "installation_scope": "Official Steam subscription/download verified all 10 payload files byte-exact, followed by actual isolated Workshop-root game load.",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/tomvd/Hospital/pull/66",
         "contact_url": null,
         "target_kind": "original_mod",
         "head_sha": "d05775c2ec957032420a364cebf281c3c210fb02",
         "submitted_at": "2026-11-06",
         "native_xml_submitted": true,
-        "original_native_accepted": false,
+        "original_native_accepted": true,
         "entries_submitted": 83,
         "fresh_game_test_claimed": true,
-        "response_evidence": "community/outreach-2026-11-06.json",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
         "game_test": {
           "version": "1.7.5000 rev1275",
           "matched_entries": 83,
@@ -195,10 +196,14 @@
           "gameplay_tested": false
         },
         "scope": "83 fields submitted, including the current minimal PatientLandingSpot label and a corrected bill-percentage tooltip. All 83 match the isolated 1.7.5000 control/candidate check with no new errors. Patient-dialog layout and colony gameplay were not inspected. Existing PR updated and read back at d05775c2ec957032420a364cebf281c3c210fb02.",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-18T16:54:15Z",
+        "merged": true,
+        "merged_at": "2026-11-18T16:54:15Z",
+        "merge_commit": "fe0cd5c6684152a6455cb5d74500f6e04aad58d5"
       },
       "original": {
         "author": "Adamas",
@@ -323,7 +328,7 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "closed_unmerged",
         "pr_url": "https://github.com/bbradson/Adaptive-Storage-Framework/pull/41",
         "contact_url": null,
         "target_kind": "original_mod",
@@ -340,11 +345,12 @@
         "merged": false,
         "merged_at": null,
         "merge_commit": null,
-        "response_evidence": "community/integration-status-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-22T13:13:54Z"
       },
       "original": {
         "author": "Soul, Phaneron, Bradson",
@@ -4174,7 +4180,16 @@
         "response_url": "https://github.com/erdelf/AlienRaces/issues/126#issuecomment-6710979837",
         "response_checked_at": "2026-11-07T18:26:00Z",
         "response_summary": "Owner cannot verify Russian and declines native integration; explicitly permits an independent translation mod.",
-        "original_native_accepted": false
+        "original_native_accepted": false,
+        "community_translation_offer": {
+          "channel": "steam_workshop_comment",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713642245",
+          "status": "awaiting_response",
+          "date": "2026-12-02",
+          "target_kind": "community_translation",
+          "physical_key": "HAR_StartingHumanlikes.label",
+          "runtime_key": "StartingHumanlikes.label"
+        }
       },
       "work_stage": "held_existing_provider198_of199_scenario_caption_needs_targeted_fix",
       "inventory": {
@@ -4329,13 +4344,14 @@
       ],
       "rights": {
         "translation": {
-          "status": "permission_requested",
-          "license": null,
-          "evidence": null,
-          "attribution": null,
+          "status": "confirmed",
+          "license": "MIT",
+          "evidence": "https://github.com/fernyrepos/Better-Architect-Menu/blob/92b502a1313d23280224372e925e4226a0920b32/.github/LICENSE",
+          "attribution": "Copyright (c) 2025 fernyrepos",
           "request_url": "https://github.com/fernyrepos/Character-Development/issues/17",
           "requested_at": "2026-11-06",
-          "permission_received": false
+          "permission_received": false,
+          "scope": "Independently authored Russian translation of upstream text. Third-party translations, bundled third-party material and artwork are outside this review."
         },
         "icon": {
           "status": "unknown",
@@ -4359,12 +4375,21 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "translation_offered_permission_requested",
-        "pr_url": null,
+        "status": "open",
+        "pr_url": "https://github.com/fernyrepos/Better-Architect-Menu/pull/224",
         "contact_url": "https://github.com/fernyrepos/Character-Development/issues/17",
         "contact_status": "awaiting_response",
         "offered_at": "2026-11-06",
-        "response_evidence": "community/outreach-2026-11-06.json"
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "target_kind": "original_mod",
+        "head_sha": "d345d63f76c12f044fc269fb9d2bbef222faef6a",
+        "submitted_at": "2026-12-02T12:48:38Z",
+        "native_xml_submitted": true,
+        "original_native_accepted": false,
+        "entries_submitted": 4,
+        "fresh_game_test_claimed": false,
+        "checked_at": "2026-12-02",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json"
       },
       "original": {
         "author": "ferny",
@@ -4374,11 +4399,11 @@
           "1.6",
           "1.7"
         ],
-        "repository_url": null,
+        "repository_url": "https://github.com/fernyrepos/Better-Architect-Menu",
         "repository_candidates": [
           "https://github.com/pardeike/HarmonyRimWorld"
         ],
-        "repository_verification": "not_remote_checked",
+        "repository_verification": "confirmed_package_id_and_published_file_id_at_upstream_head",
         "activity": "not_remote_checked"
       },
       "inventory": {
@@ -4912,9 +4937,14 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "translation_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660#comment_562549249178382317",
+        "contact_status": "awaiting_response",
+        "offered_at": "2026-12-02",
+        "sample_key": "RimMarket.AuctionPausedLine",
+        "original_version": "1.0.21",
+        "permission_received": false
       },
       "original": {
         "author": "BenFD",
@@ -5031,7 +5061,8 @@
         "installation_tested": true,
         "installation_scope": "Official Steam subscription/download and exact recursive payload byte comparison; actual Workshop-root game loading is separate.",
         "github_first_public_commit": "a386b9120f422473c895d475aa35e17f4ea78893",
-        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json"
+        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "open",
@@ -5044,11 +5075,11 @@
         "original_native_accepted": false,
         "entries_submitted": 2,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json"
       },
       "original": {
         "author": "Fuu Chan",
@@ -5236,9 +5267,16 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "translation_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3733404700#comment_563675149083170472",
+        "target_kind": "community_translation",
+        "contact_status": "awaiting_response",
+        "offered_at": "2026-12-02",
+        "entries_offered": 1,
+        "field": "Ferny_GMHotSpring.label",
+        "provider_workshop_id": "3733404700",
+        "submitted_pr": false
       },
       "original": {
         "author": "Gerrymon",
@@ -5277,7 +5315,20 @@
           "new_files_outside_saved_source_inventory_checked": false
         },
         "work_stage": "installed_local",
-        "saved_translation_store": true
+        "saved_translation_store": true,
+        "third_party_review_20261202": {
+          "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3733404700",
+          "provider_package_id": "Nanamy.gm.hotspringRu",
+          "author": "Nanamy",
+          "declared_versions": [
+            "1.6"
+          ],
+          "current_source_fields": 101,
+          "existing_keys_or_grammar_list_entries": 101,
+          "configuration_count": 8,
+          "correctable_english_label": "Ferny_GMHotSpring.label",
+          "in_game_checked": false
+        }
       },
       "work_stage": "installed_local",
       "manifest": "mods/gm.hotspring/manifest.json"
@@ -5374,7 +5425,8 @@
         "installation_game_tested": true,
         "installation_game_evidence": "workshop-game-test-evidence.json",
         "installation_game_evidence_sha256": "19d22c6cfb2c049bbbde9cf9894811b99790a35fb45327d375832d114287dafa",
-        "installation_game_checked_at": "2026-10-28T14:21:16.469092+00:00"
+        "installation_game_checked_at": "2026-10-28T14:21:16.469092+00:00",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -6028,28 +6080,58 @@
             "Attribute the original authors and identify Antyhc's Russian additions; do not reuse unrelated third-party Russian wording without its own permission."
           ],
           "source_permission_review": "community/rights-updates.public.json",
-          "source_permission_checked_date": "2026-11-06"
+          "source_permission_checked_date": "2026-11-06",
+          "license_evidence_file": "rights-evidence.json",
+          "required_notice_files": {
+            "About/License.txt": "ff5a610c0abe5d97d004f3197033628b7766c66113def0ee46e45f220ff37e6b",
+            "About/Credits.txt": "014a9ba2f0e1c6ce507996a743e509fc7c8e5285ae3d67ce64b5301c765a189d"
+          }
         },
         "icon": {
-          "status": "unknown",
-          "license": null,
-          "evidence": null,
-          "attribution": null
+          "status": "confirmed",
+          "kind": "original_typographic_fallback",
+          "license": "MIT",
+          "evidence": "cover-evidence.json",
+          "attribution": "Own typographic cover by Antyhc; no original mod artwork",
+          "source_sha256": "36200301ae727bba4ba16f97174de12906c845959ab516d748e4f0ae70e34173",
+          "preview_sha256": "36200301ae727bba4ba16f97174de12906c845959ab516d748e4f0ae70e34173",
+          "original_mod_art_used": false
         }
       },
       "qa": {
-        "technical": "pending",
-        "linguistic": "pending",
-        "source_current": false,
-        "in_game": "not_tested",
-        "checked_at": "2026-10-28T09:15:27.268425+00:00"
+        "technical": "passed",
+        "linguistic": "ai_reviewed",
+        "source_current": true,
+        "in_game": "passed",
+        "checked_at": "2026-12-02T13:47:46.549639+00:00",
+        "source_checked_at": "2026-12-02T13:47:46.549639+00:00",
+        "payload_sha256": "dcd9ea64951c5f3e26259f2b28c7e03678beb04c2b7d10ba52f151497c8cf0af",
+        "source_snapshot_sha256": "974e45130d57189983e8a2b9c05335aae3859dfb07ad5fea4ab8f7d6a34dfc7b",
+        "evidence": "qa-evidence.json",
+        "coverage": "All54current original English Keyed values; no original Russian keys.",
+        "standalone_minimal_game_test": "passed_actual_control_and_candidate",
+        "game_evidence": "game-test-evidence.json",
+        "game_test_evidence_sha256": "a8e80821aa947367ccd4843f0f8b0eb06f4ab28e92538341c449ea6ad198a283",
+        "game_version": "1.7.5000 rev1275",
+        "game_test_scope": "Actual isolated startup and all-master-target readback. Enabled targets match English then Russian with physical/Keyed ownership; disabled targets preserve exact control state and receive no candidate injection. Exact active context, source/payload/probe hashes and full error multiset verified. No save, extended gameplay or full human proofreading claim.",
+        "ui_inspected": true,
+        "ui_scope": "Engine-generated candidate screenshot visibly confirms the Russian main menu. Bulk settings panels, menu fit, hauling jobs, transporters and colony gameplay were not opened or tested.",
+        "public_release_validation": "passed_exact_source_bound_literal_prefix_review",
+        "export_recheck": "github-export-recheck.json"
       },
       "publication": {
         "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/ilarion.bulkloadfortransporters",
-        "github_status": "metadata_only",
-        "workshop_url": null,
-        "workshop_id": null,
-        "workshop_status": "not_published"
+        "github_status": "translation_published",
+        "workshop_id": "3835889134",
+        "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134",
+        "workshop_status": "published",
+        "release_blockers": [],
+        "installation_tested": false,
+        "authenticated_page_verified": true,
+        "anonymous_page_verified": true,
+        "collection_membership_verified": true,
+        "publication_evidence": "workshop-publication-evidence.json",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "open",
@@ -6062,11 +6144,12 @@
         "original_native_accepted": false,
         "entries_submitted": 52,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "scope": "Current GitHub52-key source variant; separate Steam54 payload has49shared exactEnglish+5Steam-only keys. ThreeGitHub-only keys retained in the existing PR and private union57 store; no PR rewrite performed."
       },
       "original": {
         "author": "Ilarion",
@@ -6125,13 +6208,40 @@
         "work_stage": "installed_local",
         "saved_translation_store": true
       },
-      "work_stage": "installed_local",
+      "work_stage": "published_local_game_test_passed_workshop_installation_pending",
       "monitor": {
         "github_tree": {
           "repository": "Ilarion33/BulkLoadForTransporters",
           "ref": "main",
           "baseline_file": "source.tree.json"
         }
+      },
+      "duplicate_translation": {
+        "status": "checked_no_current_equivalent",
+        "checked_at": "2026-11-08T07:05:45.247316+00:00",
+        "candidates": [],
+        "scope": "No original Russian; root completed a focused official Workshop exact-title search with8results and0Russian equivalents. No duplicate page created. Root retains full search evidence."
+      },
+      "compatibility_notes": [
+        "Bulk Load original declares1.6/1.7 and requires Harmony plus a compatible Pick Up And Haul API. The actual tested Mehni.PickUpAndHaul dependency declares only through1.6; these language/startup checks do not certify all hauling mechanics."
+      ],
+      "literal_ui_prefix_exceptions": {
+        "evidence": "literal-ui-prefix-review.json",
+        "evidence_sha256": "8ea8653083f94daabd5829c3d87116ab98d9f23e08d1472e7f67ad648e231e1a",
+        "entries": [
+          {
+            "key": "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip",
+            "source_hash": "8a83566ee812b40b78349a4fd752873f2fb4226a49390a042100f95647ff2a59",
+            "source_prefix": "[Recommended]",
+            "translated_prefix": "[Рекомендуется]"
+          },
+          {
+            "key": "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip",
+            "source_hash": "ec63cab6291459c50cc0eb04ac1cd5e2cfda79328f6d99e6f2a07597a4ffacb9",
+            "source_prefix": "[Recommended]",
+            "translated_prefix": "[Рекомендуется]"
+          }
+        ]
       },
       "manifest": "mods/ilarion.bulkloadfortransporters/manifest.json"
     },
@@ -6216,7 +6326,8 @@
         "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
         "collection_id": "3830036321",
         "collection_member_verified": true,
-        "github_publication_date": "2026-10-30"
+        "github_publication_date": "2026-10-30",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "accepted_translation_listing",
@@ -6233,11 +6344,12 @@
         "merged_at": "2026-11-05T06:39:55Z",
         "merge_commit": "7232b7fa83e42fd891a106ff001a3015aad1a545",
         "merge_conflicts": null,
-        "response_evidence": "community/integration-status-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": null,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-05T06:39:55Z"
       },
       "original": {
         "author": "ilyvion",
@@ -6442,11 +6554,11 @@
         "original_native_accepted": false,
         "entries_submitted": 24,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json"
       },
       "original": {
         "author": "Imranfish",
@@ -6707,12 +6819,12 @@
       ],
       "rights": {
         "translation": {
-          "status": "permission_requested",
-          "license": null,
-          "evidence": null,
-          "attribution": null,
+          "status": "confirmed",
+          "license": "Author permission for an independent text-only Workshop translation",
+          "evidence": "https://github.com/NathanIkola/LightsOut/pull/9#issuecomment-6722083405",
+          "attribution": "LightsOut by juanlopez2008 (NathanIkola). Independent Russian wording by Antyhc with OpenAI Codex assistance.",
           "request_url": "https://github.com/NathanIkola/LightsOut/pull/9#issuecomment-6710826028",
-          "permission_received": false
+          "permission_received": true
         },
         "icon": {
           "status": "unknown",
@@ -6736,11 +6848,20 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "translation_coordination_and_permission_requested",
-        "pr_url": null,
+        "status": "open",
+        "pr_url": "https://github.com/NathanIkola/LightsOut/pull/21",
         "contact_url": "https://github.com/NathanIkola/LightsOut/pull/9#issuecomment-6710826028",
-        "contact_status": "awaiting_response",
-        "response_evidence": "community/author-actions-2026-11-07.json"
+        "contact_status": "author_replied",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "head_sha": "a5b5ee01f3729844f6f9dcc8d678b6547df0190b",
+        "target_kind": "original_mod",
+        "native_xml_submitted": true,
+        "entries_submitted": 21,
+        "submitted_at": "2026-12-02T12:34:46.090163+00:00",
+        "checked_at": "2026-12-02",
+        "fresh_game_test_claimed": false,
+        "original_native_accepted": false,
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json"
       },
       "original": {
         "author": "juanlopez2008",
@@ -7021,19 +7142,20 @@
         "github_status": "translation_published",
         "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420",
         "workshop_id": "3834788420",
-        "workshop_status": "published_public_page_verification_pending",
+        "workshop_status": "published",
         "release_blockers": [],
         "workshop_title": "Clean Command Bar — Russian Translation",
         "workshop_visibility": "public",
         "workshop_submitted_at": "2026-11-06T17:03:42.936287+00:00",
         "steam_sdk_verified_at": "2026-11-06T17:03:53.693810+00:00",
-        "anonymous_page_verified": false,
+        "anonymous_page_verified": true,
         "website_verification_blocker": "Steam Community website returned HTTP 429 during this session.",
         "collection_id": "3830036321",
         "collection_member_verified": true,
         "github_publication_date": "2026-11-06",
         "installation_tested": true,
-        "installation_scope": "Official Steam subscription/download verified all five payload files byte-exact, followed by actual isolated Workshop-root game load."
+        "installation_scope": "Official Steam subscription/download verified all five payload files byte-exact, followed by actual isolated Workshop-root game load.",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -7730,11 +7852,11 @@
         "original_native_accepted": true,
         "entries_submitted": 71,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
         "accepted_entries": 71,
         "acceptance_method": "manual_source_inclusion_verified",
         "manual_acceptance": {
@@ -7743,7 +7865,11 @@
           "evidence": "community/native-acceptance-2026-11-07.json",
           "author_reply_url": "https://github.com/m00nl1ght-dev/MapPreview/pull/23#issuecomment-6706681340",
           "github_pr_merged": false
-        }
+        },
+        "closed_at": "2026-11-07T12:02:15Z",
+        "merged": false,
+        "merged_at": null,
+        "merge_commit": null
       },
       "original": {
         "author": "m00nl1ght",
@@ -7959,21 +8085,25 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/Mehni/PickUpAndHaul/pull/72",
         "contact_url": null,
         "target_kind": "original_mod",
         "head_sha": "674fad7aeed3df99c9312eccd8e32a6a405b8d50",
         "submitted_at": "2026-11-06",
         "native_xml_submitted": true,
-        "original_native_accepted": false,
+        "original_native_accepted": true,
         "entries_submitted": 8,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-29T13:26:45Z",
+        "merged": true,
+        "merged_at": "2026-11-29T13:26:45Z",
+        "merge_commit": "63b21c54d2c88b341c0c100b85a62350cf8b2f7e"
       },
       "original": {
         "author": "Mehni",
@@ -8135,7 +8265,17 @@
       "integration": {
         "status": "not_sent",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": null,
+        "proposal_review": {
+          "date": "2026-12-02",
+          "base_sha": "ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
+          "entries": 80,
+          "source": "https://github.com/MemeGoddess/GiddyUp2/tree/ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
+          "static_checks": "English, native Russian, format arguments and current usage checked; revised Russian text ready for contributor proofreading.",
+          "ai_assisted": true,
+          "contributor_proofread": false,
+          "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193"
+        }
       },
       "original": {
         "author": "Roolo, Owlchemist, dav9670, Meme Goddess",
@@ -8255,10 +8395,11 @@
       ],
       "rights": {
         "translation": {
-          "status": "unknown",
-          "license": null,
-          "evidence": null,
-          "attribution": null
+          "status": "confirmed",
+          "license": "MIT",
+          "evidence": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff/blob/7b64a3434c0c9905402efb9c594212f73c81528e/LICENSE.txt",
+          "attribution": "Copyright (c) [2025] [Alex Tearse-Doyle]",
+          "scope": "Original text and its native translation under the repository MIT license. The proposal updates the original mod."
         },
         "icon": {
           "status": "unknown",
@@ -8284,7 +8425,10 @@
       "integration": {
         "status": "not_sent",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": null,
+        "prepared_entries": 7,
+        "checked_base_sha": "7b64a3434c0c9905402efb9c594212f73c81528e",
+        "candidate_scope": "Four new Russian values and three revisions. Waiting for personal proofreading before submission."
       },
       "original": {
         "author": "Uuugggg",
@@ -8299,11 +8443,11 @@
           "1.6",
           "1.7"
         ],
-        "repository_url": null,
+        "repository_url": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff",
         "repository_candidates": [
           "https://github.com/pardeike/HarmonyRimWorld"
         ],
-        "repository_verification": "not_remote_checked",
+        "repository_verification": "confirmed_package_id_and_workshop_id_with_upstream_source",
         "activity": "not_remote_checked"
       },
       "inventory": {
@@ -8391,7 +8535,17 @@
       "integration": {
         "status": "not_sent",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": null,
+        "proposal_review": {
+          "date": "2026-12-02",
+          "base_sha": "956b6e1d358b56b716d2b32ff76d0c37ede1e943",
+          "entries": 4,
+          "source": "https://github.com/MemeGoddess/RunAndGun/tree/956b6e1d358b56b716d2b32ff76d0c37ede1e943",
+          "static_checks": "English, native Russian, format arguments and current usage checked; revised Russian text ready for contributor proofreading.",
+          "ai_assisted": true,
+          "contributor_proofread": false,
+          "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193"
+        }
       },
       "original": {
         "author": "MemeGoddess",
@@ -8499,10 +8653,11 @@
         "anonymous_page_checked_at": "2026-10-30T10:06:37.220Z",
         "automatic_content_check_completed": true,
         "availability_evidence": "Unauthenticated Steam browser page exposes expected title, subscription action, bilingual7-entry description and original dependency; login link visible.",
-        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json"
+        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
-        "status": "open",
+        "status": "closed_unmerged",
         "pr_url": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24",
         "contact_url": null,
         "target_kind": "original_mod",
@@ -8512,11 +8667,15 @@
         "original_native_accepted": false,
         "entries_submitted": 7,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-22T14:25:55Z",
+        "merged": false,
+        "merged_at": null,
+        "merge_commit": null
       },
       "original": {
         "author": "Uuugggg",
@@ -8664,7 +8823,8 @@
         "retired_at": "2026-11-06T16:59:21.103464+00:00",
         "retirement_evidence": "community/retirements-2026-11-06.json",
         "retirement_reason": "All contributed Russian values are included in the current original Steam mod.",
-        "replacement_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370"
+        "replacement_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "accepted",
@@ -8680,11 +8840,12 @@
         "community_translation_accepted": false,
         "review_changes_requested": false,
         "merge_conflicts": null,
-        "response_evidence": "community/integration-status-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": null,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-02T09:12:06Z"
       },
       "original": {
         "author": "merthsoft",
@@ -8898,7 +9059,7 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/emipa606/ShowMeYourHands/pull/12",
         "contact_url": null,
         "pending_correction": {
@@ -8916,15 +9077,19 @@
         "head_sha": "45edd53382397aa5cdd02b0ea984911979c21ee9",
         "submitted_at": "2026-11-06",
         "native_xml_submitted": true,
-        "original_native_accepted": false,
+        "original_native_accepted": true,
         "entries_submitted": 3,
         "fresh_game_test_claimed": false,
         "scope": "Three semantic corrections in the existing Russian settings file: always-show-hands, off-hand rotation and mouse-wheel rotation help. Source/XML checked; no fresh game UI test or independent human proofreading claimed. Existing translation attribution and all other values preserved.",
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-26T19:17:25Z",
+        "merged": true,
+        "merged_at": "2026-11-26T19:17:25Z",
+        "merge_commit": "f3c0a97fb88eba51424e10feac6a8aaff1b2c6c8"
       },
       "original": {
         "author": "Mlie",
@@ -9536,25 +9701,29 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/Zaljerem/Hospitality/pull/16",
         "contact_url": "https://github.com/Zaljerem/Hospitality/issues/14",
         "contact_status": "author_welcomes_localizations",
         "offered_at": "2026-11-06",
-        "response_evidence": "community/author-actions-2026-11-07.json",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
         "target_kind": "original_mod",
         "entries_submitted": 2,
         "head_sha": "417ea7b76e1725d60b7a1ed4d3a8d5d90e37172e",
-        "original_native_accepted": false,
+        "original_native_accepted": true,
         "native_xml_submitted": true,
         "fresh_game_test_claimed": false,
         "scope": "Two existing thought wordings corrected; all 31 earlier draft targets already have native aliases. Static QA only.",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "contact_response_url": "https://github.com/Zaljerem/Hospitality/issues/14#issuecomment-6700087521",
         "contact_response_created_at": "2026-11-07T01:07:01Z",
         "contact_response_evidence": "community/author-status-2026-11-07.json",
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-13T01:15:18Z",
+        "merged": true,
+        "merged_at": "2026-11-13T01:15:18Z",
+        "merge_commit": "233cff8735bdb2da2da046751a24ae976fc7bc19"
       },
       "work_stage": "reviewed_uninstalled",
       "inventory": {
@@ -9653,32 +9822,35 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted_into_community_translation",
         "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
         "contact_url": null,
         "target_kind": "community_translation",
         "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-        "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
         "submitted_at": "2026-10-30",
         "last_checked_at": "2026-11-06T16:51:15.769Z",
         "original_native_accepted": false,
-        "community_translation_accepted": false,
+        "community_translation_accepted": true,
         "ai_disclosed": true,
         "fresh_game_test_claimed": false,
         "merge_conflicts": false,
-        "scope": "9 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
-        "merged": false,
-        "merged_at": null,
-        "merge_commit": null,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "scope": "Shared community translation PR. The final diff contains six files across five mods. Submitted counts describe the original proposal; the maintainer revised the final text.",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
         "entries_submitted": 9,
         "shared_pr_entries": 18,
         "shared_pr_mods": 6,
-        "shared_pr_files": 9
+        "shared_pr_files": 9,
+        "closed_at": "2026-11-08T06:20:23Z",
+        "final_shared_files": 6,
+        "final_shared_mods": 5
       },
       "original": {
         "author": "Oskar Potocki, XeoNovaDan, Orion, Kikohi, Taranchuk, Sarg Bjornson, Erdelf",
@@ -10264,7 +10436,8 @@
         "anonymous_page_checked_at": "2026-10-30T10:36:24.293Z",
         "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
         "installation_tested": true,
-        "installation_scope": "Official subscription exact6files; actual subscribed root12values compared against identical preserved real English control; Royalty and required base Russian active."
+        "installation_scope": "Official subscription exact6files; actual subscribed root12values compared against identical preserved real English control; Royalty and required base Russian active.",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -11226,7 +11399,8 @@
         "github_first_public_commit": "a386b9120f422473c895d475aa35e17f4ea78893",
         "anonymous_page_verified": true,
         "anonymous_page_checked_at": "2026-10-30T10:06:45.427Z",
-        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json"
+        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -11368,7 +11542,8 @@
         "installation_tested": true,
         "installation_scope": "Official Steam subscription/download and exact recursive payload byte comparison; actual Workshop-root game loading is separate.",
         "github_first_public_commit": "a386b9120f422473c895d475aa35e17f4ea78893",
-        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json"
+        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -11477,12 +11652,13 @@
         "community_translation_accepted": true,
         "review_changes_requested": false,
         "merge_conflicts": null,
-        "response_evidence": "community/integration-status-2026-11-06.json",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
         "accepted_terminology": "Maintainer revised the description to use светолес; accepted variant retained in provenance.",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "checked_at": "2026-12-02",
         "mergeable": null,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-10-28T15:26:12Z"
       },
       "original": {
         "author": "Helixien",
@@ -12418,27 +12594,29 @@
         "collection_member_verified": true,
         "installation_tested": true,
         "anonymous_page_checked_at": "2026-10-30T10:06:36.775Z",
-        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json"
+        "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/csh1668/YetAnotherResearchTree/pull/6",
         "contact_url": null,
         "submitted_at": "2026-10-28T11:07:17.827154+00:00",
         "head_sha": "79d41e0f5f1356d122141050bed1d90035ab90e7",
         "last_checked_at": "2026-11-06T16:51:15.769Z",
-        "merged": false,
-        "merged_at": null,
-        "merge_commit": null,
-        "original_native_accepted": false,
+        "merged": true,
+        "merged_at": "2026-11-09T09:50:07Z",
+        "merge_commit": "9025cb40e41356d88e8ad619e4c1ea062770f14f",
+        "original_native_accepted": true,
         "community_translation_accepted": false,
         "review_changes_requested": false,
         "merge_conflicts": false,
-        "response_evidence": "community/integration-status-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-09T09:50:07Z"
       },
       "original": {
         "author": "SeoHyeon",
@@ -12672,7 +12850,9 @@
       "package_id": "smashphil.vehicleframework",
       "name": "Vehicle Framework",
       "translation_package_id": "antyhc.russian.smashphil.vehicleframework",
-      "supported_versions": [],
+      "supported_versions": [
+        "1.7"
+      ],
       "rights": {
         "translation": {
           "status": "confirmed",
@@ -12685,28 +12865,57 @@
             "Attribute the original authors and identify Antyhc's Russian additions; do not reuse unrelated third-party Russian wording without its own permission."
           ],
           "source_permission_review": "community/rights-updates.public.json",
-          "source_permission_checked_date": "2026-11-06"
+          "source_permission_checked_date": "2026-11-06",
+          "required_notice_files": {
+            "About/License.txt": "66c0bda031886f7b1477b0a577469993fc05a7121a06a9088e5206303750ae01",
+            "About/Credits.txt": "b313dc5496ee0cd000f97fe9066b802bf25f0c31777c3e18a48a32d27b3225b8"
+          }
         },
         "icon": {
-          "status": "unknown",
-          "license": null,
-          "evidence": null,
-          "attribution": null
+          "status": "confirmed",
+          "license": "MIT",
+          "evidence": "cover-evidence.json",
+          "attribution": "Original typographic cover by Antyhc.",
+          "kind": "original_typographic_fallback",
+          "original_mod_art_used": false,
+          "source_sha256": "d5e94ca3d1e8dcc24183b6a594777ac2aa6de5d15e56d6edb06b750c17324910",
+          "preview_sha256": "d5e94ca3d1e8dcc24183b6a594777ac2aa6de5d15e56d6edb06b750c17324910"
         }
       },
       "qa": {
-        "technical": "pending",
-        "linguistic": "pending",
-        "source_current": false,
-        "in_game": "not_tested",
-        "checked_at": "2026-10-28T09:15:27.268425+00:00"
+        "technical": "passed",
+        "linguistic": "ai_reviewed",
+        "source_current": true,
+        "in_game": "passed",
+        "checked_at": "2026-12-02T13:19:55.098804+00:00",
+        "evidence": "qa-evidence.json",
+        "game_evidence": "game-test-evidence.json",
+        "source_checked_at": "2026-12-02T13:19:55.098804+00:00",
+        "game_test_evidence_sha256": "019713c02800c6c01d11fcfe57314cfbe199a3bcce6ba2c761efa2c2e1b446f0",
+        "payload_sha256": "b880ec84ee10eacf41ad38172730c51b6eec7cecb1bd8951848977d3e226432e",
+        "source_snapshot_sha256": "9218c23d56d1321a5d0cd0d2b594d71231c2b895935e009e67582697eca32b6f",
+        "game_version": "1.7.5026 rev1164",
+        "ui_inspected": true,
+        "ui_scope": "The engine screenshot shows the Russian main menu. The covered vehicle interactions were not played.",
+        "workshop_installation_tested": true,
+        "workshop_installation_evidence": "workshop-publication-evidence.json"
       },
       "publication": {
         "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/smashphil.vehicleframework",
-        "github_status": "metadata_only",
-        "workshop_url": null,
-        "workshop_id": null,
-        "workshop_status": "not_published"
+        "github_status": "translation_published",
+        "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849592957",
+        "workshop_id": "3849592957",
+        "workshop_status": "published",
+        "workshop_title": "Vehicle Framework — Russian 1.7 supplement (14 strings)",
+        "coverage": "14 new interface and settings strings; complementary Russian-only XML.",
+        "anonymous_page_verified": true,
+        "dependency_verified": true,
+        "collection_membership_verified": true,
+        "published_at": "2026-12-02T13:24:38.373732+00:00",
+        "installation_tested": true,
+        "publication_evidence": "workshop-publication-evidence.json",
+        "release_blockers": [],
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "translation_offered",
@@ -12717,7 +12926,10 @@
         "response_evidence": "community/author-actions-2026-11-07.json",
         "response_url": "https://github.com/SmashPhil/Vehicle-Framework/issues/380#issuecomment-6698493289",
         "reply_url": "https://github.com/SmashPhil/Vehicle-Framework/issues/380#issuecomment-6710399810",
-        "current_candidate_decision": "VF_JobLimitations held: original author confirms it is largely unused."
+        "current_candidate_decision": "VF_JobLimitations held: original author confirms it is largely unused.",
+        "standalone_route": "Author asks translators to distribute separate language-only mods with Vehicle Framework as a dependency.",
+        "standalone_route_evidence": "https://github.com/SmashPhil/Vehicle-Framework/issues/204#issuecomment-2622791828",
+        "source_commit_checked_for_published_keys": "c161b5c8f49a31572b52186a2a8fff7fcfc361a8"
       },
       "original": {
         "author": "Smash Phil",
@@ -12726,7 +12938,8 @@
         "supported_versions": [
           "1.4",
           "1.5",
-          "1.6"
+          "1.6",
+          "1.7"
         ],
         "repository_url": "https://github.com/SmashPhil/Vehicle-Framework",
         "repository_candidates": [
@@ -12869,6 +13082,16 @@
         }
       },
       "work_stage": "installed_local",
+      "duplicate_translation": {
+        "status": "checked_no_current_equivalent",
+        "checked_at": "2026-12-02T13:19:55.098804+00:00",
+        "public_reference_ids": [
+          "3224248431",
+          "3708514147",
+          "3233872148"
+        ],
+        "scope": "All fourteen selected 1.7 keys absent from the three downloaded Russian providers; all other source keys excluded."
+      },
       "manifest": "mods/smashphil.vehicleframework/manifest.json"
     },
     {
@@ -13171,7 +13394,8 @@
         "retired_at": "2026-11-06T16:59:21.103464+00:00",
         "retirement_evidence": "community/retirements-2026-11-06.json",
         "retirement_reason": "All contributed Russian values are included in the current original Steam mod.",
-        "replacement_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111"
+        "replacement_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "accepted",
@@ -13189,11 +13413,12 @@
         "community_translation_accepted": false,
         "review_changes_requested": false,
         "merge_conflicts": null,
-        "response_evidence": "community/integration-status-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": null,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-10-29T19:36:32Z"
       },
       "original": {
         "author": "Unon",
@@ -13365,7 +13590,8 @@
         "published_payload_sha256": "30eb978f526c784f6f155fd93a380bf14767e300f0fd1f556b44abbedbef845f",
         "workshop_update_requires_same_item": true,
         "previous_published_payload_sha256": "735d519c8e99817a451c20890175ff3082adc89f4280e998b2c5324a21f2f1fb",
-        "workshop_update_verified": true
+        "workshop_update_verified": true,
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -13592,32 +13818,41 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
-        "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
+        "status": "excluded_from_final_diff",
+        "pr_url": null,
         "contact_url": null,
         "target_kind": "community_translation",
         "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-        "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
         "submitted_at": "2026-10-30",
         "original_native_accepted": false,
         "community_translation_accepted": false,
         "ai_disclosed": true,
         "fresh_game_test_claimed": false,
         "merge_conflicts": false,
-        "scope": "3 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
+        "scope": "The maintainer removed the proposed Gravship dictionary before merging the shared PR. The final patch contains no Gravship file.",
         "last_checked_at": "2026-11-06T16:51:15.769Z",
-        "merged": false,
-        "merged_at": null,
-        "merge_commit": null,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
         "entries_submitted": 3,
         "shared_pr_entries": 18,
         "shared_pr_mods": 6,
-        "shared_pr_files": 9
+        "shared_pr_files": 9,
+        "closed_at": "2026-11-08T06:20:23Z",
+        "pr_history": [
+          {
+            "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
+            "status": "excluded_from_final_diff",
+            "source": "https://github.com/OneCodeUnit/VanillaRussianExpanded/commit/0cc65add5d8e9cae74d9caab30fd71660de20103",
+            "submitted_entries": 3
+          }
+        ]
       },
       "original": {
         "author": "Oskar Potocki, Sarg Bjornson, Sokyran, Taranchuk, Erdelf",
@@ -15119,7 +15354,8 @@
         "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
         "collection_id": "3830036321",
         "collection_member_verified": true,
-        "github_publication_date": "2026-10-30"
+        "github_publication_date": "2026-10-30",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -16038,7 +16274,8 @@
         "installation_scope": "Official subscription exact8files, all four actual Workshop-root condition combinations verified against unchanged real local controls; required original and base Russian active. Optional Alpha Animals/Genetics are not required Workshop dependencies.",
         "previous_public_page_evidence": "community/workshop-public-pages-2026-10-30.json",
         "previous_public_page_checked_at": "2026-10-30T11:40:06.316Z",
-        "current_steam_result": 9
+        "current_steam_result": 9,
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "not_sent",
@@ -16355,32 +16592,35 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted_into_community_translation",
         "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
         "contact_url": null,
         "target_kind": "community_translation",
         "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-        "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
         "submitted_at": "2026-10-30",
         "original_native_accepted": false,
-        "community_translation_accepted": false,
+        "community_translation_accepted": true,
         "ai_disclosed": true,
         "fresh_game_test_claimed": false,
         "merge_conflicts": false,
-        "scope": "2 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
+        "scope": "Shared community translation PR. The final diff contains six files across five mods. Submitted counts describe the original proposal; the maintainer revised the final text.",
         "last_checked_at": "2026-11-06T16:51:15.769Z",
-        "merged": false,
-        "merged_at": null,
-        "merge_commit": null,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
         "entries_submitted": 2,
         "shared_pr_entries": 18,
         "shared_pr_mods": 6,
-        "shared_pr_files": 9
+        "shared_pr_files": 9,
+        "closed_at": "2026-11-08T06:20:23Z",
+        "final_shared_files": 6,
+        "final_shared_mods": 5
       },
       "original": {
         "author": "Oskar Potocki, Kikohi, Helixien, Sarg",
@@ -16496,32 +16736,35 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted_into_community_translation",
         "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
         "contact_url": null,
         "target_kind": "community_translation",
         "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-        "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
         "submitted_at": "2026-10-30",
         "original_native_accepted": false,
-        "community_translation_accepted": false,
+        "community_translation_accepted": true,
         "ai_disclosed": true,
         "fresh_game_test_claimed": false,
         "merge_conflicts": false,
-        "scope": "2 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
+        "scope": "Shared community translation PR. The final diff contains six files across five mods. Submitted counts describe the original proposal; the maintainer revised the final text.",
         "last_checked_at": "2026-11-06T16:51:15.769Z",
-        "merged": false,
-        "merged_at": null,
-        "merge_commit": null,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
         "entries_submitted": 2,
         "shared_pr_entries": 18,
         "shared_pr_mods": 6,
-        "shared_pr_files": 9
+        "shared_pr_files": 9,
+        "closed_at": "2026-11-08T06:20:23Z",
+        "final_shared_files": 6,
+        "final_shared_mods": 5
       },
       "original": {
         "author": "Oskar Potocki, Sarg Bjornson",
@@ -16843,9 +17086,22 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
-        "pr_url": null,
-        "contact_url": null
+        "status": "open",
+        "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48",
+        "contact_url": null,
+        "entries_submitted": 1,
+        "target_kind": "community_translation",
+        "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
+        "original_native_accepted": false,
+        "community_translation_accepted": false,
+        "scope": "Vanilla Furniture Expanded, RimWorld 1.7: Play_Piano.reportString when Royalty is disabled. Seven existing entries preserved for both Royalty settings.",
+        "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48#discussion_r4770220317",
+        "fresh_game_test_claimed": false,
+        "submitted_at": "2026-12-02T12:34:14Z",
+        "checked_at": "2026-12-02",
+        "head_sha": "1ae45165417f34a1f5805cdc7b0d8649780d1b9d",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "response_evidence": "community/integration-readback-2026-12-02.json"
       },
       "original": {
         "author": "OskarPotocki, Taranchuk , Sarg, Sokyran",
@@ -18063,25 +18319,31 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted_into_community_translation",
         "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
         "contact_url": null,
         "target_kind": "community_translation",
         "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-        "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
         "entries_submitted": 1,
         "shared_pr_entries": 18,
         "shared_pr_mods": 6,
         "shared_pr_files": 9,
         "original_native_accepted": false,
-        "community_translation_accepted": false,
+        "community_translation_accepted": true,
         "ai_disclosed": true,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "scope": "1 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "scope": "Shared community translation PR. The final diff contains six files across five mods. Submitted counts describe the original proposal; the maintainer revised the final text.",
+        "checked_at": "2026-12-02",
         "mergeable": true,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-08T06:20:23Z",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "final_shared_files": 6,
+        "final_shared_mods": 5
       },
       "original": {
         "author": "Oskar Potocki, Sarg Bjornson, Chowder",
@@ -18400,25 +18662,31 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted_into_community_translation",
         "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
         "contact_url": null,
         "target_kind": "community_translation",
         "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-        "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
         "entries_submitted": 1,
         "shared_pr_entries": 18,
         "shared_pr_mods": 6,
         "shared_pr_files": 9,
         "original_native_accepted": false,
-        "community_translation_accepted": false,
+        "community_translation_accepted": true,
         "ai_disclosed": true,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "scope": "1 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "scope": "Shared community translation PR. The final diff contains six files across five mods. Submitted counts describe the original proposal; the maintainer revised the final text.",
+        "checked_at": "2026-12-02",
         "mergeable": true,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-08T06:20:23Z",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "final_shared_files": 6,
+        "final_shared_mods": 5
       },
       "original": {
         "author": "erdelf, Oskar Potocki, legodude17, Taranchuk, xrushha, Sarg Bjornson, Sir Van, Reann Shepard",
@@ -19691,18 +19959,19 @@
         "github_status": "translation_published",
         "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834796180",
         "workshop_id": "3834796180",
-        "workshop_status": "published_public_page_verification_pending",
+        "workshop_status": "published",
         "release_blockers": [],
         "workshop_title": "Customize Weapon — Russian Translation",
         "workshop_visibility": "public",
         "workshop_submitted_at": "2026-11-06T17:17:42.484781+00:00",
         "steam_sdk_verified_at": "2026-11-06T17:17:57.772951+00:00",
-        "anonymous_page_verified": false,
+        "anonymous_page_verified": true,
         "website_verification_blocker": "Steam Community website returned HTTP 429 during this session.",
         "collection_id": "3830036321",
         "collection_member_verified": true,
         "installation_tested": true,
-        "installation_scope": "Official Steam subscription/download verified all ten payload files byte-exact, followed by actual isolated Workshop-root game load."
+        "installation_scope": "Official Steam subscription/download verified all ten payload files byte-exact, followed by actual isolated Workshop-root game load.",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
         "status": "open",
@@ -19715,7 +19984,7 @@
         "original_native_accepted": false,
         "entries_submitted": 23,
         "fresh_game_test_claimed": true,
-        "response_evidence": "community/outreach-2026-11-06.json",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
         "scope": "23 fields submitted, including four runtime-verified charge nouns. All 23 match the isolated 1.7.5000 control/candidate check with no new errors. Existing PR updated and read back at dec6b152d7974d554ad29a4490c940827106adce.",
         "game_test": {
           "version": "1.7.5000 rev1275",
@@ -19728,10 +19997,10 @@
           "independent_human_proofreading": false,
           "evidence_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/blob/main/mods/vortex.customizeweapon/game-test-evidence.json"
         },
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json"
       },
       "original": {
         "author": "Vortex",
@@ -19983,36 +20252,48 @@
         "github_first_public_commit": "a386b9120f422473c895d475aa35e17f4ea78893",
         "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
         "workshop_updated_at": "2026-11-07T17:12:04.152107+00:00",
-        "anonymous_page_verification_scope": "Historical page access; the 7November content update requires separate current-site verification."
+        "anonymous_page_verification_scope": "Historical page access; the 7November content update requires separate current-site verification.",
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/9",
         "contact_url": null,
         "target_kind": "original_mod",
         "head_sha": "772a66e2863430974efbf8b7577f22fa65949569",
         "submitted_at": "2026-11-07T17:00:31Z",
         "native_xml_submitted": true,
-        "original_native_accepted": false,
+        "original_native_accepted": true,
         "entries_submitted": 2,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/author-actions-2026-11-07.json",
-        "checked_at": "2026-11-07T18:26:00Z",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
         "pr_history": [
           {
             "pr_url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/8",
             "status": "accepted",
             "entries_submitted": 21,
             "original_native_accepted": true,
-            "evidence": "community/native-acceptance-2026-11-07.json"
+            "evidence": "community/native-acceptance-2026-11-07.json",
+            "checked_at": "2026-12-02",
+            "head_sha": "dd820d445b9beb2307555bd9628f6b19bc1d26ab",
+            "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+            "closed_at": "2026-11-06T19:26:53Z",
+            "merged": true,
+            "merged_at": "2026-11-06T19:26:53Z",
+            "merge_commit": "d8fc61b6a8070e9b52ee17c1e55a866b11149c2b"
           }
         ],
         "native_entries_accepted": 21,
         "native_integration_partial": true,
-        "scope": "Two missing MainButtonDef fields proposed; 21 earlier fields already native."
+        "scope": "Two missing MainButtonDef fields proposed; 21 earlier fields already native.",
+        "closed_at": "2026-11-08T05:07:33Z",
+        "merged": true,
+        "merged_at": "2026-11-08T05:07:32Z",
+        "merge_commit": "6c2e05c52b440083431693b55f70cae09239cbca"
       },
       "work_stage": "published_workshop_revision_verified",
       "inventory": {
@@ -20204,21 +20485,25 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "open",
+        "status": "accepted",
         "pr_url": "https://github.com/Zeracronius/DynamicTradeInterface/pull/79",
         "contact_url": null,
         "target_kind": "original_mod",
         "head_sha": "1be2bab4e573295a4830ee7f296046c2e9263ae7",
         "submitted_at": "2026-11-06",
         "native_xml_submitted": true,
-        "original_native_accepted": false,
+        "original_native_accepted": true,
         "entries_submitted": 98,
         "fresh_game_test_claimed": false,
-        "response_evidence": "community/outreach-2026-11-06.json",
-        "checked_at": "2026-11-07 16:53:25 UTC",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
         "mergeable": true,
         "human_change_request_pending": false,
-        "latest_status_evidence": "community/author-status-2026-11-07.json"
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-14T19:01:49Z",
+        "merged": true,
+        "merged_at": "2026-11-14T19:01:49Z",
+        "merge_commit": "32afa000b35be155fa267605ae75d492d33d4b18"
       },
       "original": {
         "author": "Zeracronius",
@@ -20352,25 +20637,25 @@
     "model_held_tasks": 10,
     "private_model_test_values": 473,
     "store_scope_unverified": 0,
-    "technically_checked": 17,
-    "game_tested": 17,
+    "technically_checked": 19,
+    "game_tested": 19,
     "github_metadata_records": 166,
-    "github_published": 17,
-    "workshop_submitted": 17,
-    "workshop_published": 11,
-    "pull_requests": 20,
-    "integration_records": 24,
-    "accepted": 3,
-    "awaiting_rights": 85,
+    "github_published": 19,
+    "workshop_submitted": 19,
+    "workshop_published": 16,
+    "pull_requests": 23,
+    "integration_records": 26,
+    "accepted": 10,
+    "awaiting_rights": 82,
     "needs_update": 13,
-    "freshness_unverified": 149,
+    "freshness_unverified": 147,
     "static_inventory_pass": 129,
     "static_inventory_flagged": 20,
     "static_findings": 49,
     "repository_monitors": 34,
-    "pull_request_monitors": 19,
+    "pull_request_monitors": 22,
     "icon_permission_requests": 2,
-    "workshop_public_pages_verified": 11,
+    "workshop_public_pages_verified": 16,
     "workshop_content_check_pending": 0,
     "workshop_source_monitors": 166
   }

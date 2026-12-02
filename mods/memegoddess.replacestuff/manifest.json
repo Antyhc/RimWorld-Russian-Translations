@@ -8,10 +8,11 @@
   ],
   "rights": {
     "translation": {
-      "status": "unknown",
-      "license": null,
-      "evidence": null,
-      "attribution": null
+      "status": "confirmed",
+      "license": "MIT",
+      "evidence": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff/blob/7b64a3434c0c9905402efb9c594212f73c81528e/LICENSE.txt",
+      "attribution": "Copyright (c) [2025] [Alex Tearse-Doyle]",
+      "scope": "Original text and its native translation under the repository MIT license. The proposal updates the original mod."
     },
     "icon": {
       "status": "unknown",
@@ -37,7 +38,10 @@
   "integration": {
     "status": "not_sent",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": null,
+    "prepared_entries": 7,
+    "checked_base_sha": "7b64a3434c0c9905402efb9c594212f73c81528e",
+    "candidate_scope": "Four new Russian values and three revisions. Waiting for personal proofreading before submission."
   },
   "original": {
     "author": "Uuugggg",
@@ -52,11 +56,11 @@
       "1.6",
       "1.7"
     ],
-    "repository_url": null,
+    "repository_url": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff",
     "repository_candidates": [
       "https://github.com/pardeike/HarmonyRimWorld"
     ],
-    "repository_verification": "not_remote_checked",
+    "repository_verification": "confirmed_package_id_and_workshop_id_with_upstream_source",
     "activity": "not_remote_checked"
   },
   "inventory": {

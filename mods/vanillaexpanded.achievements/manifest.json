@@ -88,7 +88,8 @@
     "published_payload_sha256": "30eb978f526c784f6f155fd93a380bf14767e300f0fd1f556b44abbedbef845f",
     "workshop_update_requires_same_item": true,
     "previous_published_payload_sha256": "735d519c8e99817a451c20890175ff3082adc89f4280e998b2c5324a21f2f1fb",
-    "workshop_update_verified": true
+    "workshop_update_verified": true,
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "not_sent",

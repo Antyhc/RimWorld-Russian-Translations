@@ -6,6 +6,12 @@ Russian localization maintenance for RimWorld mods: missing text, upstream
 contributions and standalone packs with confirmed distribution rights.
 A registry record alone is not an installable release.
 
+## December 2, 2026
+
+Sixteen of our Russian translations are available on Steam Workshop. Vehicle Framework adds 14 interface strings. The game loaded all 14 from a fresh Workshop download. The 54-string Bulk Load For Transporters release is now in this repository. All 54 source strings match the current Steam version. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters) · [Workshop page checks](community/workshop-readback-2026-12-02.json)
+
+Seven of 23 GitHub proposals are open. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. [Proposal outcomes](community/integration-readback-2026-12-02.json) · [Maintainer outreach](community/outreach.json)
+
 <!-- verified-release-summary -->
 On 6 November 2026, **3 new packs** were submitted successfully, listed below. Steam confirmed public visibility and required dependencies; exact downloaded Workshop copies passed isolated game checks. Anonymous access to the new web pages remains unverified because Steam returned HTTP 429. [Current Steam evidence](community/release-status-2026-11-06.json).
 

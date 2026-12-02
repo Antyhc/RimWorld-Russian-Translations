@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "package_id": "ilarion.bulkloadfortransporters",
+  "original_author": "Ilarion",
+  "original_workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908",
+  "license": "MIT",
+  "license_url": "https://github.com/Ilarion33/BulkLoadForTransporters/blob/58b21418054316a28227154b1a3cd9074d06bd37/LICENSE",
+  "copyright": "Copyright(c)2025 Ilarion",
+  "complete_original_notice_retained": "payload/About/License.txt",
+  "own_additions": "Antyhc2026; independently authored Russian text, MIT; disclosed AI authoring/review. No third-party Russian or original code/art/assets copied.",
+  "source_variant_scope": "Steam installed54 and upstream GitHub52 both identify Ilarion.BulkLoadForTransporters; version-specific source distinction recorded; no assumption that English word counts match."
+}

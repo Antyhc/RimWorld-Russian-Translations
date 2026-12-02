@@ -1,24 +1,25 @@
 {
   "name": "RimWorld — Russian Translations Collection",
-  "status": "existing_collection_membership_verified_website_private",
+  "status": "public_api_verified_website_content_check_pending",
   "workshop_id": "3830036321",
   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321",
   "published_translation_ids": [
     "3830000511",
-    "3828883103",
     "3830035919",
-    "3828790822",
+    "3828883103",
     "3830014953",
     "3830009448",
-    "3828790757",
+    "3828790822",
     "3830022947",
     "3830032379",
     "3830010549",
+    "3828790757",
     "3830050048",
-    "3830078437",
     "3834788420",
     "3834796180",
-    "3834810607"
+    "3834810607",
+    "3835889134",
+    "3849592957"
   ],
   "membership_automation": "Official SteamUGC AddDependency and RemoveDependency with fresh membership readback.",
   "website_publication_verified": false,
@@ -28,17 +29,16 @@
     "original_art_used": false,
     "sha256": "1e0d06c154f626c71899277e16cd6c50ccdfb8b5eae7c5a901c72b4fb2ba665b"
   },
-  "website_blocker": "Owner SDK confirms private visibility2 on7November; browser management is unavailable because the Windows browser URL policy is unsupported.",
-  "website_checked_at": "2026-10-30T10:04:54.337145+00:00",
+  "website_blocker": "Steam accepted the collection for publication. The public API lists all 16 releases. The anonymous collection page is awaiting Steam's automatic content check.",
+  "website_checked_at": "2026-12-02T13:28:46.6339184Z",
   "legacy_unpublished_native_draft": {
     "workshop_id": "3828791160",
     "website_publication_verified": false,
     "retained_without_deletion": true,
     "superseded_reason": "Native-created draft had incorrect web-collection creation context and failed owner web save; replaced through the official web wizard. No duplicate public collection or translation items created."
   },
-  "membership_checked_at": "2026-11-07T17:21:43.207482+00:00",
-  "membership_evidence": "community/workshop-state-2026-11-07.json",
-  "currently_unavailable_member_ids": [
-    "3830078437"
-  ]
+  "membership_checked_at": "2026-12-02T13:28:46.6339184Z",
+  "membership_evidence": "community/workshop-readback-2026-12-02.json",
+  "currently_unavailable_member_ids": [],
+  "website_evidence": "community/workshop-readback-2026-12-02.json"
 }

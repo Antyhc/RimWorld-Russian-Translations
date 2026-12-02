@@ -37,7 +37,17 @@
   "integration": {
     "status": "not_sent",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": null,
+    "proposal_review": {
+      "date": "2026-12-02",
+      "base_sha": "ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
+      "entries": 80,
+      "source": "https://github.com/MemeGoddess/GiddyUp2/tree/ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
+      "static_checks": "English, native Russian, format arguments and current usage checked; revised Russian text ready for contributor proofreading.",
+      "ai_assisted": true,
+      "contributor_proofread": false,
+      "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193"
+    }
   },
   "original": {
     "author": "Roolo, Owlchemist, dav9670, Meme Goddess",

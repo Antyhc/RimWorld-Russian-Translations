@@ -1,0 +1,6 @@
+Original mod: Bulk Load For Transporters by Ilarion.
+Original Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908
+Original text: MIT, Copyright(c)2025 Ilarion. Complete notice retained in License.txt.
+Russian additions: independently authored by Antyhc,2026, MIT; AI-assisted authoring and semantic review with OpenAI Codex.
+54current keyed values;3removed old keys are excluded. No original code, DLL, art, or third-party Russian copied.
+No new game test, independent human proofreading, or colony gameplay test claimed.

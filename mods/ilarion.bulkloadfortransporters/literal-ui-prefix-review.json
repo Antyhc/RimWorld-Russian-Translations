@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "package_id": "ilarion.bulkloadfortransporters",
+  "review_type": "literal_ui_prefix",
+  "entries": [
+    {
+      "key": "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip",
+      "source_hash": "8a83566ee812b40b78349a4fd752873f2fb4226a49390a042100f95647ff2a59",
+      "source_prefix": "[Recommended]",
+      "translated_prefix": "[Рекомендуется]",
+      "source_text": "[Recommended] This option ensures the mod can be safely removed from a save game.\\n\\nWhen enabled, any ongoing bulk loading jobs will be safely interrupted whenever you save the game. This prevents game-breaking freezes when you load that save after uninstalling this mod.\\n\\nIf you do not intend to uninstall this mod, you can disable this option to prevent ongoing loading jobs from being interrupted by saving.",
+      "literal_ui_prefix_confirmed": true,
+      "reviewer": "OpenAI Codex (AI-assisted source and semantic review)",
+      "review_reason": "This leading bracketed word is a recommendation label in a mod settings tooltip. It is visible text, not a runtime variable. Only this exact prefix is translated; all other source tokens and tags retain normal validation.",
+      "actual_Russian_game_readback_verified": true,
+      "settings_panel_visually_inspected": false
+    },
+    {
+      "key": "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip",
+      "source_hash": "ec63cab6291459c50cc0eb04ac1cd5e2cfda79328f6d99e6f2a07597a4ffacb9",
+      "source_prefix": "[Recommended]",
+      "translated_prefix": "[Рекомендуется]",
+      "source_text": "[Recommended] Periodically checks for and drops items from the Pick Up And Haul inventories of pawns who are incapable of hauling. This prevents items from getting \"soft-locked\" on non-haulers.",
+      "literal_ui_prefix_confirmed": true,
+      "reviewer": "OpenAI Codex (AI-assisted source and semantic review)",
+      "review_reason": "This leading bracketed word is a recommendation label in a mod settings tooltip. It is visible text, not a runtime variable. Only this exact prefix is translated; all other source tokens and tags retain normal validation.",
+      "actual_Russian_game_readback_verified": true,
+      "settings_panel_visually_inspected": false
+    }
+  ],
+  "independent_human_proofreading": false
+}

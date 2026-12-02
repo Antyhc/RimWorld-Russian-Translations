@@ -35,21 +35,25 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "open",
+    "status": "accepted",
     "pr_url": "https://github.com/Zeracronius/DynamicTradeInterface/pull/79",
     "contact_url": null,
     "target_kind": "original_mod",
     "head_sha": "1be2bab4e573295a4830ee7f296046c2e9263ae7",
     "submitted_at": "2026-11-06",
     "native_xml_submitted": true,
-    "original_native_accepted": false,
+    "original_native_accepted": true,
     "entries_submitted": 98,
     "fresh_game_test_claimed": false,
-    "response_evidence": "community/outreach-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json"
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+    "closed_at": "2026-11-14T19:01:49Z",
+    "merged": true,
+    "merged_at": "2026-11-14T19:01:49Z",
+    "merge_commit": "32afa000b35be155fa267605ae75d492d33d4b18"
   },
   "original": {
     "author": "Zeracronius",
