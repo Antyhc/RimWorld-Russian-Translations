@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T16:45:07.126420+00:00",
+  "scope": "Thirteen selected English values in Vanilla Expanded Framework 1.7 on Steam, item 2023507013.",
+  "strings": {
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.0": "51ee83ea378cec770319fb73a92590f5d8db59de8be1d6e16afdcc25046ad265",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.1": "18f941dc74e8cebac3f9b2cb8d1ed83bbdc6b5cdcdc8ca4edd4167cd3681b5cd",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.2": "c856561269d8582b48f37a9ee135fbe988991aeba9bbeb985b50bc80be379ef0",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.3": "a70c54a93cddd1f3f85bf6235608f550685d4fcb6cb0a334cfe7f738a04c208c",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.4": "e2529f55729c3c5a3a2aa5044fe77790aa4cc2b5664d8fdb87edd266acaeeaf7",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.5": "be42deb8a61657b12dc96235809a5c5bc21452cd0f004179127578cdc32fbabb",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.6": "1e20658357e8d070bfb592e3f479b72c856165914a23b32b8fba5f55d99aaecf",
+    "DefInjected|StatDef|VEF_NuzzleIntervalFactor.description": "c58c295fb24bcd2bb2f4d989b23da03ddc36367eff548c1f2b1ca2ae5a9247e9",
+    "DefInjected|StatDef|VEF_NuzzleIntervalFactor.label": "b217cfb4732b297c4d0b2eb01bd86f609397f880f1cd8b9dc2e2f5103cc4ce64",
+    "Keyed|PipeSystem_TurretResourceOff": "268f9d5afd6c815d1c10b3b53476fc26df6b38028fb1466685b15b5b7d6cf508",
+    "Keyed|VGE_StatsReport_Below50Health": "0dce0f7a1460ddd2538eefef41eeecc368fcc949898477c4594d6aacbc2df5b3",
+    "Keyed|VGE_StatsReport_Day": "498c9e3db38334fd91dee68649bb0b13824bb45c6f5865745347497da8d1895a",
+    "Keyed|VGE_StatsReport_Night": "8d9e3458461b9a1e527de4be53f7ea1df15005e19094a11f408de84ae54b6acb"
+  },
+  "signatures": {
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.0": {
+      "source_hash": "51ee83ea378cec770319fb73a92590f5d8db59de8be1d6e16afdcc25046ad265",
+      "tokens": [
+        "[charging]",
+        "[crushed]"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.1": {
+      "source_hash": "18f941dc74e8cebac3f9b2cb8d1ed83bbdc6b5cdcdc8ca4edd4167cd3681b5cd",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.2": {
+      "source_hash": "c856561269d8582b48f37a9ee135fbe988991aeba9bbeb985b50bc80be379ef0",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.3": {
+      "source_hash": "a70c54a93cddd1f3f85bf6235608f550685d4fcb6cb0a334cfe7f738a04c208c",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.4": {
+      "source_hash": "e2529f55729c3c5a3a2aa5044fe77790aa4cc2b5664d8fdb87edd266acaeeaf7",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.5": {
+      "source_hash": "be42deb8a61657b12dc96235809a5c5bc21452cd0f004179127578cdc32fbabb",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.6": {
+      "source_hash": "1e20658357e8d070bfb592e3f479b72c856165914a23b32b8fba5f55d99aaecf",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|StatDef|VEF_NuzzleIntervalFactor.description": {
+      "source_hash": "c58c295fb24bcd2bb2f4d989b23da03ddc36367eff548c1f2b1ca2ae5a9247e9",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "DefInjected|StatDef|VEF_NuzzleIntervalFactor.label": {
+      "source_hash": "b217cfb4732b297c4d0b2eb01bd86f609397f880f1cd8b9dc2e2f5103cc4ce64",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|PipeSystem_TurretResourceOff": {
+      "source_hash": "268f9d5afd6c815d1c10b3b53476fc26df6b38028fb1466685b15b5b7d6cf508",
+      "tokens": [
+        "{RESOURCENAME}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VGE_StatsReport_Below50Health": {
+      "source_hash": "0dce0f7a1460ddd2538eefef41eeecc368fcc949898477c4594d6aacbc2df5b3",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VGE_StatsReport_Day": {
+      "source_hash": "498c9e3db38334fd91dee68649bb0b13824bb45c6f5865745347497da8d1895a",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VGE_StatsReport_Night": {
+      "source_hash": "8d9e3458461b9a1e527de4be53f7ea1df15005e19094a11f408de84ae54b6acb",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    }
+  }
+}

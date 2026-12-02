@@ -8,9 +8,11 @@
 
 ## 2 декабря 2026 года
 
-В Steam Workshop доступны 16 наших русификаторов. Новый пакет для Vehicle Framework добавляет 14 строк. Игра загрузила все 14 из скачанной копии. Для Bulk Load For Transporters в репозитории теперь доступен выпуск из 54 строк. Все 54 английских исходника совпали с текущей версией мода в Steam. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters) · [Проверка страниц Workshop](community/workshop-readback-2026-12-02.json)
+В Steam Workshop доступны 17 наших русификаторов. Новый пакет Vanilla Expanded Framework добавляет 13 строк. В проверке скачанной копии игра загрузила все 13. В публичной коллекции собраны все 17 действующих выпусков. [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Проверка страниц Workshop](community/workshop-readback-2026-12-02.json)
 
-Из 25 предложений на GitHub открыты девять. Десять PR с переводами вошли в оригинальные моды. Автор Map Preview включил перевод вручную. Ещё два PR приняты в перевод сообщества, а Loading Progress добавил ссылку в README. Два PR закрыты без слияния. В Steam отправлены шесть предложений авторам модов и русификаторов, включая Hegemony и Tucked Furniture. [Статусы предложений](community/integration-readback-2026-12-02.json) · [Обращения к авторам](community/outreach.json)
+Из 28 предложений на GitHub открыты 12. Десять PR с переводами вошли в оригинальные моды. Автор Map Preview включил перевод вручную. Ещё два PR приняты в перевод сообщества, а Loading Progress добавил ссылку в README. Два PR закрыты без слияния. В Steam 19 авторов и переводчиков получили предложения 2 декабря. В русских пакетах Humanoid Alien Races и Tucked Furniture обновлённые поля подтверждены скачанными файлами. Переводчица Hot Spring проверит подпись при обновлении. В обсуждениях на GitHub предложены две строки Misc. Training и 24 значения Vanilla Cooking Expanded. [Статусы предложений](community/integration-readback-2026-12-02.json) · [Обращения к авторам](community/outreach.json)
+
+В скачанном пакете Vehicle Framework проверены 14 из 14 строк. В репозитории также доступен Bulk Load For Transporters с 54 исходными строками, сверенными с текущим модом в Steam. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters)
 
 <!-- verified-release-summary -->
 6 ноября 2026 года опубликованы **3 новых пакета**, перечисленных ниже. Steam подтвердил загрузку, публичную видимость и зависимости; точные скачанные Workshop-копии прошли отдельные игровые проверки. Проверка доступа к новым веб-страницам пока задержана ответом Steam HTTP 429. [Фактическое состояние Steam](community/release-status-2026-11-06.json).
@@ -112,12 +114,7 @@ YART остаётся открытым, запросов исправлений 
 PR открыт; выполнена статическая смысловая проверка и проверка переменных,
 новый игровой тест и подтверждение совместимости с 1.7 не заявляются.
 
-[Коллекция 3830036321](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
-создана официальным веб-мастером: собственная обложка, двуязычное описание,
-Steam API подтвердил 15 ссылок в коллекции, включая недоступный Cooking. Она остаётся закрытой: кнопка публикации
-не завершает действие, а Steam API возвращает 15 «Доступ запрещён». Публичная доступность не заявляется;
-используйте прямые ссылки на моды выше. Ранний неудачный нативный черновик
-3828791160 сохранён и больше не является текущей коллекцией.
+Коллекция доступна без входа. На 2 декабря в ней 17 выпусков. [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
 
 ## Установка
 

@@ -113,9 +113,14 @@
     "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/issues/50",
+    "entries_offered": 24,
+    "recipient": "OneCodeUnit",
+    "target_kind": "community_translation",
+    "scope": "Offered the maintainers two existing dictionaries with six and eighteen PipeSystem.ProcessDef values. No overlap with either existing dictionary at 3d3fa7c.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "Oskar Potocki, Sarg Bjornson, Chowder",

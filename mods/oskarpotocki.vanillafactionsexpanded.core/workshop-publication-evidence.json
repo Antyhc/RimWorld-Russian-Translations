@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-02T16:49:08.325346+00:00",
+  "api_and_page": {
+    "checked_at": "2026-12-02T16:47:58.5252974+00:00",
+    "id": "3849690645",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645",
+    "anonymous_http": 200,
+    "anonymous_title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
+    "anonymous_page_verified": true,
+    "steam_api_result": 1,
+    "visibility": 0,
+    "banned": 0,
+    "collection_api_member": true,
+    "collection": "3830036321",
+    "collection_api_items": 17
+  },
+  "item_id": "3849690645",
+  "dependencies": [
+    "2009463077",
+    "2023507013"
+  ],
+  "owner_confirmed": true,
+  "collection_id": "3830036321",
+  "membership_verified": true,
+  "workshop_copy": {
+    "verified_at": "2026-12-02T16:49:08.325346+00:00",
+    "steam_id": "3849690645",
+    "depot_manifest": "1321158547477302299",
+    "method": "Anonymous SteamCMD workshop_download_item, full SHA256 comparison, then actual readback from a fresh isolated RimWorld Biotech profile with the current Russian provider.",
+    "workshop_copy_files": 6,
+    "workshop_copy_digest": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7",
+    "identical_to_validated_release": true,
+    "loaded_russian_keys": 13,
+    "added_localization_errors": 0,
+    "source_control_localization_errors": 25,
+    "game": "1.7.5026 rev1164",
+    "loaded_translation_package_id": "antyhc.russian.oskarpotocki.vanillafactionsexpanded.core",
+    "target_original": "oskarpotocki.vanillafactionsexpanded.core",
+    "capture_sha256": "c108e458be0f80a8b61dafaa836fa2f7d2a1e43f47040ed00e69aa3f939a0a41",
+    "main_modsconfig_preserved": true,
+    "personal_subscription_changed": false,
+    "grammar_successful_resolutions": 128,
+    "workshop_grammar_sha256": "17c4a4e924bd3edf0dcc29a8b50511d352608a4933d2adce8160f653c89fe678",
+    "extended_gameplay_tested": false
+  },
+  "website_collection_publication_verified": true,
+  "website_collection_evidence": "community/workshop-readback-2026-12-02.json",
+  "description_updated_with_workshop_verification_and_upstream_pr": true
+}

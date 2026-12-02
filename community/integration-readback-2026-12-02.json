@@ -334,6 +334,48 @@
       "modified_translation_files": [
         "Mods/HugsLib/Languages/Russian/Keyed/Russian.xml"
       ]
+    },
+    {
+      "url": "https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1",
+      "state": "open",
+      "created_at": "2026-12-02T16:04:20Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1676517207248cfcf3c46f730c819dba3665e218",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "_Mod/LWM.DeepStorage/Languages/Russian/Keyed/LWM.ListerHaulables.xml"
+      ]
+    },
+    {
+      "url": "https://github.com/Zhuma5/XenotypeSummary/pull/1",
+      "state": "open",
+      "created_at": "2026-12-02T16:03:49Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1c02d317fd9fc350ed49d7d67fe8d29e0156204e",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Languages/Russian/Keyed/Keys.xml"
+      ]
+    },
+    {
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49",
+      "state": "open",
+      "created_at": "2026-12-02T16:59:39Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1c166989db1330d98c37947564f01e1d73549fab",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/DefInjected/RulePackDef/VEF_Update202612_Russian.xml",
+        "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/DefInjected/StatDef/VEF_Update202612_Russian.xml",
+        "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/Keyed/VEF_Update202612_Russian.xml",
+        "Vanilla Expanded Framework Russian Language Pack/LoadFolders.xml"
+      ]
     }
   ],
   "gravship_excluded_from_final_pr47": "https://github.com/OneCodeUnit/VanillaRussianExpanded/commit/0cc65add5d8e9cae74d9caab30fd71660de20103"

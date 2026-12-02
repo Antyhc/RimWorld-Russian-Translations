@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:35:49+00:00",
+  "generated_at": "2026-12-02T17:50:15+00:00",
   "scope": "Static files only; no RimWorld game test is performed.",
   "release_gates": false,
   "mods": [
@@ -692,10 +692,8 @@
     {
       "package_id": "oskarpotocki.vanillafactionsexpanded.core",
       "errors": [],
-      "warnings": [
-        "payload_missing"
-      ],
-      "language_entries": 0,
+      "warnings": [],
+      "language_entries": 13,
       "release_eligible": false
     },
     {

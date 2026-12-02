@@ -8,9 +8,11 @@ A registry record alone is not an installable release.
 
 ## December 2, 2026
 
-Sixteen of our Russian translations are available on Steam Workshop. Vehicle Framework adds 14 interface strings. The game loaded all 14 from a fresh Workshop download. The 54-string Bulk Load For Transporters release is now in this repository. All 54 source strings match the current Steam version. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters) · [Workshop page checks](community/workshop-readback-2026-12-02.json)
+Seventeen of our Russian translations are available on Steam Workshop. Vanilla Expanded Framework adds 13 strings. The game loaded all 13 from a fresh Workshop download. The public collection lists all 17 available releases. [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Workshop page checks](community/workshop-readback-2026-12-02.json)
 
-Nine of 25 GitHub proposals are open. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. Six offers were sent to mod and translation maintainers on Steam, including Hegemony and Tucked Furniture. [Proposal outcomes](community/integration-readback-2026-12-02.json) · [Maintainer outreach](community/outreach.json)
+Twelve of 28 GitHub proposals are open. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. Nineteen mod and translation maintainers received offers on Steam on December 2. Fresh Workshop downloads confirm the edits to Humanoid Alien Races and Tucked Furniture. The Hot Spring translator will review the caption at the next update. Two Misc. Training entries and 24 Vanilla Cooking Expanded values were offered in GitHub discussions. [Proposal outcomes](community/integration-readback-2026-12-02.json) · [Maintainer outreach](community/outreach.json)
+
+The downloaded Vehicle Framework package passed checks for all 14 strings. The Bulk Load For Transporters release in this repository has 54 strings checked against the current Steam mod. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters)
 
 <!-- verified-release-summary -->
 On 6 November 2026, **3 new packs** were submitted successfully, listed below. Steam confirmed public visibility and required dependencies; exact downloaded Workshop copies passed isolated game checks. Anonymous access to the new web pages remains unverified because Steam returned HTTP 429. [Current Steam evidence](community/release-status-2026-11-06.json).
@@ -108,12 +110,7 @@ offers 41 Russian values and retains the `Vanilla` name: 42 IDs in two XML files
 The PR is open, with static semantic/token QA only; no new game test or 1.7
 compatibility certification is claimed.
 
-[Collection 3830036321](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
-was created through the official web wizard with our cover, bilingual description
-and 15 member IDs verified through the Steam API, including the unavailable Cooking item. It remains private: the Publish button does not complete,
-and native visibility-only submission returns 15 AccessDenied. Public availability
-is not claimed; use direct item links above. Earlier failed native draft 3828791160
-is retained and superseded.
+The Steam collection is publicly accessible and lists 17 releases as of December 2. [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
 
 ## Installation
 

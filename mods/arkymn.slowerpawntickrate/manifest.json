@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178395541",
+    "entries_offered": 16,
+    "recipient": "Arky",
+    "target_kind": "original_author",
+    "scope": "Native integration offered for sixteen settings; separate publication permission requested.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "Arkymn",

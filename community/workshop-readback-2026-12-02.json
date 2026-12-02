@@ -1,6 +1,6 @@
 {
   "prior_items_checked_at": "2026-12-02T13:26:25.5819119Z",
-  "new_item_checked_at": "2026-12-02T13:27:10.9111071Z",
+  "new_item_checked_at": "2026-12-02T16:47:58.5252974+00:00",
   "items": [
     {
       "id": "3834810607",
@@ -11,7 +11,9 @@
       "api_title": "Hospital — Russian Translation",
       "http": 200,
       "anonymous_title": "Hospital — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830000511",
@@ -22,7 +24,9 @@
       "api_title": "Blood Animations — Russian Translation",
       "http": 200,
       "anonymous_title": "Blood Animations — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3828883103",
@@ -33,7 +37,9 @@
       "api_title": "Mechanoid Upgrades — Russian Translation",
       "http": 200,
       "anonymous_title": "Mechanoid Upgrades — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3835889134",
@@ -44,7 +50,9 @@
       "api_title": "Bulk Load For Transporters — Russian Translation",
       "http": 200,
       "anonymous_title": "Bulk Load For Transporters — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830035919",
@@ -55,7 +63,9 @@
       "api_title": "Loading Progress — Russian (399 strings)",
       "http": 200,
       "anonymous_title": "Loading Progress — Russian (399 strings)",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3834788420",
@@ -66,7 +76,9 @@
       "api_title": "Clean Command Bar — Russian Translation",
       "http": 200,
       "anonymous_title": "Clean Command Bar — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3828790822",
@@ -77,7 +89,9 @@
       "api_title": "Smart Medicine - Continued — Russian Translation",
       "http": 200,
       "anonymous_title": "Smart Medicine - Continued — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3828790605",
@@ -88,7 +102,9 @@
       "api_title": null,
       "http": 0,
       "anonymous_title": "",
-      "anonymous_page_verified": false
+      "anonymous_page_verified": false,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830050048",
@@ -99,7 +115,9 @@
       "api_title": "Vanilla Factions Expanded - Empire — Russian supplement (12 strings)",
       "http": 200,
       "anonymous_title": "Vanilla Factions Expanded - Empire — Russian supplement (12 strings)",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830014953",
@@ -110,7 +128,9 @@
       "api_title": "Reel's Expanded Storage — Russian Translation",
       "http": 200,
       "anonymous_title": "Reel's Expanded Storage — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830009448",
@@ -121,7 +141,9 @@
       "api_title": "Reel's Turret Pipeline — Russian Translation",
       "http": 200,
       "anonymous_title": "Reel's Turret Pipeline — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3828790757",
@@ -132,7 +154,9 @@
       "api_title": "Yet Another Research Tree (YART) — Russian Translation",
       "http": 200,
       "anonymous_title": "Yet Another Research Tree (YART) — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3828790442",
@@ -143,7 +167,9 @@
       "api_title": null,
       "http": 0,
       "anonymous_title": "",
-      "anonymous_page_verified": false
+      "anonymous_page_verified": false,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830022947",
@@ -154,7 +180,9 @@
       "api_title": "Vanilla Achievements Expanded — Russian Translation",
       "http": 200,
       "anonymous_title": "Vanilla Achievements Expanded — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830032379",
@@ -165,7 +193,9 @@
       "api_title": "Vanilla Traits Expanded — Russian completion (2 captions)",
       "http": 200,
       "anonymous_title": "Vanilla Traits Expanded — Russian completion (2 captions)",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830078437",
@@ -176,7 +206,9 @@
       "api_title": null,
       "http": 0,
       "anonymous_title": "",
-      "anonymous_page_verified": false
+      "anonymous_page_verified": false,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3834796180",
@@ -187,7 +219,9 @@
       "api_title": "Customize Weapon — Russian Translation",
       "http": 200,
       "anonymous_title": "Customize Weapon — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3830010549",
@@ -198,7 +232,9 @@
       "api_title": "WVC - Work Modes — Russian Translation",
       "http": 200,
       "anonymous_title": "WVC - Work Modes — Russian Translation",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:26:25.5819119Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     },
     {
       "id": "3849592957",
@@ -209,15 +245,28 @@
       "http": 200,
       "api_title": "Vehicle Framework — Russian 1.7 supplement (14 strings)",
       "anonymous_title": "Vehicle Framework — Russian 1.7 supplement (14 strings)",
-      "anonymous_page_verified": true
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T13:27:10.9111071Z",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
+    },
+    {
+      "id": "3849690645",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645",
+      "http": 200,
+      "anonymous_title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
+      "anonymous_page_verified": true,
+      "anonymous_page_checked_at": "2026-12-02T16:47:58.5252974+00:00",
+      "result": 1,
+      "visibility": 0,
+      "banned": 0,
+      "api_title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
+      "api_checked_at": "2026-12-02T17:37:47.260360+00:00"
     }
   ],
   "collection": {
-    "checked_at": "2026-12-02T13:28:46.6339184Z",
+    "checked_at": "2026-12-02T17:37:47.260360+00:00",
     "collection_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321",
     "owner_web_publish_submitted": true,
-    "owner_web_after_submit": "Automatic content-check banner",
-    "owner_web_displayed_items": 16,
     "public_api": [
       {
         "publishedfileid": "3830036321",
@@ -229,6 +278,13 @@
       {
         "publishedfileid": "3849592957",
         "title": "Vehicle Framework — Russian 1.7 supplement (14 strings)",
+        "result": 1,
+        "visibility": 0,
+        "banned": 0
+      },
+      {
+        "publishedfileid": "3849690645",
+        "title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
         "result": 1,
         "visibility": 0,
         "banned": 0
@@ -251,11 +307,18 @@
       "3834796180",
       "3834810607",
       "3835889134",
-      "3849592957"
+      "3849592957",
+      "3849690645"
     ],
-    "anonymous_web_title": "Steam Community :: Error",
+    "anonymous_web_title": "Steam Workshop::RimWorld — Russian Translations Collection",
     "anonymous_web_status": 200,
-    "anonymous_web_displayed_vehicle": false,
-    "anonymous_web_verified": false
+    "anonymous_web_verified": true,
+    "owner_web_check": {
+      "checked_at": "2026-12-02T13:28:46.6339184Z",
+      "displayed_items": 16,
+      "message": "Automatic content-check banner"
+    },
+    "anonymous_web_checked_at": "2026-12-02T17:12:12.6705743Z",
+    "anonymous_web_displayed_vef": true
   }
 }

@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611939083#comment_567052848806818878",
+    "entries_offered": 1,
+    "recipient": "FarTresh",
+    "target_kind": "community_translation",
+    "scope": "Offered wording for a cost breakdown with two placeholders to the Russian provider.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "PCR、114、梓磐谷客、伊贝森、Marukun",

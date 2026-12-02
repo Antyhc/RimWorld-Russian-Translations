@@ -739,11 +739,15 @@
       "package_id": "erdelf.humanoidalienraces",
       "channel": "steam_workshop_comment",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713642245",
-      "status": "awaiting_response",
+      "status": "accepted_into_community_translation",
       "date": "2026-12-02",
       "target_kind": "community_translation",
       "physical_key": "HAR_StartingHumanlikes.label",
-      "runtime_key": "StartingHumanlikes.label"
+      "runtime_key": "StartingHumanlikes.label",
+      "response_status": "accepted_into_community_translation",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713649834",
+      "respondent": "kamikadza13",
+      "downloaded_updated_fields_verified": 1
     },
     {
       "package_id": "ferny.betterarchitect",
@@ -797,11 +801,15 @@
       "channel": "steam_workshop_comment",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3733404700#comment_563675149083170472",
       "target_kind": "community_translation",
-      "status": "awaiting_response",
+      "status": "acknowledged_for_future_review",
       "date": "2026-12-02",
       "entries_offered": 1,
       "field": "Ferny_GMHotSpring.label",
-      "provider_workshop_id": "3733404700"
+      "provider_workshop_id": "3733404700",
+      "response_status": "acknowledged_for_future_review",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3733404700#comment_563675149083187566",
+      "respondent": "Nanamy",
+      "downloaded_updated_fields_verified": 0
     },
     {
       "package_id": "andromeda.usefulmarks",
@@ -857,7 +865,7 @@
       "channel": "steam_workshop_comment",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831208195#comment_565926948898930093",
       "date": "2026-12-02",
-      "status": "awaiting_response",
+      "status": "accepted_into_community_translation",
       "target_kind": "community_translation",
       "recipient": "Menorra",
       "sample_field": "TuckedFurniture_Settings_AllowNonMinifiable_Label",
@@ -869,7 +877,217 @@
         "TuckedFurniture_Settings_AllowNonMinifiable_Tooltip"
       ],
       "entries_offered": 2,
-      "provider_workshop_id": "3831208195"
+      "provider_workshop_id": "3831208195",
+      "response_status": "accepted_into_community_translation",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831208195#comment_565926948898930815",
+      "respondent": "Menorra",
+      "downloaded_updated_fields_verified": 2
+    },
+    {
+      "package_id": "lwm.deepstorage",
+      "channel": "github_pull_request",
+      "url": "https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1",
+      "date": "2026-12-02",
+      "status": "open",
+      "entries_submitted": 2,
+      "target_kind": "original_mod",
+      "head_sha": "1676517207248cfcf3c46f730c819dba3665e218",
+      "base_branch": "experimental"
+    },
+    {
+      "package_id": "zhuma.xenotypesummary",
+      "channel": "github_pull_request",
+      "url": "https://github.com/Zhuma5/XenotypeSummary/pull/1",
+      "date": "2026-12-02",
+      "status": "open",
+      "entries_submitted": 50,
+      "target_kind": "original_mod",
+      "head_sha": "1c02d317fd9fc350ed49d7d67fe8d29e0156204e",
+      "base_branch": "master"
+    },
+    {
+      "package_id": "arkymn.slowerpawntickrate",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178395541",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 16,
+      "target_kind": "original_author",
+      "recipient": "Arky",
+      "scope": "Native integration offered for sixteen settings; separate publication permission requested.",
+      "previous_comments_checked": 416,
+      "standalone_permission_requested": true,
+      "permission_received": false
+    },
+    {
+      "package_id": "hailuan.cathiss",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3523843973#comment_562549249178395563",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 9,
+      "target_kind": "original_author",
+      "recipient": "HaiLuan",
+      "scope": "Nine independently authored Russian entries offered for native integration.",
+      "previous_comments_checked": 276
+    },
+    {
+      "package_id": "als.gravtech",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3545374124#comment_565926948898937656",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "original_author",
+      "recipient": "Alsariul",
+      "scope": "Two native gaps reported with Russian label suggestions for the gravity lens and the gravity beam.",
+      "previous_comments_checked": 270
+    },
+    {
+      "package_id": "ninagoblin.nooneleftbehind",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3536586707#comment_567052848806817038",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 7,
+      "target_kind": "current_continuation_author",
+      "recipient": "Mia Goblin",
+      "scope": "Seven settings offered to the current continuation maintainer after checking the matching keys and original source text.",
+      "previous_comments_checked": 59
+    },
+    {
+      "package_id": "haplo.miscellaneous.training",
+      "channel": "github_issue_comment",
+      "url": "https://github.com/HaploX1/RimWorld-Miscellaneous_Mods/issues/21#issuecomment-7351692909",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "original_author",
+      "recipient": "HaploX1",
+      "scope": "Two Russian entries submitted in an issue comment on the author's repository."
+    },
+    {
+      "package_id": "ht.lunartika",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834944785#comment_568178748713654676",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "affected_xml_files": 6,
+      "target_kind": "community_translation",
+      "recipient": "RIMHUB",
+      "scope": "Reported six invalid XML files to the Russian provider and a tested in-memory correction for the unescaped color tags."
+    },
+    {
+      "package_id": "breadmo.cinders",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3486182287#comment_563675149083190475",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "community_translation",
+      "recipient": "Nanamy",
+      "scope": "Offered two storyteller keys to the Russian provider, preserving the {0} placeholder."
+    },
+    {
+      "package_id": "har.mugirlrace",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611939083#comment_567052848806818878",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 1,
+      "target_kind": "community_translation",
+      "recipient": "FarTresh",
+      "scope": "Offered wording for a cost breakdown with two placeholders to the Russian provider."
+    },
+    {
+      "package_id": "6224y.onewithdeath",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3833632747#comment_562549249178397144",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "community_translation",
+      "recipient": "ded",
+      "scope": "Offered two hand labelNoLocation values to the Russian provider."
+    },
+    {
+      "package_id": "oskarpotocki.vanillafactionsexpanded.core",
+      "channel": "github_pull_request",
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49",
+      "date": "2026-12-02",
+      "status": "open",
+      "entries_submitted": 13,
+      "target_kind": "community_translation",
+      "head_sha": "1c166989db1330d98c37947564f01e1d73549fab",
+      "base_branch": "main"
+    },
+    {
+      "package_id": "lotusland.weaponupgrade",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3465939808#comment_571556448434177445",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 1,
+      "target_kind": "community_translation",
+      "recipient": "Kotobike",
+      "scope": "Reported a malformed key. The opening and closing Very Easy.label tags should both read VeryEasy.label. Five settings then parse."
+    },
+    {
+      "package_id": "salvador143.shuttledock",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3670324783#comment_570430548526309474",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "community_translation",
+      "recipient": "Treblya",
+      "scope": "Offered two settings for disabling the image, both absent from the downloaded XML."
+    },
+    {
+      "package_id": "lingluo.giantcrop",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506972031#comment_570430548526309491",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 3,
+      "target_kind": "community_translation",
+      "recipient": "Micharduio",
+      "scope": "Offered three giant plant labels missing from both examined Russian providers."
+    },
+    {
+      "package_id": "vanillaexpanded.vgeneticse",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2869438250#comment_564801048991034275",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "community_translation",
+      "recipient": "PiaRex",
+      "scope": "Offered two DamageDef messages. A follow-up clarified how names inflect in Russian. Other static misses remain unverified.",
+      "followup_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2869438250#comment_564801048991034300"
+    },
+    {
+      "package_id": "vanillaexpanded.vcooke",
+      "channel": "github_issue",
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/issues/50",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 24,
+      "target_kind": "community_translation",
+      "recipient": "OneCodeUnit",
+      "scope": "Offered the maintainers two existing dictionaries with six and eighteen PipeSystem.ProcessDef values. No overlap with either existing dictionary at 3d3fa7c."
+    },
+    {
+      "package_id": "xmb.ancientthreat.mo",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985#comment_562549249178401378",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "entries_offered": 2,
+      "target_kind": "original_author",
+      "recipient": "BreadMO",
+      "scope": "Offered two verified original labels, MutantDef/BreadMo_AAT_Mo.label and ThingDef/Bullet_556SABOT.label, checked against the current 1.7 source and provider 3488301098.",
+      "previous_comments_checked": 492
     }
   ]
 }

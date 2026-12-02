@@ -2,11 +2,11 @@
 
 Generated from `mods/*/manifest.json` by `python scripts/rwtranslations.py registry`.
 
-Last inventory generation (UTC): 2026-12-02T14:35:49+00:00
+Last inventory generation (UTC): 2026-12-02T17:50:14+00:00
 
 The registry tracks **168 mods**: 156 saved-store records and 10 additional draft/review metadata records; 2 records have unverified store scope. Saved stores can also contain unfinished drafts. Original and translation package IDs are separate namespaces. Discovery has no fixed mod limit.
 
-Steam has confirmed 19 item submissions: **16 pages verified anonymously**, 0 awaiting automatic content inspection. A submitted item ID or public API visibility flag alone does not prove public page access.
+Steam has confirmed 20 item submissions: **17 pages verified anonymously**, 0 awaiting automatic content inspection. A submitted item ID or public API visibility flag alone does not prove public page access.
 
 | Workshop translation | Website state | Game QA evidence |
 |---|---|---|
@@ -18,6 +18,7 @@ Steam has confirmed 19 item submissions: **16 pages verified anonymously**, 0 aw
 | [Clean Command Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420) | public; anonymous page verified | [passed](mods/leo.cleancommandbar/game-test-evidence.json) |
 | [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790822) | public; anonymous page verified | [passed](mods/memegoddess.smartmedicine/game-test-evidence.json) |
 | [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790605) | retired_native_integration | [passed](mods/merthsoft.designatorshapes/game-test-evidence.json) |
+| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645) | public; anonymous page verified | [passed](mods/oskarpotocki.vanillafactionsexpanded.core/game-test-evidence.json) |
 | [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=3830050048) | public; anonymous page verified | [passed](mods/oskarpotocki.vfe.empire/game-test-evidence.json) |
 | [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3830014953) | public; anonymous page verified | [passed](mods/reel.expanded.storage/game-test-evidence.json) |
 | [Reel's Turret Pipeline](https://steamcommunity.com/sharedfiles/filedetails/?id=3830009448) | public; anonymous page verified | [passed](mods/reel.turretpipeline/game-test-evidence.json) |
@@ -30,15 +31,13 @@ Steam has confirmed 19 item submissions: **16 pages verified anonymously**, 0 aw
 | [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3834796180) | public; anonymous page verified | [passed](mods/vortex.customizeweapon/game-test-evidence.json) |
 | [WVC - Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549) | public; anonymous page verified | [passed](mods/wvc.sergkart.biotech.moremechanoidsworkmodes/game-test-evidence.json) |
 
-Game QA: 1015 expected Russian values loaded across the recorded isolated RimWorld 1.7.4990 rev1069, 1.7.5000 rev1275, 1.7.5026 rev1164 checks. Each linked evidence file records its own baseline errors, Workshop-copy verification and UI inspection scope. Personal configuration hashes were unchanged. This is load/readback testing, **not a colony playthrough or extended gameplay test**. No independent human proofreading is claimed.
+Game QA: 1028 expected Russian values loaded across the recorded isolated RimWorld 1.7.4990 rev1069, 1.7.5000 rev1275, 1.7.5026 rev1164 checks. Each linked evidence file records its own baseline errors, Workshop-copy verification and UI inspection scope. Personal configuration hashes were unchanged. This is load/readback testing, **not a colony playthrough or extended gameplay test**. No independent human proofreading is claimed.
 
 Private reviewed batches: **42 managed packages / 3474 values tested**; 616 local-model tasks processed. The private model candidate has **473 values verified across 8 providers**; 3947 combined values matched. This is isolated load/readback testing, with no colony playthrough or main-profile installation approval. Translation rights and public release QA are separate. [Counts and evidence hashes](reports/reviewed-batches-2026-10-28.json).
 
 The private batch results above are historical. Current source-context validation is revoked after upstream updates; the launcher blocks a full-profile rerun pending fresh validation. The old proof has not been relabeled as current.
 
-[Workshop collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321): **native item and membership created; website publication pending**. Membership uses native SteamUGC AddDependency with postcondition verification; website publication is a separate step.
-
-Steam accepted the collection for publication. The public API lists all 16 releases. The anonymous collection page is awaiting Steam's automatic content check.
+[Workshop collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321): **public website publication verified**. Membership uses native SteamUGC AddDependency with postcondition verification; website publication is a separate step.
 
 Integration proposals:
 
@@ -50,13 +49,15 @@ Integration proposals:
 - [Loading Progress](https://github.com/ilyvion/loading-progress/pull/13): accepted_translation_listing (README link to an independently published translation).
 - [XML Extensions](https://github.com/15adhami/XmlExtensions/pull/26): open.
 - [LightsOut](https://github.com/NathanIkola/LightsOut/pull/21): open.
+- [LWM's Deep Storage](https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1): open.
 - [Map Preview](https://github.com/m00nl1ght-dev/MapPreview/pull/23): accepted_manually.
 - [Pick Up And Haul](https://github.com/Mehni/PickUpAndHaul/pull/72): accepted.
 - [Smart Medicine - Continued](https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24): closed_unmerged.
 - [Designator Shapes](https://github.com/merthsoft/designator-shapes/pull/15): accepted.
 - [Show Me Your Hands](https://github.com/emipa606/ShowMeYourHands/pull/12): accepted.
 - [Hospitality (Continued)](https://github.com/Zaljerem/Hospitality/pull/16): accepted.
-- [Vanilla Expanded Framework](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
+- [Vanilla Expanded Framework](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49): open (community translation repository; original-native acceptance not claimed).
+- [Vanilla Expanded Framework, earlier contribution](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation.
 - [ReGrowth 2](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/46): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Yet Another Research Tree (YART)](https://github.com/csh1668/YetAnotherResearchTree/pull/6): accepted.
 - [Allow Tool](https://github.com/UnlimitedHugs/RimworldAllowTool/pull/67): open.
@@ -72,6 +73,7 @@ Integration proposals:
 - [WVC - Work Modes](https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/9): accepted.
 - [WVC - Work Modes, earlier contribution](https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/8): accepted.
 - [Dynamic Trade Interface](https://github.com/Zeracronius/DynamicTradeInterface/pull/79): accepted.
+- [Xenotype Summary](https://github.com/Zhuma5/XenotypeSummary/pull/1): open.
 
 Current pilot covers are original typographic fallback designs. Original-art permission requests remain separate and do not block these covers. Other records with unconfirmed translation rights are held from distribution.
 
@@ -86,25 +88,25 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 | model_held_tasks | 10 |
 | private_model_test_values | 473 |
 | store_scope_unverified | 2 |
-| technically_checked | 21 |
-| game_tested | 19 |
+| technically_checked | 22 |
+| game_tested | 20 |
 | github_metadata_records | 168 |
 | github_published | 19 |
-| workshop_submitted | 19 |
-| workshop_published | 16 |
-| pull_requests | 25 |
-| integration_records | 28 |
+| workshop_submitted | 20 |
+| workshop_published | 17 |
+| pull_requests | 28 |
+| integration_records | 30 |
 | accepted | 10 |
 | awaiting_rights | 82 |
 | needs_update | 13 |
-| freshness_unverified | 147 |
+| freshness_unverified | 146 |
 | static_inventory_pass | 129 |
 | static_inventory_flagged | 20 |
 | static_findings | 49 |
 | repository_monitors | 34 |
-| pull_request_monitors | 24 |
+| pull_request_monitors | 27 |
 | icon_permission_requests | 2 |
-| workshop_public_pages_verified | 16 |
+| workshop_public_pages_verified | 17 |
 | workshop_content_check_pending | 0 |
 | workshop_source_monitors | 168 |
 

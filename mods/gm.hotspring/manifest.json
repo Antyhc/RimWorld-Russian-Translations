@@ -44,7 +44,13 @@
     "entries_offered": 1,
     "field": "Ferny_GMHotSpring.label",
     "provider_workshop_id": "3733404700",
-    "submitted_pr": false
+    "submitted_pr": false,
+    "community_translation_response": {
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3733404700#comment_563675149083187566",
+      "respondent": "Nanamy",
+      "response_status": "acknowledged_for_future_review",
+      "downloaded_updated_fields_verified": 0
+    }
   },
   "original": {
     "author": "Gerrymon",
