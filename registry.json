@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T13:58:02+00:00",
+  "generated_at": "2026-12-02T14:35:49+00:00",
   "mods": [
     {
       "schema_version": 1,
@@ -6772,9 +6772,19 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "translation_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825320105#comment_567052848806806878",
+        "contact_status": "awaiting_response",
+        "offered_at": "2026-12-02",
+        "target_kind": "original_author",
+        "sample_field": "FT2_CoastalFishery.description",
+        "scope": "Offered the author Russian wording for the coastal fishery and asked whether upstream integration or a standalone translation is preferred.",
+        "permission_received": false,
+        "source_comparison": {
+          "matching_english_source_fields": 56,
+          "comparison": "Current installed English definitions matched all 56 proposed revisions after normalizing serialized newlines. The installed original has no Russian language folder."
+        }
       },
       "original": {
         "author": "jaeger972",
@@ -7043,9 +7053,25 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "translation_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831208195#comment_565926948898930093",
+        "contact_status": "awaiting_response",
+        "offered_at": "2026-12-02",
+        "target_kind": "community_translation",
+        "sample_field": "TuckedFurniture_Settings_AllowNonMinifiable_Label",
+        "scope": "Offered the maintainer two RimWorld 1.7 wording fixes. The setting takes effect immediately, and disabling it preserves the saved offsets.",
+        "permission_received": false,
+        "source_comparison": {
+          "provider_workshop_id": "3831208195",
+          "comparison": "Both Russian entries in Menorra's package still mention a restart. The two entries in Leftarion's package already reflect the current setting behavior."
+        },
+        "fields": [
+          "TuckedFurniture_Settings_AllowNonMinifiable_Label",
+          "TuckedFurniture_Settings_AllowNonMinifiable_Tooltip"
+        ],
+        "entries_offered": 2,
+        "provider_workshop_id": "3831208195"
       },
       "original": {
         "author": "Keno",

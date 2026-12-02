@@ -838,6 +838,38 @@
       "target_kind": "original_mod",
       "ai_disclosed": true,
       "fresh_game_test_claimed": false
+    },
+    {
+      "package_id": "jaeger972.factionterritories2",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825320105#comment_567052848806806878",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "target_kind": "original_author",
+      "recipient": "jaeger972",
+      "sample_field": "FT2_CoastalFishery.description",
+      "scope": "Offered the author Russian wording for the coastal fishery and asked whether upstream integration or a standalone translation is preferred.",
+      "permission_received": false,
+      "previous_comments_checked": 425
+    },
+    {
+      "package_id": "keno.tuckedfurniture",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831208195#comment_565926948898930093",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "target_kind": "community_translation",
+      "recipient": "Menorra",
+      "sample_field": "TuckedFurniture_Settings_AllowNonMinifiable_Label",
+      "scope": "Offered the maintainer two RimWorld 1.7 wording fixes. The setting takes effect immediately, and disabling it preserves the saved offsets.",
+      "permission_received": false,
+      "previous_comments_checked": 1,
+      "fields": [
+        "TuckedFurniture_Settings_AllowNonMinifiable_Label",
+        "TuckedFurniture_Settings_AllowNonMinifiable_Tooltip"
+      ],
+      "entries_offered": 2,
+      "provider_workshop_id": "3831208195"
     }
   ]
 }

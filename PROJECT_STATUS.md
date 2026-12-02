@@ -2,7 +2,7 @@
 
 Generated from `mods/*/manifest.json` by `python scripts/rwtranslations.py registry`.
 
-Last inventory generation (UTC): 2026-12-02T13:58:02+00:00
+Last inventory generation (UTC): 2026-12-02T14:35:49+00:00
 
 The registry tracks **168 mods**: 156 saved-store records and 10 additional draft/review metadata records; 2 records have unverified store scope. Saved stores can also contain unfinished drafts. Original and translation package IDs are separate namespaces. Discovery has no fixed mod limit.
 

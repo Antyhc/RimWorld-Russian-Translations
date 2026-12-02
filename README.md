@@ -10,7 +10,7 @@
 
 В Steam Workshop доступны 16 наших русификаторов. Новый пакет для Vehicle Framework добавляет 14 строк. Игра загрузила все 14 из скачанной копии. Для Bulk Load For Transporters в репозитории теперь доступен выпуск из 54 строк. Все 54 английских исходника совпали с текущей версией мода в Steam. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters) · [Проверка страниц Workshop](community/workshop-readback-2026-12-02.json)
 
-Из 25 предложений на GitHub открыты девять. Десять PR с переводами вошли в оригинальные моды. Автор Map Preview включил перевод вручную. Ещё два PR приняты в перевод сообщества, а Loading Progress добавил ссылку в README. Два PR закрыты без слияния. [Статусы предложений](community/integration-readback-2026-12-02.json) · [Обращения к авторам](community/outreach.json)
+Из 25 предложений на GitHub открыты девять. Десять PR с переводами вошли в оригинальные моды. Автор Map Preview включил перевод вручную. Ещё два PR приняты в перевод сообщества, а Loading Progress добавил ссылку в README. Два PR закрыты без слияния. В Steam отправлены шесть предложений авторам модов и русификаторов, включая Hegemony и Tucked Furniture. [Статусы предложений](community/integration-readback-2026-12-02.json) · [Обращения к авторам](community/outreach.json)
 
 <!-- verified-release-summary -->
 6 ноября 2026 года опубликованы **3 новых пакета**, перечисленных ниже. Steam подтвердил загрузку, публичную видимость и зависимости; точные скачанные Workshop-копии прошли отдельные игровые проверки. Проверка доступа к новым веб-страницам пока задержана ответом Steam HTTP 429. [Фактическое состояние Steam](community/release-status-2026-11-06.json).
