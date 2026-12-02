@@ -54,7 +54,7 @@
     "workshop_installation_evidence": "workshop-publication-evidence.json"
   },
   "publication": {
-    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/smashphil.vehicleframework",
+    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/21521bc16a953321ed197033c772e96cde39fb12/mods/smashphil.vehicleframework",
     "github_status": "translation_published",
     "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849592957",
     "workshop_id": "3849592957",
@@ -68,7 +68,8 @@
     "installation_tested": true,
     "publication_evidence": "workshop-publication-evidence.json",
     "release_blockers": [],
-    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json",
+    "github_export_review_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2"
   },
   "integration": {
     "status": "translation_offered",

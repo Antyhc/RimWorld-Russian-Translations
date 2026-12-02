@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T13:48:02+00:00",
+  "generated_at": "2026-12-02T13:58:02+00:00",
   "mods": [
     {
       "schema_version": 1,
@@ -758,9 +758,16 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "translation_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327#comment_563675149083172294",
+        "target_kind": "original_author",
+        "contact_status": "awaiting_response",
+        "offered_at": "2026-12-02",
+        "entries_offered": 1,
+        "field": "Marker_Grenadier",
+        "offered_correction": "Correct the XML key Marker_Grenader to Marker_Grenadier and its Russian label from Гранадёр to Гренадер.",
+        "permission_received": false
       },
       "original": {
         "author": "Andromeda",
@@ -6120,7 +6127,7 @@
         "export_recheck": "github-export-recheck.json"
       },
       "publication": {
-        "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/ilarion.bulkloadfortransporters",
+        "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/21521bc16a953321ed197033c772e96cde39fb12/mods/ilarion.bulkloadfortransporters",
         "github_status": "translation_published",
         "workshop_id": "3835889134",
         "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134",
@@ -6131,7 +6138,8 @@
         "anonymous_page_verified": true,
         "collection_membership_verified": true,
         "publication_evidence": "workshop-publication-evidence.json",
-        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json",
+        "github_export_review_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2"
       },
       "integration": {
         "status": "open",
@@ -12901,7 +12909,7 @@
         "workshop_installation_evidence": "workshop-publication-evidence.json"
       },
       "publication": {
-        "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/smashphil.vehicleframework",
+        "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/21521bc16a953321ed197033c772e96cde39fb12/mods/smashphil.vehicleframework",
         "github_status": "translation_published",
         "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849592957",
         "workshop_id": "3849592957",
@@ -12915,7 +12923,8 @@
         "installation_tested": true,
         "publication_evidence": "workshop-publication-evidence.json",
         "release_blockers": [],
-        "current_page_evidence": "community/workshop-readback-2026-12-02.json"
+        "current_page_evidence": "community/workshop-readback-2026-12-02.json",
+        "github_export_review_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2"
       },
       "integration": {
         "status": "translation_offered",
@@ -13322,6 +13331,156 @@
         "scope": "Current official downloaded Russian translation covers every prepared own key; no independent duplicate page is needed. Existing Russian is not copied into a new payload."
       },
       "manifest": "mods/tsa.worlddomination/manifest.json"
+    },
+    {
+      "schema_version": 1,
+      "package_id": "unlimitedhugs.allowtool",
+      "name": "Allow Tool",
+      "original": {
+        "author": "UnlimitedHugs",
+        "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=761421485",
+        "workshop_id": "761421485",
+        "repository_url": "https://github.com/UnlimitedHugs/RimworldAllowTool",
+        "supported_versions": [
+          "1.0",
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      },
+      "rights": {
+        "translation": {
+          "status": "confirmed",
+          "license": "Public-domain dedication in upstream license.txt",
+          "evidence": "https://github.com/UnlimitedHugs/RimworldAllowTool/blob/cc168e824f883582ef2e1e3fab9225ae9594ba1d/license.txt",
+          "attribution": "Original mod by UnlimitedHugs. Russian additions by Antyhc with OpenAI Codex assistance.",
+          "scope": "Russian XML entries proposed for upstream integration."
+        },
+        "icon": {
+          "status": "unknown",
+          "license": null,
+          "attribution": null,
+          "evidence": null
+        }
+      },
+      "supported_versions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "integration": {
+        "status": "open",
+        "pr_url": "https://github.com/UnlimitedHugs/RimworldAllowTool/pull/67",
+        "contact_url": null,
+        "head_sha": "17033157441d6dcff65f0599c80ad621311e56d1",
+        "base_sha": "cc168e824f883582ef2e1e3fab9225ae9594ba1d",
+        "target_kind": "original_mod",
+        "submitted_at": "2026-12-02",
+        "entries_submitted": 3,
+        "native_xml_submitted": true,
+        "fresh_game_test_claimed": false,
+        "original_native_accepted": false,
+        "remote_xml_blob_readback": true
+      },
+      "publication": {
+        "github_status": "metadata_only",
+        "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/unlimitedhugs.allowtool",
+        "workshop_status": "not_published",
+        "workshop_url": null,
+        "workshop_id": null
+      },
+      "qa": {
+        "technical": "passed",
+        "linguistic": "ai_reviewed",
+        "source_current": true,
+        "checked_at": "2026-12-02T13:53:37Z",
+        "in_game": "not_tested",
+        "scope": "Reviewed the proposed XML against the upstream source and read back the submitted GitHub files. Coverage is limited to this pull request.",
+        "evidence": "https://github.com/UnlimitedHugs/RimworldAllowTool/pull/67/files"
+      },
+      "manifest": "mods/unlimitedhugs.allowtool/manifest.json"
+    },
+    {
+      "schema_version": 1,
+      "package_id": "unlimitedhugs.hugslib",
+      "name": "HugsLib",
+      "original": {
+        "author": "UnlimitedHugs",
+        "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=818773962",
+        "workshop_id": "818773962",
+        "repository_url": "https://github.com/UnlimitedHugs/RimworldHugsLib",
+        "supported_versions": [
+          "1.0",
+          "1.1",
+          "1.2",
+          "1.3",
+          "1.4",
+          "1.5",
+          "1.6"
+        ]
+      },
+      "rights": {
+        "translation": {
+          "status": "confirmed",
+          "license": "Public-domain dedication in upstream license.txt",
+          "evidence": "https://github.com/UnlimitedHugs/RimworldHugsLib/blob/99d60abc5633e6d4746d180e1d1ec65591f775f7/license.txt",
+          "attribution": "Original mod by UnlimitedHugs. Russian additions by Antyhc with OpenAI Codex assistance.",
+          "scope": "Russian XML entries proposed for upstream integration."
+        },
+        "icon": {
+          "status": "unknown",
+          "license": null,
+          "attribution": null,
+          "evidence": null
+        }
+      },
+      "supported_versions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6"
+      ],
+      "integration": {
+        "status": "open",
+        "pr_url": "https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119",
+        "contact_url": null,
+        "head_sha": "b54daac6a1a23cae25bff38fc735b166c130dbf2",
+        "base_sha": "99d60abc5633e6d4746d180e1d1ec65591f775f7",
+        "target_kind": "original_mod",
+        "submitted_at": "2026-12-02",
+        "entries_submitted": 2,
+        "native_xml_submitted": true,
+        "fresh_game_test_claimed": false,
+        "original_native_accepted": false,
+        "remote_xml_blob_readback": true
+      },
+      "publication": {
+        "github_status": "metadata_only",
+        "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/unlimitedhugs.hugslib",
+        "workshop_status": "not_published",
+        "workshop_url": null,
+        "workshop_id": null
+      },
+      "qa": {
+        "technical": "passed",
+        "linguistic": "ai_reviewed",
+        "source_current": true,
+        "checked_at": "2026-12-02T13:54:16Z",
+        "in_game": "not_tested",
+        "scope": "Reviewed the proposed XML against the upstream source and read back the submitted GitHub files. Coverage is limited to this pull request.",
+        "evidence": "https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119/files"
+      },
+      "manifest": "mods/unlimitedhugs.hugslib/manifest.json"
     },
     {
       "schema_version": 1,
@@ -20630,21 +20789,21 @@
     }
   ],
   "counts": {
-    "translations": 166,
+    "translations": 168,
     "saved_store_records": 156,
     "draft_only_records": 10,
     "model_reviewed_tasks": 616,
     "model_held_tasks": 10,
     "private_model_test_values": 473,
-    "store_scope_unverified": 0,
-    "technically_checked": 19,
+    "store_scope_unverified": 2,
+    "technically_checked": 21,
     "game_tested": 19,
-    "github_metadata_records": 166,
+    "github_metadata_records": 168,
     "github_published": 19,
     "workshop_submitted": 19,
     "workshop_published": 16,
-    "pull_requests": 23,
-    "integration_records": 26,
+    "pull_requests": 25,
+    "integration_records": 28,
     "accepted": 10,
     "awaiting_rights": 82,
     "needs_update": 13,
@@ -20653,10 +20812,10 @@
     "static_inventory_flagged": 20,
     "static_findings": 49,
     "repository_monitors": 34,
-    "pull_request_monitors": 22,
+    "pull_request_monitors": 24,
     "icon_permission_requests": 2,
     "workshop_public_pages_verified": 16,
     "workshop_content_check_pending": 0,
-    "workshop_source_monitors": 166
+    "workshop_source_monitors": 168
   }
 }

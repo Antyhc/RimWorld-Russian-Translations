@@ -58,7 +58,7 @@
     "export_recheck": "github-export-recheck.json"
   },
   "publication": {
-    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/ilarion.bulkloadfortransporters",
+    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/21521bc16a953321ed197033c772e96cde39fb12/mods/ilarion.bulkloadfortransporters",
     "github_status": "translation_published",
     "workshop_id": "3835889134",
     "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134",
@@ -69,7 +69,8 @@
     "anonymous_page_verified": true,
     "collection_membership_verified": true,
     "publication_evidence": "workshop-publication-evidence.json",
-    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json",
+    "github_export_review_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2"
   },
   "integration": {
     "status": "open",

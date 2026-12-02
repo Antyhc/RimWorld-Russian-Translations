@@ -2,9 +2,9 @@
 
 Generated from `mods/*/manifest.json` by `python scripts/rwtranslations.py registry`.
 
-Last inventory generation (UTC): 2026-12-02T13:48:02+00:00
+Last inventory generation (UTC): 2026-12-02T13:58:02+00:00
 
-The registry tracks **166 mods**: 156 saved-store records and 10 additional draft/review metadata records; 0 records have unverified store scope. Saved stores can also contain unfinished drafts. Original and translation package IDs are separate namespaces. Discovery has no fixed mod limit.
+The registry tracks **168 mods**: 156 saved-store records and 10 additional draft/review metadata records; 2 records have unverified store scope. Saved stores can also contain unfinished drafts. Original and translation package IDs are separate namespaces. Discovery has no fixed mod limit.
 
 Steam has confirmed 19 item submissions: **16 pages verified anonymously**, 0 awaiting automatic content inspection. A submitted item ID or public API visibility flag alone does not prove public page access.
 
@@ -59,6 +59,8 @@ Integration proposals:
 - [Vanilla Expanded Framework](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [ReGrowth 2](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/46): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Yet Another Research Tree (YART)](https://github.com/csh1668/YetAnotherResearchTree/pull/6): accepted.
+- [Allow Tool](https://github.com/UnlimitedHugs/RimworldAllowTool/pull/67): open.
+- [HugsLib](https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119): open.
 - [No Burn Metal](https://github.com/Nonunon/NoBurnMetal/pull/1): accepted.
 - [Vanilla Gravship Expanded - Chapter 1, earlier contribution](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): excluded_from_final_diff.
 - [Vanilla Events Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
@@ -77,21 +79,21 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 
 | Metric | Count |
 |---|---:|
-| translations | 166 |
+| translations | 168 |
 | saved_store_records | 156 |
 | draft_only_records | 10 |
 | model_reviewed_tasks | 616 |
 | model_held_tasks | 10 |
 | private_model_test_values | 473 |
-| store_scope_unverified | 0 |
-| technically_checked | 19 |
+| store_scope_unverified | 2 |
+| technically_checked | 21 |
 | game_tested | 19 |
-| github_metadata_records | 166 |
+| github_metadata_records | 168 |
 | github_published | 19 |
 | workshop_submitted | 19 |
 | workshop_published | 16 |
-| pull_requests | 23 |
-| integration_records | 26 |
+| pull_requests | 25 |
+| integration_records | 28 |
 | accepted | 10 |
 | awaiting_rights | 82 |
 | needs_update | 13 |
@@ -100,10 +102,10 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 | static_inventory_flagged | 20 |
 | static_findings | 49 |
 | repository_monitors | 34 |
-| pull_request_monitors | 22 |
+| pull_request_monitors | 24 |
 | icon_permission_requests | 2 |
 | workshop_public_pages_verified | 16 |
 | workshop_content_check_pending | 0 |
-| workshop_source_monitors | 166 |
+| workshop_source_monitors | 168 |
 
 Full per-mod states are in [registry.json](registry.json). Static QA and in-game testing are separate. Freshness unverified does not mean a confirmed upstream change. A manifest records work; pending rights or QA prevents staging a release. Monitoring checks configured source metadata/files and PRs; it does not autonomously translate or publish updates.

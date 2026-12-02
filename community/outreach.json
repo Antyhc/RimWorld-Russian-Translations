@@ -802,6 +802,42 @@
       "entries_offered": 1,
       "field": "Ferny_GMHotSpring.label",
       "provider_workshop_id": "3733404700"
+    },
+    {
+      "package_id": "andromeda.usefulmarks",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327#comment_563675149083172294",
+      "date": "2026-12-02",
+      "status": "awaiting_response",
+      "target_kind": "original_author",
+      "entries_offered": 1,
+      "field": "Marker_Grenadier"
+    },
+    {
+      "package_id": "unlimitedhugs.allowtool",
+      "channel": "github_pull_request",
+      "url": "https://github.com/UnlimitedHugs/RimworldAllowTool/pull/67",
+      "submitted_at": "2026-12-02T13:53:37Z",
+      "date": "2026-12-02",
+      "status": "open",
+      "head_sha": "17033157441d6dcff65f0599c80ad621311e56d1",
+      "entries_submitted": 3,
+      "target_kind": "original_mod",
+      "ai_disclosed": true,
+      "fresh_game_test_claimed": false
+    },
+    {
+      "package_id": "unlimitedhugs.hugslib",
+      "channel": "github_pull_request",
+      "url": "https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119",
+      "submitted_at": "2026-12-02T13:54:16Z",
+      "date": "2026-12-02",
+      "status": "open",
+      "head_sha": "b54daac6a1a23cae25bff38fc735b166c130dbf2",
+      "entries_submitted": 2,
+      "target_kind": "original_mod",
+      "ai_disclosed": true,
+      "fresh_game_test_claimed": false
     }
   ]
 }
