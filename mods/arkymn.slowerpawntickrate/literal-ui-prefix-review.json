@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "package_id": "arkymn.slowerpawntickrate",
+  "review_type": "literal_ui_prefix",
+  "original_source_sha256": "7ed2ea4ea4fed4e388ceb12579424b4e6c57e465eaf2d0f213290c243e2648b1",
+  "entries": [
+    {
+      "key": "Keyed|SlowerPawnTickRate.ThingSectionLabel",
+      "source_hash": "70e20cb59edadb6c90bfb6f4ceae17176d753968ea7d370edfca60d8f947984e",
+      "source_prefix": "[Experimental]",
+      "translated_prefix": "[Экспериментально]",
+      "source_text": "[Experimental] Things tick slowdown:",
+      "literal_ui_prefix_confirmed": true,
+      "reviewer": "OpenAI Codex (AI-assisted source and semantic review)",
+      "review_reason": "The settings window displays this translated string directly in a colored section heading. The leading bracketed word labels an experimental feature.",
+      "original_source_file": "1.7/Source/SlowerPawnTickRate/SlowerPawnTickRate/SlowerPawnTickRateSettings.cs",
+      "original_source_line": 158
+    },
+    {
+      "key": "Keyed|SlowerPawnTickRate.WorldObjectSectionLabel",
+      "source_hash": "011fd61370909c02daabc300aa744b070863e67644f9dd14bc8f332c7fbdb199",
+      "source_prefix": "[Experimental]",
+      "translated_prefix": "[Экспериментально]",
+      "source_text": "[Experimental] World objects tick slowdown:",
+      "literal_ui_prefix_confirmed": true,
+      "reviewer": "OpenAI Codex (AI-assisted source and semantic review)",
+      "review_reason": "The settings window displays this translated string directly in a colored section heading. The leading bracketed word labels an experimental feature.",
+      "original_source_file": "1.7/Source/SlowerPawnTickRate/SlowerPawnTickRate/SlowerPawnTickRateSettings.cs",
+      "original_source_line": 169
+    }
+  ]
+}

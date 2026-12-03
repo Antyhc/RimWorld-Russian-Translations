@@ -6,6 +6,14 @@ Russian localization maintenance for RimWorld mods: missing text, upstream
 contributions and standalone packs with confirmed distribution rights.
 A registry record alone is not an installable release.
 
+## December 3, 2026
+
+Eighteen of our Russian translations are available on Steam Workshop. Our new Slower Pawn Tick Rate release translates 16 settings. Vanilla Expanded Framework translates six interface texts and seven source combat-log rules. Its Russian dictionary uses 16 rules to handle combinations of injured and missing body parts. The updated Workshop download produced 1,344 verified complete messages across RimWorld builds 1.7.5026 and 1.7.5028. The public collection lists all 18 available releases. [Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052) · [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Workshop page checks](community/workshop-readback-2026-12-03.json)
+
+Thirteen of 29 GitHub proposals are open. The new PR corrects the mounting location in the mini-turret description for Vanilla Apparel Expanded — Accessories. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. Nineteen mod and translation maintainers received offers on Steam on December 2. Fresh Workshop downloads confirm the edits to Humanoid Alien Races and Tucked Furniture. The Hot Spring and MuGirl translators acknowledged the suggestions for future review. Arky granted permission to publish and maintain a standalone Russian translation of Slower Pawn Tick Rate. Two Misc. Training entries and 24 Vanilla Cooking Expanded values were offered in GitHub discussions. Four technical suggestions were sent on Steam on December 3. One covers ten descriptions across four Vanilla Furniture Expanded mods, two went to separate Gravship Chapter 2 translators, and one covers the All Production Gives XP menu for a possible 1.7 update. A separate reply gave Arky the published translation link. [Proposal outcomes](community/integration-readback-2026-12-03.json) · [Maintainer outreach](community/outreach.json)
+
+The downloaded Vehicle Framework package passed checks for all 14 strings. The Bulk Load For Transporters release in this repository has 54 strings checked against the current Steam mod. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters)
+
 <!-- verified-release-summary -->
 On 6 November 2026, **3 new packs** were submitted successfully, listed below. Steam confirmed public visibility and required dependencies; exact downloaded Workshop copies passed isolated game checks. Anonymous access to the new web pages remains unverified because Steam returned HTTP 429. [Current Steam evidence](community/release-status-2026-11-06.json).
 
@@ -102,12 +110,7 @@ offers 41 Russian values and retains the `Vanilla` name: 42 IDs in two XML files
 The PR is open, with static semantic/token QA only; no new game test or 1.7
 compatibility certification is claimed.
 
-[Collection 3830036321](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
-was created through the official web wizard with our cover, bilingual description
-and 15 member IDs verified through the Steam API, including the unavailable Cooking item. It remains private: the Publish button does not complete,
-and native visibility-only submission returns 15 AccessDenied. Public availability
-is not claimed; use direct item links above. Earlier failed native draft 3828791160
-is retained and superseded.
+The Steam collection is publicly accessible and lists 18 releases as of December 3. [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
 
 ## Installation
 

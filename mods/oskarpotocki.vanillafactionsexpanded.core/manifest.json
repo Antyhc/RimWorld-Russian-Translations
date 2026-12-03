@@ -20,56 +20,122 @@
       "permission_reply_url": "https://github.com/Vanilla-Expanded/VanillaExpandedFramework/issues/195#issuecomment-6519584242",
       "permission_scope": "newly_authored_standalone_translation_text_only",
       "original_license": "CC-BY-NC-ND-4.0",
-      "license_evidence_file": "translation-rights-evidence.json"
+      "license_evidence_file": "translation-rights-evidence.json",
+      "required_notice_files": {
+        "About/Credits.txt": "1cfe65c46aa2001955976c1b5f099a39ad49e4d9c8fee8763c35ea3ff5366858"
+      }
     },
     "icon": {
-      "status": "unknown",
-      "license": null,
-      "evidence": null,
-      "attribution": null
+      "status": "confirmed",
+      "license": "MIT",
+      "evidence": "cover-evidence.json",
+      "attribution": "Original typographic cover by Antyhc.",
+      "kind": "original_typographic_fallback",
+      "original_mod_art_used": false,
+      "source_sha256": "85a31a82fe14298c455c0088c696a152f5815482bb0874f373de38d700d8c750",
+      "preview_sha256": "85a31a82fe14298c455c0088c696a152f5815482bb0874f373de38d700d8c750"
     }
   },
   "qa": {
-    "technical": "pending",
-    "linguistic": "pending",
-    "source_current": false,
-    "in_game": "not_tested",
-    "checked_at": "2026-10-28T09:15:27.268425+00:00"
+    "technical": "passed",
+    "linguistic": "ai_reviewed",
+    "source_current": true,
+    "in_game": "passed",
+    "checked_at": "2026-12-03T08:22:34.291624+00:00",
+    "evidence": "workshop-revision-evidence.json",
+    "game_evidence": "workshop-revision-evidence.json",
+    "source_checked_at": "2026-12-03T08:22:34.291624+00:00",
+    "game_test_evidence_sha256": "5aaa07be60561e59e34cbc9e224ea0ed2a1fe10c0e11963649c43d5cd5fb3b28",
+    "payload_sha256": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+    "source_snapshot_sha256": "e18917416ce4e81b9bd905ff673e4736539e6781869f20d35dc2306d23a8e969",
+    "game_version": "1.7.5028 rev48",
+    "ui_inspected": false,
+    "ui_scope": "The candidate was tested through the game's complete battle-log entry. This revision did not require a separate visual inspection.",
+    "tested_game_versions": [
+      "1.7.5026 rev1164",
+      "1.7.5028 rev48"
+    ]
   },
   "publication": {
     "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/oskarpotocki.vanillafactionsexpanded.core",
     "github_status": "metadata_only",
-    "workshop_url": null,
-    "workshop_id": null,
-    "workshop_status": "not_published"
+    "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645",
+    "workshop_id": "3849690645",
+    "workshop_status": "published",
+    "workshop_title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
+    "coverage": "13 original English values, represented by 6 scalar translations and 16 localized rules for the full combat log.",
+    "anonymous_page_verified": true,
+    "dependency_verified": true,
+    "collection_membership_verified": true,
+    "published_at": "2026-12-02T16:47:08.592234+00:00",
+    "installation_tested": true,
+    "publication_evidence": "workshop-revision-evidence.json",
+    "release_blockers": [],
+    "last_verified_revision_at": "2026-12-03T08:22:34.291624+00:00"
   },
   "integration": {
-    "status": "open",
-    "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
-    "contact_url": null,
-    "target_kind": "community_translation",
+    "pr_history": [
+      {
+        "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
+        "status": "accepted_into_community_translation",
+        "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
+        "contact_url": null,
+        "target_kind": "community_translation",
+        "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
+        "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
+        "submitted_at": "2026-10-30",
+        "last_checked_at": "2026-11-06T16:51:15.769Z",
+        "original_native_accepted": false,
+        "community_translation_accepted": true,
+        "ai_disclosed": true,
+        "fresh_game_test_claimed": false,
+        "merge_conflicts": false,
+        "scope": "Shared community translation PR. The final diff contains six files across five mods. Submitted counts describe the original proposal; the maintainer revised the final text.",
+        "merged": true,
+        "merged_at": "2026-11-08T06:20:23Z",
+        "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+        "response_evidence": "community/integration-readback-2026-12-02.json",
+        "checked_at": "2026-12-02",
+        "mergeable": true,
+        "human_change_request_pending": false,
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "entries_submitted": 9,
+        "shared_pr_entries": 18,
+        "shared_pr_mods": 6,
+        "shared_pr_files": 9,
+        "closed_at": "2026-11-08T06:20:23Z",
+        "final_shared_files": 6,
+        "final_shared_mods": 5
+      }
+    ],
     "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
-    "head_sha": "01f1afdcaecca69812fedb8911df6d9392b5fb5d",
-    "submitted_at": "2026-10-30",
-    "last_checked_at": "2026-11-06T16:51:15.769Z",
-    "original_native_accepted": false,
     "community_translation_accepted": false,
-    "ai_disclosed": true,
-    "fresh_game_test_claimed": false,
-    "merge_conflicts": false,
-    "scope": "9 value(s) in shared18-value/6-mod/9XML community contribution. Static/source review; no proposed-patch game or human proofreading claim.",
     "merged": false,
-    "merged_at": null,
-    "merge_commit": null,
-    "response_evidence": "community/author-actions-2026-11-07.json",
-    "checked_at": "2026-11-07T18:26:00Z",
-    "mergeable": true,
-    "human_change_request_pending": false,
-    "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
-    "entries_submitted": 9,
-    "shared_pr_entries": 18,
-    "shared_pr_mods": 6,
-    "shared_pr_files": 9
+    "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49",
+    "head_sha": "54cf69160446e731e26a90ea68359a6a15d0b5b1",
+    "base_sha": "3d3fa7c0c0df40a6388cc0986fd9ea0818c337bf",
+    "base_branch": "main",
+    "status": "open",
+    "target_kind": "community_translation",
+    "submitted_at": "2026-12-02T16:59:39Z",
+    "checked_at": "2026-12-03",
+    "entries_submitted": 13,
+    "native_xml_submitted": false,
+    "fresh_game_test_claimed": true,
+    "original_native_accepted": false,
+    "scope": "Six scalar fields and seven English combat-log productions, represented by sixteen rules in the adapted Russian list. Twenty-nine community dictionaries were checked for overlap.",
+    "response_evidence": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49/files",
+    "review_comment_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4773653446",
+    "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4774478798",
+    "rereview_status": "completed_no_findings",
+    "rereview_result_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#issuecomment-7355660062",
+    "rereview_completed_at": "2026-12-02T19:07:35Z",
+    "review_fix_scope": "The full Russian log was exercised for seven injury and loss combinations.",
+    "release_rulepack_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90",
+    "source_rule_count": 7,
+    "localized_rule_count": 16,
+    "scalar_entries": 6,
+    "fresh_game_test_scope": "The same XML bytes were tested in the updated Workshop supplement. The load route of the upstream proposal was checked against its LoadFolders.xml."
   },
   "original": {
     "author": "Oskar Potocki, XeoNovaDan, Orion, Kikohi, Taranchuk, Sarg Bjornson, Erdelf",
@@ -232,5 +298,23 @@
       "baseline_file": "source.tree.json"
     }
   },
-  "work_stage": "installed_local"
+  "work_stage": "installed_local",
+  "duplicate_translation": {
+    "status": "checked_no_current_equivalent",
+    "checked_at": "2026-12-02T16:45:07.126420+00:00",
+    "public_reference_ids": [
+      "2507140407",
+      "2425546734",
+      "3807122175",
+      "3819054392",
+      "3807830484",
+      "3809372232",
+      "3800150678"
+    ],
+    "scope": "None of the thirteen additions had a Russian entry in five named VEF translations or two multi-mod providers. The already translated base-health description was excluded."
+  },
+  "rule_list_reviews": {
+    "evidence": "grammar-review.json",
+    "evidence_sha256": "75c3d245dc5be19807bf93642b2753d4f3707c631c6517921dcd1202a2887201"
+  }
 }

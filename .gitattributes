@@ -1,0 +1,3 @@
+# These two Workshop releases and their verification files are SHA-256 bound.
+mods/arkymn.slowerpawntickrate/** -text
+mods/oskarpotocki.vanillafactionsexpanded.core/** -text

@@ -44,9 +44,19 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
-    "contact_url": null
+    "status": "open",
+    "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51",
+    "contact_url": null,
+    "head_sha": "c6c16e394d70ffd201ca99cabd8bc946e1f93149",
+    "base_sha": "3d3fa7c0c0df40a6388cc0986fd9ea0818c337bf",
+    "base_branch": "main",
+    "submitted_at": "2026-12-03T08:56:53Z",
+    "checked_at": "2026-12-03",
+    "entries_submitted": 1,
+    "original_native_accepted": false,
+    "target_kind": "community_translation",
+    "scope": "Corrected the mini-turret action description from back to shoulder in the existing Russian dictionary, matching both the English action and the existing item description.",
+    "response_evidence": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51/files"
   },
   "original": {
     "author": "Oskar Potocki, xrushha, SmashPhil, legodude17",

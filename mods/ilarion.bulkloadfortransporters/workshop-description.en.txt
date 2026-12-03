@@ -1,0 +1,10 @@
+Russian localization for Bulk Load For Transporters, RimWorld1.7.
+
+Includes54current settings, loading/unloading commands and messages. Original author: Ilarion.
+Original: https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908
+
+Requires the original and Harmony. Original gameplay also needs Pick Up And Haul or an API-compatible fork. Load after the original.
+
+Separate real original-control and Russian-candidate boots on1.7.5000rev1275 verified all54values, translation ownership and logs, with no additional localization errors. Both retain38baseline diagnostics. The Russian main menu was visually checked; Bulk settings layout, actual hauling and colony gameplay were not. The tested Pick Up And Haul declares support only through1.6; this language test does not certify all its mechanics.
+
+Independently authored by Antyhc with OpenAI Codex drafting/review; no independent human proofreading. MIT notice retained. Own typographic cover; no original artwork copied.

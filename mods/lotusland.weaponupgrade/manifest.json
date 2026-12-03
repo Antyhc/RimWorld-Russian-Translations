@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3465939808#comment_571556448434177445",
+    "entries_offered": 1,
+    "recipient": "Kotobike",
+    "target_kind": "community_translation",
+    "scope": "Reported a malformed key. The opening and closing Very Easy.label tags should both read VeryEasy.label. Five settings then parse.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "LotusLand",

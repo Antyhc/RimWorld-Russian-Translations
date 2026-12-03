@@ -1,0 +1,32 @@
+{
+  "status": "checked_no_current_equivalent",
+  "checked_at": "2026-12-03T08:16:05.204336+00:00",
+  "scope": "Compared all sixteen keys with the original and the four inspected Workshop results. Two complete catalogue queries used the quoted mod title and the author's package name.",
+  "native_russian_keys": 0,
+  "providers": [
+    {
+      "id": "3803878938",
+      "russian_keys_scanned": 65,
+      "matching_keys": [],
+      "content_sha256": "0716f738f646c335ab09249a0793ae9634b280a96cceff60aa1aae6df9b00e6c"
+    },
+    {
+      "id": "3527489478",
+      "russian_keys_scanned": 0,
+      "matching_keys": [],
+      "content_sha256": "1e650fe9b8337bc983f94f34ea472a6430c58fd0aa27044e3606b0f57db1adcb"
+    },
+    {
+      "id": "3749392203",
+      "russian_keys_scanned": 0,
+      "matching_keys": [],
+      "content_sha256": "4be9d4f6b727a224c48c2e33910bb2873edab92e1d25678c7342a7971b54ca8c"
+    },
+    {
+      "id": "3847766414",
+      "russian_keys_scanned": 0,
+      "matching_keys": [],
+      "content_sha256": "4720a7d357077d3fe82eafe4f79aad5152d099bcd12474ed2d9c14a37492d768"
+    }
+  ]
+}

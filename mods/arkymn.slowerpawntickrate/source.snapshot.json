@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T08:18:58+00:00",
+  "scope": "Sixteen current English settings strings from Workshop item 3524116050.",
+  "strings": {
+    "Keyed|SlowerPawnTickRate.AllPawnMultiplier": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+    "Keyed|SlowerPawnTickRate.AnimalMultiplier": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+    "Keyed|SlowerPawnTickRate.ApplyToAllPawns": "6a20db36253d998c6b0165d3a792fbe0bf068b4cb8afae9c9e26f75a04b82460",
+    "Keyed|SlowerPawnTickRate.ApplyToAnimals": "f0c31df590fe4ab247ea26cf49628e7b49934e6266f5f71851f4bc2860890846",
+    "Keyed|SlowerPawnTickRate.ApplyToSlaves": "1893d6d8fef8cc5e274f0c53f9e1633f8c8869640e55ccb293e348d0b3e1b4b5",
+    "Keyed|SlowerPawnTickRate.ApplyToThings": "b78a6560884fc18f1e683d1eca2b53c6f9f1138c6a70c602e991d0e0f08cfdf0",
+    "Keyed|SlowerPawnTickRate.ApplyToWorldObjects": "55caf5d4cf767efa97b3fdae985caca43e9baf1b64432d3be2f00ceca64ce865",
+    "Keyed|SlowerPawnTickRate.DebugLog": "69b5a9de4c5a08a4fc89a156f52e99f12509a9876a48ddcb2744dc8b2802c6c2",
+    "Keyed|SlowerPawnTickRate.ExperimentalToggle": "3dc9f569422dcfdadcb2c33f3eb2ee6fcebc8ba679bd63e690f9ddd0ff7c24be",
+    "Keyed|SlowerPawnTickRate.PawnTickSlowdownLabel": "c817627fbf105816059bf12f574a931ae25153bb0a99753cbb046b7141d32376",
+    "Keyed|SlowerPawnTickRate.ResetButton": "0953e0d5167d771d81c95db0e1393dac062bb8965b7515d26e720613d9a95b34",
+    "Keyed|SlowerPawnTickRate.SlaveMultiplier": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+    "Keyed|SlowerPawnTickRate.ThingMultiplier": "b5e73975e11cbc8e09d1487ad4ac2ae643551c643f94107dacbd02753f3dffe5",
+    "Keyed|SlowerPawnTickRate.ThingSectionLabel": "70e20cb59edadb6c90bfb6f4ceae17176d753968ea7d370edfca60d8f947984e",
+    "Keyed|SlowerPawnTickRate.WorldObjectMultiplier": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+    "Keyed|SlowerPawnTickRate.WorldObjectSectionLabel": "011fd61370909c02daabc300aa744b070863e67644f9dd14bc8f332c7fbdb199"
+  },
+  "signatures": {
+    "Keyed|SlowerPawnTickRate.AllPawnMultiplier": {
+      "source_hash": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.AnimalMultiplier": {
+      "source_hash": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ApplyToAllPawns": {
+      "source_hash": "6a20db36253d998c6b0165d3a792fbe0bf068b4cb8afae9c9e26f75a04b82460",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ApplyToAnimals": {
+      "source_hash": "f0c31df590fe4ab247ea26cf49628e7b49934e6266f5f71851f4bc2860890846",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ApplyToSlaves": {
+      "source_hash": "1893d6d8fef8cc5e274f0c53f9e1633f8c8869640e55ccb293e348d0b3e1b4b5",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ApplyToThings": {
+      "source_hash": "b78a6560884fc18f1e683d1eca2b53c6f9f1138c6a70c602e991d0e0f08cfdf0",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ApplyToWorldObjects": {
+      "source_hash": "55caf5d4cf767efa97b3fdae985caca43e9baf1b64432d3be2f00ceca64ce865",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.DebugLog": {
+      "source_hash": "69b5a9de4c5a08a4fc89a156f52e99f12509a9876a48ddcb2744dc8b2802c6c2",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ExperimentalToggle": {
+      "source_hash": "3dc9f569422dcfdadcb2c33f3eb2ee6fcebc8ba679bd63e690f9ddd0ff7c24be",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.PawnTickSlowdownLabel": {
+      "source_hash": "c817627fbf105816059bf12f574a931ae25153bb0a99753cbb046b7141d32376",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ResetButton": {
+      "source_hash": "0953e0d5167d771d81c95db0e1393dac062bb8965b7515d26e720613d9a95b34",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.SlaveMultiplier": {
+      "source_hash": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ThingMultiplier": {
+      "source_hash": "b5e73975e11cbc8e09d1487ad4ac2ae643551c643f94107dacbd02753f3dffe5",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.ThingSectionLabel": {
+      "source_hash": "70e20cb59edadb6c90bfb6f4ceae17176d753968ea7d370edfca60d8f947984e",
+      "tokens": [
+        "[Experimental]"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.WorldObjectMultiplier": {
+      "source_hash": "f54643bf66a46c5f0408b4f67f7572b2c3b73e66ec68c316278f4f59ff871561",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|SlowerPawnTickRate.WorldObjectSectionLabel": {
+      "source_hash": "011fd61370909c02daabc300aa744b070863e67644f9dd14bc8f332c7fbdb199",
+      "tokens": [
+        "[Experimental]"
+      ],
+      "tags": [],
+      "source_empty": false
+    }
+  }
+}

@@ -35,9 +35,16 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327#comment_563675149083172294",
+    "target_kind": "original_author",
+    "contact_status": "awaiting_response",
+    "offered_at": "2026-12-02",
+    "entries_offered": 1,
+    "field": "Marker_Grenadier",
+    "offered_correction": "Correct the XML key Marker_Grenader to Marker_Grenadier and its Russian label from Гранадёр to Гренадер.",
+    "permission_received": false
   },
   "original": {
     "author": "Andromeda",

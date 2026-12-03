@@ -37,7 +37,17 @@
   "integration": {
     "status": "not_sent",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": null,
+    "proposal_review": {
+      "date": "2026-12-02",
+      "base_sha": "956b6e1d358b56b716d2b32ff76d0c37ede1e943",
+      "entries": 4,
+      "source": "https://github.com/MemeGoddess/RunAndGun/tree/956b6e1d358b56b716d2b32ff76d0c37ede1e943",
+      "static_checks": "English, native Russian, format arguments and current usage checked; revised Russian text ready for contributor proofreading.",
+      "ai_assisted": true,
+      "contributor_proofread": false,
+      "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193"
+    }
   },
   "original": {
     "author": "MemeGoddess",

@@ -1,0 +1,13 @@
+{
+  "design": "original_typographic_fallback",
+  "script": "scripts/make_original_cover.py",
+  "title": "Bulk Load For Transporters",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "source_mod_art_read": false,
+  "preview_sha256": "36200301ae727bba4ba16f97174de12906c845959ab516d748e4f0ae70e34173",
+  "visual_review": "Original English title and prominent RUSSIAN band readable; image visually inspected2026-11-08.",
+  "font_file_redistributed": false
+}

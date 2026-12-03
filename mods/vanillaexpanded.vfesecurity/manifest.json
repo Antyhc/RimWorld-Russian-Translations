@@ -44,9 +44,20 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "technical_fix_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3239574222#comment_564801048991089386",
+    "target_kind": "community_translation",
+    "recipient": "fzfking",
+    "offered_at": "2026-12-03",
+    "fields_affected": 1,
+    "shared_contact_package_ids": [
+      "vanillaexpanded.vfeart",
+      "vanillaexpanded.vfeproduction",
+      "vanillaexpanded.vfesecurity",
+      "vanillaexpanded.vfespacer"
+    ],
+    "scope": "Reported the conditional language folders and load order for ten existing Russian storage descriptions across Furniture Art, Production, Security and Spacer. Each folder needs its corresponding addon. The storage translation must load after ow.ru.furniture. The message supplied paths and load order."
   },
   "original": {
     "author": "Oskar Potocki, Sokyran, Taranchuk",

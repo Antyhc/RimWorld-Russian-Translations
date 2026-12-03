@@ -44,9 +44,22 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
-    "contact_url": null
+    "status": "open",
+    "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48",
+    "contact_url": null,
+    "entries_submitted": 1,
+    "target_kind": "community_translation",
+    "target_repository_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded",
+    "original_native_accepted": false,
+    "community_translation_accepted": false,
+    "scope": "Vanilla Furniture Expanded, RimWorld 1.7: Play_Piano.reportString when Royalty is disabled. Seven existing entries preserved for both Royalty settings.",
+    "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48#discussion_r4770220317",
+    "fresh_game_test_claimed": false,
+    "submitted_at": "2026-12-02T12:34:14Z",
+    "checked_at": "2026-12-02",
+    "head_sha": "1ae45165417f34a1f5805cdc7b0d8649780d1b9d",
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+    "response_evidence": "community/integration-readback-2026-12-02.json"
   },
   "original": {
     "author": "OskarPotocki, Taranchuk , Sarg, Sokyran",

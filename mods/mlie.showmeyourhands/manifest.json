@@ -36,7 +36,7 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "open",
+    "status": "accepted",
     "pr_url": "https://github.com/emipa606/ShowMeYourHands/pull/12",
     "contact_url": null,
     "pending_correction": {
@@ -54,15 +54,19 @@
     "head_sha": "45edd53382397aa5cdd02b0ea984911979c21ee9",
     "submitted_at": "2026-11-06",
     "native_xml_submitted": true,
-    "original_native_accepted": false,
+    "original_native_accepted": true,
     "entries_submitted": 3,
     "fresh_game_test_claimed": false,
     "scope": "Three semantic corrections in the existing Russian settings file: always-show-hands, off-hand rotation and mouse-wheel rotation help. Source/XML checked; no fresh game UI test or independent human proofreading claimed. Existing translation attribution and all other values preserved.",
-    "response_evidence": "community/outreach-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json"
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+    "closed_at": "2026-11-26T19:17:25Z",
+    "merged": true,
+    "merged_at": "2026-11-26T19:17:25Z",
+    "merge_commit": "f3c0a97fb88eba51424e10feac6a8aaff1b2c6c8"
   },
   "original": {
     "author": "Mlie",

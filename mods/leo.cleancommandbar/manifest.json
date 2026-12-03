@@ -58,19 +58,20 @@
     "github_status": "translation_published",
     "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420",
     "workshop_id": "3834788420",
-    "workshop_status": "published_public_page_verification_pending",
+    "workshop_status": "published",
     "release_blockers": [],
     "workshop_title": "Clean Command Bar — Russian Translation",
     "workshop_visibility": "public",
     "workshop_submitted_at": "2026-11-06T17:03:42.936287+00:00",
     "steam_sdk_verified_at": "2026-11-06T17:03:53.693810+00:00",
-    "anonymous_page_verified": false,
+    "anonymous_page_verified": true,
     "website_verification_blocker": "Steam Community website returned HTTP 429 during this session.",
     "collection_id": "3830036321",
     "collection_member_verified": true,
     "github_publication_date": "2026-11-06",
     "installation_tested": true,
-    "installation_scope": "Official Steam subscription/download verified all five payload files byte-exact, followed by actual isolated Workshop-root game load."
+    "installation_scope": "Official Steam subscription/download verified all five payload files byte-exact, followed by actual isolated Workshop-root game load.",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "not_sent",

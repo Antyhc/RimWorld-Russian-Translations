@@ -1,0 +1,402 @@
+{
+  "checked_on": "2026-12-03",
+  "scope": "GitHub pull requests. Merges confirm changes in the named repository; Workshop integration requires separate evidence.",
+  "pull_requests": [
+    {
+      "url": "https://github.com/15adhami/XmlExtensions/pull/26",
+      "state": "open",
+      "created_at": "2026-11-06T17:10:57Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "250e6c59793dcc092d31fa4e1271e5ba816681c4",
+      "merge_commit": null,
+      "modified_translation_files": [],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/Ilarion33/BulkLoadForTransporters/pull/1",
+      "state": "open",
+      "created_at": "2026-11-06T17:07:51Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1ae9fd59ff1f3d705f12a83cd827cd7a65970f8e",
+      "merge_commit": null,
+      "modified_translation_files": [],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/Mehni/PickUpAndHaul/pull/72",
+      "state": "closed",
+      "created_at": "2026-11-06T17:17:03Z",
+      "closed_at": "2026-11-29T13:26:45Z",
+      "merged_at": "2026-11-29T13:26:45Z",
+      "head_sha": "674fad7aeed3df99c9312eccd8e32a6a405b8d50",
+      "merge_commit": "63b21c54d2c88b341c0c100b85a62350cf8b2f7e",
+      "modified_translation_files": [
+        "Languages/Russian/Keyed/CommunityRussianAdditions.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24",
+      "state": "closed",
+      "created_at": "2026-11-06T17:00:23Z",
+      "closed_at": "2026-11-22T14:25:55Z",
+      "merged_at": null,
+      "head_sha": "6cefa204c32dfc7e6b5c53bdc5ead93b1c238f8c",
+      "merge_commit": null,
+      "modified_translation_files": [
+        "Languages/Russian/DefInjected/WorkGiverDef/AdditionalRussian.xml",
+        "Languages/Russian/Keyed/AdditionalRussian.xml"
+      ],
+      "verified_outcome": "closed_unmerged"
+    },
+    {
+      "url": "https://github.com/Nonunon/NoBurnMetal/pull/1",
+      "state": "closed",
+      "created_at": "2026-10-28T09:24:35Z",
+      "closed_at": "2026-10-29T19:36:32Z",
+      "merged_at": "2026-10-29T19:36:32Z",
+      "head_sha": "032a0aa1dd34477f1bd49ce7c964aaf2cc2dccb3",
+      "merge_commit": "0f1423173edfa007c0f85a03336b7e628f48c391",
+      "modified_translation_files": [
+        "Common/Languages/Russian/Keyed/NBM_Keys.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/46",
+      "state": "closed",
+      "created_at": "2026-10-28T13:16:47Z",
+      "closed_at": "2026-10-28T15:26:12Z",
+      "merged_at": "2026-10-28T15:26:12Z",
+      "head_sha": "95a43b772322e8e1410014a6503a86d657088a3d",
+      "merge_commit": "00d88eb3815e3a2c001f9b8fea698fbfc1ab61b5",
+      "modified_translation_files": [
+        "ReGrowth Russian Language Pack/Common_MegaNew/Languages/Russian/DefInjected/ThingDef/Plants_Glowforest.xml"
+      ],
+      "verified_outcome": "accepted_into_community_translation"
+    },
+    {
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47",
+      "state": "closed",
+      "created_at": "2026-10-30T10:04:54Z",
+      "closed_at": "2026-11-08T06:20:23Z",
+      "merged_at": "2026-11-08T06:20:23Z",
+      "head_sha": "ea0da82ece52e57cda2cae643ea5097785d94fae",
+      "merge_commit": "7c651522d4a90eaa96a7b2e434d49f0ffe6a0ccc",
+      "modified_translation_files": [
+        "Vanilla Events Expanded Russian Language Pack/1.6/Languages/Russian/Keyed/VanillaEventsExpanded_Keyed_VEE_Settings.xml",
+        "Vanilla Expanded Framework Russian Language Pack/1.6/Languages/Russian/Keyed/Contraband.xml",
+        "Vanilla Expanded Framework Russian Language Pack/1.6/Languages/Russian/Keyed/Settings.xml",
+        "Vanilla Ideology Expanded Russian Language Pack/1.6/Memes/Languages/Russian/DefInjected/MemeDef/Memes_Misc.xml",
+        "Vanilla Landmarks Expanded Russian Language Pack/1.6/Languages/Russian/DefInjected/TerrainDef/Terrain_Natural_TerrainDef.xml",
+        "Vanilla Psycasts Expanded Russian Language Pack/1.6/Main/Languages/Russian/DefInjected/HediffDef/Hediffs.xml"
+      ],
+      "verified_outcome": "accepted_into_community_translation"
+    },
+    {
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48",
+      "state": "open",
+      "created_at": "2026-12-02T12:34:14Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1ae45165417f34a1f5805cdc7b0d8649780d1b9d",
+      "merge_commit": null,
+      "modified_translation_files": [
+        "Vanilla Furniture Expanded Russian Language Pack/1.7/MainWithoutRoyalty/Languages/Russian/DefInjected/JobDef/Jobs_PlayPiano_NoRoyalty.xml"
+      ],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/8",
+      "state": "closed",
+      "created_at": "2026-11-06T16:59:02Z",
+      "closed_at": "2026-11-06T19:26:53Z",
+      "merged_at": "2026-11-06T19:26:53Z",
+      "head_sha": "dd820d445b9beb2307555bd9628f6b19bc1d26ab",
+      "merge_commit": "d8fc61b6a8070e9b52ee17c1e55a866b11149c2b",
+      "modified_translation_files": [
+        "1.7/Languages/Russian/DefInjected/ConceptDef/AdditionalRussian.xml",
+        "1.7/Languages/Russian/DefInjected/RoomRoleDef/AdditionalRussian.xml",
+        "1.7/Languages/Russian/Keyed/AdditionalRussian.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/9",
+      "state": "closed",
+      "created_at": "2026-11-07T17:00:31Z",
+      "closed_at": "2026-11-08T05:07:33Z",
+      "merged_at": "2026-11-08T05:07:32Z",
+      "head_sha": "772a66e2863430974efbf8b7577f22fa65949569",
+      "merge_commit": "6c2e05c52b440083431693b55f70cae09239cbca",
+      "modified_translation_files": [
+        "1.7/Odyssey/Languages/Russian/DefInjected/MainButtonDef/AdditionalRussian.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/Zaljerem/Hospitality/pull/16",
+      "state": "closed",
+      "created_at": "2026-11-07T17:07:18Z",
+      "closed_at": "2026-11-13T01:15:18Z",
+      "merged_at": "2026-11-13T01:15:18Z",
+      "head_sha": "417ea7b76e1725d60b7a1ed4d3a8d5d90e37172e",
+      "merge_commit": "233cff8735bdb2da2da046751a24ae976fc7bc19",
+      "modified_translation_files": [
+        "1.7/Languages/Russian/DefInjected/ThoughtDef/Thoughts_Guest.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/Zeracronius/DynamicTradeInterface/pull/79",
+      "state": "closed",
+      "created_at": "2026-11-06T17:14:57Z",
+      "closed_at": "2026-11-14T19:01:49Z",
+      "merged_at": "2026-11-14T19:01:49Z",
+      "head_sha": "1be2bab4e573295a4830ee7f296046c2e9263ae7",
+      "merge_commit": "32afa000b35be155fa267605ae75d492d33d4b18",
+      "modified_translation_files": [
+        "Languages/Russian/DefInjected/DynamicTradeInterface.Defs.TradeColumnDef/CommunityRussianAdditions.xml",
+        "Languages/Russian/Keyed/CommunityRussianAdditions.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/bbradson/Adaptive-Storage-Framework/pull/41",
+      "state": "closed",
+      "created_at": "2026-10-30T11:45:04Z",
+      "closed_at": "2026-11-22T13:13:54Z",
+      "merged_at": null,
+      "head_sha": "4d8c34b6362f3a436c73ac942d985195b5435fa5",
+      "merge_commit": null,
+      "modified_translation_files": [
+        "Languages/Russian/DefInjected/AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml",
+        "Languages/Russian/Keyed/Keys.xml"
+      ],
+      "verified_outcome": "closed_unmerged"
+    },
+    {
+      "url": "https://github.com/csh1668/YetAnotherResearchTree/pull/6",
+      "state": "closed",
+      "created_at": "2026-10-28T11:07:20Z",
+      "closed_at": "2026-11-09T09:50:07Z",
+      "merged_at": "2026-11-09T09:50:07Z",
+      "head_sha": "79d41e0f5f1356d122141050bed1d90035ab90e7",
+      "merge_commit": "9025cb40e41356d88e8ad619e4c1ea062770f14f",
+      "modified_translation_files": [
+        "Languages/Russian (Русский)/Keyed/YART.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/emipa606/ShowMeYourHands/pull/12",
+      "state": "closed",
+      "created_at": "2026-11-06T17:58:08Z",
+      "closed_at": "2026-11-26T19:17:25Z",
+      "merged_at": "2026-11-26T19:17:25Z",
+      "head_sha": "45edd53382397aa5cdd02b0ea984911979c21ee9",
+      "merge_commit": "f3c0a97fb88eba51424e10feac6a8aaff1b2c6c8",
+      "modified_translation_files": [
+        "Languages/Russian/Keyed/Mod_Settings.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/ilyvion/loading-progress/pull/13",
+      "state": "closed",
+      "created_at": "2026-11-03T17:29:14Z",
+      "closed_at": "2026-11-05T06:39:55Z",
+      "merged_at": "2026-11-05T06:39:55Z",
+      "head_sha": "d439056c9528cf014553b7b423e00aa01d11d17a",
+      "merge_commit": "7232b7fa83e42fd891a106ff001a3015aad1a545",
+      "modified_translation_files": [],
+      "verified_outcome": "accepted_translation_listing"
+    },
+    {
+      "url": "https://github.com/m00nl1ght-dev/MapPreview/pull/23",
+      "state": "closed",
+      "created_at": "2026-11-06T17:05:06Z",
+      "closed_at": "2026-11-07T12:02:15Z",
+      "merged_at": null,
+      "head_sha": "1049cd4ea02546a7af3eab3e13ee8784a8af20ed",
+      "merge_commit": null,
+      "modified_translation_files": [
+        "1.7/Languages/Russian/Keyed/CommunityRussianAdditions.xml"
+      ],
+      "confirmation": "https://github.com/m00nl1ght-dev/MapPreview/pull/23#issuecomment-6706681340",
+      "verified_outcome": "accepted_manually"
+    },
+    {
+      "url": "https://github.com/merthsoft/designator-shapes/pull/15",
+      "state": "closed",
+      "created_at": "2026-10-28T09:24:32Z",
+      "closed_at": "2026-11-02T09:12:06Z",
+      "merged_at": "2026-11-02T09:12:06Z",
+      "head_sha": "cf5d3cc0f4f958c1558101d0be8ee0e3edd0c1b1",
+      "merge_commit": "89f28937cec032270459cdf75737e633e664aaf6",
+      "modified_translation_files": [
+        "Languages/Russian/DefInjected/DrawStyleDef/DrawStyles.xml",
+        "Languages/Russian/DefInjected/Merthsoft.DesignatorShapes.Defs.DesignatorShapeDef/DesignatorShapes.xml",
+        "Languages/Russian/DefInjected/Merthsoft.DesignatorShapes.Defs.OverlayGroupDef/OverlayGroups.xml",
+        "Languages/Russian/Keyed/DesignatorShapes_Keys.xml",
+        "Languages/Russian/Keyed/PaletteSettings.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/realloon/CustomizeWeapon/pull/10",
+      "state": "open",
+      "created_at": "2026-11-06T17:08:09Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "dec6b152d7974d554ad29a4490c940827106adce",
+      "merge_commit": null,
+      "modified_translation_files": [],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/tenguin/Rimworld_BloodAnimations/pull/3",
+      "state": "open",
+      "created_at": "2026-11-06T17:11:25Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "2a3aef9365e8fdc29eae4e7e30f00c1fd523c541",
+      "merge_commit": null,
+      "modified_translation_files": [],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/tomvd/Hospital/pull/66",
+      "state": "closed",
+      "created_at": "2026-11-06T17:10:11Z",
+      "closed_at": "2026-11-18T16:54:15Z",
+      "merged_at": "2026-11-18T16:54:15Z",
+      "head_sha": "d05775c2ec957032420a364cebf281c3c210fb02",
+      "merge_commit": "fe0cd5c6684152a6455cb5d74500f6e04aad58d5",
+      "modified_translation_files": [
+        "1.7/Languages/Russian/DefInjected/IncidentDef/CommunityRussianAdditions.xml",
+        "1.7/Languages/Russian/DefInjected/MainButtonDef/CommunityRussianAdditions.xml",
+        "1.7/Languages/Russian/DefInjected/PawnColumnDef/CommunityRussianAdditions.xml",
+        "1.7/Languages/Russian/DefInjected/ThingDef/CommunityRussianAdditions.xml",
+        "1.7/Languages/Russian/Keyed/CommunityRussianAdditions.xml"
+      ],
+      "verified_outcome": "accepted"
+    },
+    {
+      "url": "https://github.com/fernyrepos/Better-Architect-Menu/pull/224",
+      "state": "open",
+      "created_at": "2026-12-02T12:48:38Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "d345d63f76c12f044fc269fb9d2bbef222faef6a",
+      "merge_commit": null,
+      "modified_translation_files": [
+        "Languages/Russian/DefInjected/DesignationCategoryDef/DesignationCategories.xml"
+      ],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/NathanIkola/LightsOut/pull/21",
+      "state": "open",
+      "created_at": "2026-12-02T12:34:42Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "a5b5ee01f3729844f6f9dcc8d678b6547df0190b",
+      "merge_commit": null,
+      "modified_translation_files": [],
+      "verified_outcome": "open"
+    },
+    {
+      "url": "https://github.com/UnlimitedHugs/RimworldAllowTool/pull/67",
+      "state": "open",
+      "merged_at": null,
+      "closed_at": null,
+      "created_at": "2026-12-02T13:53:37Z",
+      "head_sha": "17033157441d6dcff65f0599c80ad621311e56d1",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Mods/AllowTool/Languages/Russian/DefInjected/KeyBindingDef/DesignatorBindings.xml",
+        "Mods/AllowTool/Languages/Russian/Keyed/AllowToolRussian.xml"
+      ]
+    },
+    {
+      "url": "https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119",
+      "state": "open",
+      "merged_at": null,
+      "closed_at": null,
+      "created_at": "2026-12-02T13:54:16Z",
+      "head_sha": "b54daac6a1a23cae25bff38fc735b166c130dbf2",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Mods/HugsLib/Languages/Russian/Keyed/Russian.xml"
+      ]
+    },
+    {
+      "url": "https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1",
+      "state": "open",
+      "created_at": "2026-12-02T16:04:20Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1676517207248cfcf3c46f730c819dba3665e218",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "_Mod/LWM.DeepStorage/Languages/Russian/Keyed/LWM.ListerHaulables.xml"
+      ]
+    },
+    {
+      "url": "https://github.com/Zhuma5/XenotypeSummary/pull/1",
+      "state": "open",
+      "created_at": "2026-12-02T16:03:49Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "1c02d317fd9fc350ed49d7d67fe8d29e0156204e",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Languages/Russian/Keyed/Keys.xml"
+      ]
+    },
+    {
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49",
+      "state": "open",
+      "created_at": "2026-12-02T16:59:39Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "54cf69160446e731e26a90ea68359a6a15d0b5b1",
+      "merge_commit": null,
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/DefInjected/RulePackDef/VEF_Update202612_Russian.xml",
+        "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/DefInjected/StatDef/VEF_Update202612_Russian.xml",
+        "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/Keyed/VEF_Update202612_Russian.xml",
+        "Vanilla Expanded Framework Russian Language Pack/LoadFolders.xml"
+      ],
+      "review_comment_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4773653446",
+      "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4774478798",
+      "rereview_status": "completed_no_findings",
+      "rereview_result_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#issuecomment-7355660062",
+      "rereview_completed_at": "2026-12-02T19:07:35Z",
+      "reviewed_rulepack_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90"
+    },
+    {
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51",
+      "verified_outcome": "open",
+      "modified_translation_files": [
+        "Vanilla Apparel Expanded Russian Language Pack/Accessories/Languages/Russian/DefInjected/ThingDef/Apparel_Utility.xml"
+      ],
+      "state": "open",
+      "created_at": "2026-12-03T08:56:53Z",
+      "closed_at": null,
+      "merged_at": null,
+      "head_sha": "c6c16e394d70ffd201ca99cabd8bc946e1f93149",
+      "merge_commit": null
+    }
+  ],
+  "gravship_excluded_from_final_pr47": "https://github.com/OneCodeUnit/VanillaRussianExpanded/commit/0cc65add5d8e9cae74d9caab30fd71660de20103",
+  "checked_at": "2026-12-03T09:08:41+00:00"
+}

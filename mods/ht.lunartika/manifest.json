@@ -51,9 +51,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834944785#comment_568178748713654676",
+    "affected_xml_files": 6,
+    "recipient": "RIMHUB",
+    "target_kind": "community_translation",
+    "scope": "Reported six invalid XML files to the Russian provider and a tested in-memory correction for the unescaped color tags.",
+    "offered_at": "2026-12-02"
   },
   "work_stage": "reviewed_uninstalled",
   "inventory": {

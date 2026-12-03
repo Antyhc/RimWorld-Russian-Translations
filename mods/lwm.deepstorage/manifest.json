@@ -35,9 +35,21 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
-    "contact_url": null
+    "status": "open",
+    "pr_url": "https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1",
+    "contact_url": null,
+    "submitted_at": "2026-12-02T16:04:20Z",
+    "head_sha": "1676517207248cfcf3c46f730c819dba3665e218",
+    "base_sha": "810e7e4a7704d0167598a8df42ae814036f32d32",
+    "base_branch": "experimental",
+    "checked_at": "2026-12-02",
+    "entries_submitted": 2,
+    "native_xml_submitted": true,
+    "fresh_game_test_claimed": false,
+    "original_native_accepted": false,
+    "scope": "Two ListerHaulables settings texts on the experimental 1.7 branch. They are absent from master.",
+    "response_evidence": "https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1/files",
+    "target_kind": "original_mod"
   },
   "original": {
     "author": "Little White Mouse",
@@ -125,7 +137,9 @@
       "_Mod/LWM.DeepStorage/Languages/Russian/DefInjected/ThingDef/Weapon_Lockers.xml",
       "_Mod/LWM.DeepStorage/Languages/Russian/Keyed/LWM.DeepStorage.Keys.xml",
       "_Mod/LWM.DeepStorage/Languages/Russian/Keyed/LWM.Settings.Keys.xml"
-    ]
+    ],
+    "maintained_repository_url": "https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage",
+    "maintained_branch": "experimental"
   },
   "inventory": {
     "saved_records": 2,

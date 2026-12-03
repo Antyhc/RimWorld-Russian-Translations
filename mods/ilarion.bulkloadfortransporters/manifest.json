@@ -18,28 +18,59 @@
         "Attribute the original authors and identify Antyhc's Russian additions; do not reuse unrelated third-party Russian wording without its own permission."
       ],
       "source_permission_review": "community/rights-updates.public.json",
-      "source_permission_checked_date": "2026-11-06"
+      "source_permission_checked_date": "2026-11-06",
+      "license_evidence_file": "rights-evidence.json",
+      "required_notice_files": {
+        "About/License.txt": "ff5a610c0abe5d97d004f3197033628b7766c66113def0ee46e45f220ff37e6b",
+        "About/Credits.txt": "014a9ba2f0e1c6ce507996a743e509fc7c8e5285ae3d67ce64b5301c765a189d"
+      }
     },
     "icon": {
-      "status": "unknown",
-      "license": null,
-      "evidence": null,
-      "attribution": null
+      "status": "confirmed",
+      "kind": "original_typographic_fallback",
+      "license": "MIT",
+      "evidence": "cover-evidence.json",
+      "attribution": "Own typographic cover by Antyhc; no original mod artwork",
+      "source_sha256": "36200301ae727bba4ba16f97174de12906c845959ab516d748e4f0ae70e34173",
+      "preview_sha256": "36200301ae727bba4ba16f97174de12906c845959ab516d748e4f0ae70e34173",
+      "original_mod_art_used": false
     }
   },
   "qa": {
-    "technical": "pending",
-    "linguistic": "pending",
-    "source_current": false,
-    "in_game": "not_tested",
-    "checked_at": "2026-10-28T09:15:27.268425+00:00"
+    "technical": "passed",
+    "linguistic": "ai_reviewed",
+    "source_current": true,
+    "in_game": "passed",
+    "checked_at": "2026-12-02T13:47:46.549639+00:00",
+    "source_checked_at": "2026-12-02T13:47:46.549639+00:00",
+    "payload_sha256": "dcd9ea64951c5f3e26259f2b28c7e03678beb04c2b7d10ba52f151497c8cf0af",
+    "source_snapshot_sha256": "974e45130d57189983e8a2b9c05335aae3859dfb07ad5fea4ab8f7d6a34dfc7b",
+    "evidence": "qa-evidence.json",
+    "coverage": "All54current original English Keyed values; no original Russian keys.",
+    "standalone_minimal_game_test": "passed_actual_control_and_candidate",
+    "game_evidence": "game-test-evidence.json",
+    "game_test_evidence_sha256": "a8e80821aa947367ccd4843f0f8b0eb06f4ab28e92538341c449ea6ad198a283",
+    "game_version": "1.7.5000 rev1275",
+    "game_test_scope": "Actual isolated startup and all-master-target readback. Enabled targets match English then Russian with physical/Keyed ownership; disabled targets preserve exact control state and receive no candidate injection. Exact active context, source/payload/probe hashes and full error multiset verified. No save, extended gameplay or full human proofreading claim.",
+    "ui_inspected": true,
+    "ui_scope": "Engine-generated candidate screenshot visibly confirms the Russian main menu. Bulk settings panels, menu fit, hauling jobs, transporters and colony gameplay were not opened or tested.",
+    "public_release_validation": "passed_exact_source_bound_literal_prefix_review",
+    "export_recheck": "github-export-recheck.json"
   },
   "publication": {
-    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/ilarion.bulkloadfortransporters",
-    "github_status": "metadata_only",
-    "workshop_url": null,
-    "workshop_id": null,
-    "workshop_status": "not_published"
+    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/21521bc16a953321ed197033c772e96cde39fb12/mods/ilarion.bulkloadfortransporters",
+    "github_status": "translation_published",
+    "workshop_id": "3835889134",
+    "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134",
+    "workshop_status": "published",
+    "release_blockers": [],
+    "installation_tested": false,
+    "authenticated_page_verified": true,
+    "anonymous_page_verified": true,
+    "collection_membership_verified": true,
+    "publication_evidence": "workshop-publication-evidence.json",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json",
+    "github_export_review_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2"
   },
   "integration": {
     "status": "open",
@@ -52,11 +83,12 @@
     "original_native_accepted": false,
     "entries_submitted": 52,
     "fresh_game_test_claimed": false,
-    "response_evidence": "community/outreach-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json"
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+    "scope": "Current GitHub52-key source variant; separate Steam54 payload has49shared exactEnglish+5Steam-only keys. ThreeGitHub-only keys retained in the existing PR and private union57 store; no PR rewrite performed."
   },
   "original": {
     "author": "Ilarion",
@@ -115,12 +147,39 @@
     "work_stage": "installed_local",
     "saved_translation_store": true
   },
-  "work_stage": "installed_local",
+  "work_stage": "published_local_game_test_passed_workshop_installation_pending",
   "monitor": {
     "github_tree": {
       "repository": "Ilarion33/BulkLoadForTransporters",
       "ref": "main",
       "baseline_file": "source.tree.json"
     }
+  },
+  "duplicate_translation": {
+    "status": "checked_no_current_equivalent",
+    "checked_at": "2026-11-08T07:05:45.247316+00:00",
+    "candidates": [],
+    "scope": "No original Russian; root completed a focused official Workshop exact-title search with8results and0Russian equivalents. No duplicate page created. Root retains full search evidence."
+  },
+  "compatibility_notes": [
+    "Bulk Load original declares1.6/1.7 and requires Harmony plus a compatible Pick Up And Haul API. The actual tested Mehni.PickUpAndHaul dependency declares only through1.6; these language/startup checks do not certify all hauling mechanics."
+  ],
+  "literal_ui_prefix_exceptions": {
+    "evidence": "literal-ui-prefix-review.json",
+    "evidence_sha256": "8ea8653083f94daabd5829c3d87116ab98d9f23e08d1472e7f67ad648e231e1a",
+    "entries": [
+      {
+        "key": "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip",
+        "source_hash": "8a83566ee812b40b78349a4fd752873f2fb4226a49390a042100f95647ff2a59",
+        "source_prefix": "[Recommended]",
+        "translated_prefix": "[Рекомендуется]"
+      },
+      {
+        "key": "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip",
+        "source_hash": "ec63cab6291459c50cc0eb04ac1cd5e2cfda79328f6d99e6f2a07597a4ffacb9",
+        "source_prefix": "[Recommended]",
+        "translated_prefix": "[Рекомендуется]"
+      }
+    ]
   }
 }
