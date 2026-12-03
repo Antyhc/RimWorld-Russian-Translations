@@ -18,5 +18,7 @@
   "source_snapshot_sha256": "394d62804f6cec3cdc4ee017c6a88c96d050c10e7e36b148f1875bb03b30ad92",
   "game_evidence": "game-test-evidence.json",
   "biotech_and_community_pack": "biotech-game-evidence.json",
-  "payload_sha256": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7"
+  "payload_sha256": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7",
+  "historical_revision": "2026-12-02",
+  "superseded_by": "workshop-revision-evidence.json"
 }

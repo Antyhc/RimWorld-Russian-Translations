@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T17:50:14+00:00",
+  "generated_at": "2026-12-03T08:46:30+00:00",
   "mods": [
     {
       "schema_version": 1,
@@ -2023,41 +2023,70 @@
       ],
       "rights": {
         "translation": {
-          "status": "unknown",
-          "license": null,
-          "evidence": null,
-          "attribution": null
+          "status": "confirmed",
+          "license": "Original author's explicit permission for a standalone translation",
+          "evidence": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178417224",
+          "attribution": "Original by Arky (Arkymn). Independent Russian wording by Antyhc, prepared with OpenAI Codex.",
+          "scope": "The original author requested that the translator publish and maintain a separate translation mod.",
+          "required_notice_files": {
+            "About/Credits.txt": "6ab4074fd481693598664e37232b765ff55c712a180f9ef4305bd59d0c59f7f9"
+          }
         },
         "icon": {
-          "status": "unknown",
-          "license": null,
-          "evidence": null,
-          "attribution": null
+          "status": "confirmed",
+          "license": "Original cover created for this translation",
+          "evidence": "cover-evidence.json",
+          "attribution": "Original typographic cover by the Antyhc translation project.",
+          "source_sha256": "d529ba9bb063a8a6b1ea8de9d670bf8937c5f20bbf9f3ef6c3b9c3f5d38115f9",
+          "preview_sha256": "d529ba9bb063a8a6b1ea8de9d670bf8937c5f20bbf9f3ef6c3b9c3f5d38115f9"
         }
       },
       "qa": {
-        "technical": "pending",
-        "linguistic": "pending",
-        "source_current": false,
-        "in_game": "not_tested",
-        "checked_at": "2026-10-28T09:15:27.268425+00:00"
+        "technical": "passed",
+        "linguistic": "ai_reviewed",
+        "source_current": true,
+        "in_game": "passed",
+        "checked_at": "2026-12-03T08:18:58+00:00",
+        "source_checked_at": "2026-12-03T08:18:58+00:00",
+        "evidence": "qa-evidence.json",
+        "game_evidence": "game-test-evidence.json",
+        "game_test_evidence_sha256": "d80b0c076564c7854e67be1e784e0cd1ca2345057cf542de8dcba3658c4a158a",
+        "source_snapshot_sha256": "e4daa884c1387655f7f61a4c051b70666eb001acb3a812339e5d37494fcb52b1",
+        "payload_sha256": "014664ab32fc1129620b457f17e60be5e92754dde7f8f5932cf470dfffdf56b9",
+        "game_version": "1.7.5028 rev48",
+        "ui_inspected": false,
+        "ui_scope": "Settings values verified by the game. This check covered the data displayed by the settings window.",
+        "workshop_installation_tested": true,
+        "workshop_downloaded_keys_verified": 16
       },
       "publication": {
         "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/arkymn.slowerpawntickrate",
         "github_status": "metadata_only",
-        "workshop_url": null,
-        "workshop_id": null,
-        "workshop_status": "not_published"
+        "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052",
+        "workshop_id": "3849999052",
+        "workshop_status": "published",
+        "workshop_title": "Slower Pawn Tick Rate — русский перевод",
+        "coverage": "Russian text for all sixteen current settings keys in RimWorld 1.7.",
+        "published_at": "2026-12-03T08:27:28.377634+00:00",
+        "anonymous_page_verified": true,
+        "dependency_verified": true,
+        "collection_membership_verified": true,
+        "installation_tested": true,
+        "publication_evidence": "workshop-publication-evidence.json"
       },
       "integration": {
-        "status": "translation_offered",
+        "status": "author_requested_standalone_translation",
         "pr_url": null,
         "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178395541",
         "entries_offered": 16,
         "recipient": "Arky",
         "target_kind": "original_author",
         "scope": "Native integration offered for sixteen settings; separate publication permission requested.",
-        "offered_at": "2026-12-02"
+        "offered_at": "2026-12-02",
+        "original_native_accepted": false,
+        "contact_status": "author_replied",
+        "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178417224",
+        "response_evidence": "translation-rights-evidence.json"
       },
       "original": {
         "author": "Arkymn",
@@ -2095,7 +2124,30 @@
         "work_stage": "installed_local",
         "saved_translation_store": true
       },
-      "work_stage": "installed_local",
+      "work_stage": "published",
+      "duplicate_translation": {
+        "status": "checked_no_current_equivalent",
+        "checked_at": "2026-12-03T08:16:05.204336+00:00",
+        "evidence": "duplicate-evidence.json"
+      },
+      "literal_ui_prefix_exceptions": {
+        "entries": [
+          {
+            "key": "Keyed|SlowerPawnTickRate.ThingSectionLabel",
+            "source_hash": "70e20cb59edadb6c90bfb6f4ceae17176d753968ea7d370edfca60d8f947984e",
+            "source_prefix": "[Experimental]",
+            "translated_prefix": "[Экспериментально]"
+          },
+          {
+            "key": "Keyed|SlowerPawnTickRate.WorldObjectSectionLabel",
+            "source_hash": "011fd61370909c02daabc300aa744b070863e67644f9dd14bc8f332c7fbdb199",
+            "source_prefix": "[Experimental]",
+            "translated_prefix": "[Экспериментально]"
+          }
+        ],
+        "evidence": "literal-ui-prefix-review.json",
+        "evidence_sha256": "6df33a09daaf729399cb59ff0b36b4e1b72df18de8faad66b9df2980c871d55e"
+      },
       "manifest": "mods/arkymn.slowerpawntickrate/manifest.json"
     },
     {
@@ -5879,7 +5931,15 @@
         "recipient": "FarTresh",
         "target_kind": "community_translation",
         "scope": "Offered wording for a cost breakdown with two placeholders to the Russian provider.",
-        "offered_at": "2026-12-02"
+        "offered_at": "2026-12-02",
+        "community_translation_response": {
+          "respondent": "FarTresh",
+          "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611939083#comment_567052848806828638",
+          "response_status": "acknowledged_for_future_review",
+          "response_checked_on": "2026-12-03",
+          "scope": "The Russian translation maintainer may address the suggested cost-display wording.",
+          "accepted": false
+        }
       },
       "original": {
         "author": "PCR、114、梓磐谷客、伊贝森、Marukun",
@@ -9945,16 +10005,20 @@
         "linguistic": "ai_reviewed",
         "source_current": true,
         "in_game": "passed",
-        "checked_at": "2026-12-02T16:45:07.126420+00:00",
-        "evidence": "qa-evidence.json",
-        "game_evidence": "game-test-evidence.json",
-        "source_checked_at": "2026-12-02T16:45:07.126420+00:00",
-        "game_test_evidence_sha256": "6a564bad5d143e9a33de94909f1b8c6dfdddd21a0755d25beed09058a68b6d8d",
-        "payload_sha256": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7",
-        "source_snapshot_sha256": "394d62804f6cec3cdc4ee017c6a88c96d050c10e7e36b148f1875bb03b30ad92",
-        "game_version": "1.7.5026 rev1164",
-        "ui_inspected": true,
-        "ui_scope": "The Russian startup screen was inspected. The isolated copy displayed the Steam initialization notice. An interactive colony was not used."
+        "checked_at": "2026-12-03T08:22:34.291624+00:00",
+        "evidence": "workshop-revision-evidence.json",
+        "game_evidence": "workshop-revision-evidence.json",
+        "source_checked_at": "2026-12-03T08:22:34.291624+00:00",
+        "game_test_evidence_sha256": "5aaa07be60561e59e34cbc9e224ea0ed2a1fe10c0e11963649c43d5cd5fb3b28",
+        "payload_sha256": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+        "source_snapshot_sha256": "e18917416ce4e81b9bd905ff673e4736539e6781869f20d35dc2306d23a8e969",
+        "game_version": "1.7.5028 rev48",
+        "ui_inspected": false,
+        "ui_scope": "The candidate was tested through the game's complete battle-log entry. This revision did not require a separate visual inspection.",
+        "tested_game_versions": [
+          "1.7.5026 rev1164",
+          "1.7.5028 rev48"
+        ]
       },
       "publication": {
         "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/oskarpotocki.vanillafactionsexpanded.core",
@@ -9963,14 +10027,15 @@
         "workshop_id": "3849690645",
         "workshop_status": "published",
         "workshop_title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
-        "coverage": "13 new Russian XML entries for genes, turrets, animals and the combat log.",
+        "coverage": "13 original English values, represented by 6 scalar translations and 16 localized rules for the full combat log.",
         "anonymous_page_verified": true,
         "dependency_verified": true,
         "collection_membership_verified": true,
         "published_at": "2026-12-02T16:47:08.592234+00:00",
         "installation_tested": true,
-        "publication_evidence": "workshop-publication-evidence.json",
-        "release_blockers": []
+        "publication_evidence": "workshop-revision-evidence.json",
+        "release_blockers": [],
+        "last_verified_revision_at": "2026-12-03T08:22:34.291624+00:00"
       },
       "integration": {
         "pr_history": [
@@ -10011,19 +10076,30 @@
         "community_translation_accepted": false,
         "merged": false,
         "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49",
-        "head_sha": "1c166989db1330d98c37947564f01e1d73549fab",
+        "head_sha": "54cf69160446e731e26a90ea68359a6a15d0b5b1",
         "base_sha": "3d3fa7c0c0df40a6388cc0986fd9ea0818c337bf",
         "base_branch": "main",
         "status": "open",
         "target_kind": "community_translation",
         "submitted_at": "2026-12-02T16:59:39Z",
-        "checked_at": "2026-12-02",
+        "checked_at": "2026-12-03",
         "entries_submitted": 13,
         "native_xml_submitted": false,
-        "fresh_game_test_claimed": false,
+        "fresh_game_test_claimed": true,
         "original_native_accepted": false,
-        "scope": "Thirteen Russian values offered to the existing community translation for the 1.7 branch of the original framework. Twenty-nine community dictionaries were checked.",
-        "response_evidence": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49/files"
+        "scope": "Six scalar fields and seven English combat-log productions, represented by sixteen rules in the adapted Russian list. Twenty-nine community dictionaries were checked for overlap.",
+        "response_evidence": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49/files",
+        "review_comment_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4773653446",
+        "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4774478798",
+        "rereview_status": "completed_no_findings",
+        "rereview_result_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#issuecomment-7355660062",
+        "rereview_completed_at": "2026-12-02T19:07:35Z",
+        "review_fix_scope": "The full Russian log was exercised for seven injury and loss combinations.",
+        "release_rulepack_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90",
+        "source_rule_count": 7,
+        "localized_rule_count": 16,
+        "scalar_entries": 6,
+        "fresh_game_test_scope": "The same XML bytes were tested in the updated Workshop supplement. The load route of the upstream proposal was checked against its LoadFolders.xml."
       },
       "original": {
         "author": "Oskar Potocki, XeoNovaDan, Orion, Kikohi, Taranchuk, Sarg Bjornson, Erdelf",
@@ -10200,6 +10276,10 @@
           "3800150678"
         ],
         "scope": "None of the thirteen additions had a Russian entry in five named VEF translations or two multi-mod providers. The already translated base-health description was excluded."
+      },
+      "rule_list_reviews": {
+        "evidence": "grammar-review.json",
+        "evidence_sha256": "75c3d245dc5be19807bf93642b2753d4f3707c631c6517921dcd1202a2887201"
       },
       "manifest": "mods/oskarpotocki.vanillafactionsexpanded.core/manifest.json"
     },
@@ -21010,25 +21090,25 @@
     "model_held_tasks": 10,
     "private_model_test_values": 473,
     "store_scope_unverified": 2,
-    "technically_checked": 22,
-    "game_tested": 20,
+    "technically_checked": 23,
+    "game_tested": 21,
     "github_metadata_records": 168,
     "github_published": 19,
-    "workshop_submitted": 20,
-    "workshop_published": 17,
+    "workshop_submitted": 21,
+    "workshop_published": 18,
     "pull_requests": 28,
     "integration_records": 30,
     "accepted": 10,
-    "awaiting_rights": 82,
+    "awaiting_rights": 81,
     "needs_update": 13,
-    "freshness_unverified": 146,
+    "freshness_unverified": 145,
     "static_inventory_pass": 129,
     "static_inventory_flagged": 20,
     "static_findings": 49,
     "repository_monitors": 34,
     "pull_request_monitors": 27,
     "icon_permission_requests": 2,
-    "workshop_public_pages_verified": 17,
+    "workshop_public_pages_verified": 18,
     "workshop_content_check_pending": 0,
     "workshop_source_monitors": 168
   }

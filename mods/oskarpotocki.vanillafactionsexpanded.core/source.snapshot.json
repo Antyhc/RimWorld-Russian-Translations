@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:45:07.126420+00:00",
-  "scope": "Thirteen selected English values in Vanilla Expanded Framework 1.7 on Steam, item 2023507013.",
+  "generated_at": "2026-12-03T07:36:20+00:00",
+  "scope": "Six scalar English values and seven ordered VEF grammar source rules checked against the installed 1.7 original. The additional grouped key and the hashes of the inherited Core rules describe a single whole-list injection.",
   "strings": {
     "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.0": "51ee83ea378cec770319fb73a92590f5d8db59de8be1d6e16afdcc25046ad265",
     "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.1": "18f941dc74e8cebac3f9b2cb8d1ed83bbdc6b5cdcdc8ca4edd4167cd3681b5cd",
@@ -15,7 +15,8 @@
     "Keyed|PipeSystem_TurretResourceOff": "268f9d5afd6c815d1c10b3b53476fc26df6b38028fb1466685b15b5b7d6cf508",
     "Keyed|VGE_StatsReport_Below50Health": "0dce0f7a1460ddd2538eefef41eeecc368fcc949898477c4594d6aacbc2df5b3",
     "Keyed|VGE_StatsReport_Day": "498c9e3db38334fd91dee68649bb0b13824bb45c6f5865745347497da8d1895a",
-    "Keyed|VGE_StatsReport_Night": "8d9e3458461b9a1e527de4be53f7ea1df15005e19094a11f408de84ae54b6acb"
+    "Keyed|VGE_StatsReport_Night": "8d9e3458461b9a1e527de4be53f7ea1df15005e19094a11f408de84ae54b6acb",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings": "20c941040199f260e9e7f72a2dab9091b7846364ee4bcb9833de1560f74b88e0"
   },
   "signatures": {
     "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.0": {
@@ -100,6 +101,26 @@
       "tokens": [],
       "tags": [],
       "source_empty": false
+    },
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings": {
+      "source_hash": "20c941040199f260e9e7f72a2dab9091b7846364ee4bcb9833de1560f74b88e0",
+      "tokens": [
+        "[charging]",
+        "[crushed]"
+      ],
+      "tags": [],
+      "source_empty": false
+    }
+  },
+  "rule_list_context": {
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings": {
+      "source": "6ad8fc124469b3456acc2e75cd82b3bdfc21c359f077afa36645c1ca9b60c775",
+      "included": {
+        "DefInjected|RulePackDef|DamageEvent_Include.rulePack.rulesStrings": {
+          "source": "60e03a9cfd8484be8987d044bbc86efa914c19d41f70009fc643f2f07679cdae",
+          "localized": "5c96350d021221693c8f1f58098d9288bcdc3a132f03c996c6fd6c2ae28d475f"
+        }
+      }
     }
   }
 }

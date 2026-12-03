@@ -8,41 +8,70 @@
   ],
   "rights": {
     "translation": {
-      "status": "unknown",
-      "license": null,
-      "evidence": null,
-      "attribution": null
+      "status": "confirmed",
+      "license": "Original author's explicit permission for a standalone translation",
+      "evidence": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178417224",
+      "attribution": "Original by Arky (Arkymn). Independent Russian wording by Antyhc, prepared with OpenAI Codex.",
+      "scope": "The original author requested that the translator publish and maintain a separate translation mod.",
+      "required_notice_files": {
+        "About/Credits.txt": "6ab4074fd481693598664e37232b765ff55c712a180f9ef4305bd59d0c59f7f9"
+      }
     },
     "icon": {
-      "status": "unknown",
-      "license": null,
-      "evidence": null,
-      "attribution": null
+      "status": "confirmed",
+      "license": "Original cover created for this translation",
+      "evidence": "cover-evidence.json",
+      "attribution": "Original typographic cover by the Antyhc translation project.",
+      "source_sha256": "d529ba9bb063a8a6b1ea8de9d670bf8937c5f20bbf9f3ef6c3b9c3f5d38115f9",
+      "preview_sha256": "d529ba9bb063a8a6b1ea8de9d670bf8937c5f20bbf9f3ef6c3b9c3f5d38115f9"
     }
   },
   "qa": {
-    "technical": "pending",
-    "linguistic": "pending",
-    "source_current": false,
-    "in_game": "not_tested",
-    "checked_at": "2026-10-28T09:15:27.268425+00:00"
+    "technical": "passed",
+    "linguistic": "ai_reviewed",
+    "source_current": true,
+    "in_game": "passed",
+    "checked_at": "2026-12-03T08:18:58+00:00",
+    "source_checked_at": "2026-12-03T08:18:58+00:00",
+    "evidence": "qa-evidence.json",
+    "game_evidence": "game-test-evidence.json",
+    "game_test_evidence_sha256": "d80b0c076564c7854e67be1e784e0cd1ca2345057cf542de8dcba3658c4a158a",
+    "source_snapshot_sha256": "e4daa884c1387655f7f61a4c051b70666eb001acb3a812339e5d37494fcb52b1",
+    "payload_sha256": "014664ab32fc1129620b457f17e60be5e92754dde7f8f5932cf470dfffdf56b9",
+    "game_version": "1.7.5028 rev48",
+    "ui_inspected": false,
+    "ui_scope": "Settings values verified by the game. This check covered the data displayed by the settings window.",
+    "workshop_installation_tested": true,
+    "workshop_downloaded_keys_verified": 16
   },
   "publication": {
     "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/arkymn.slowerpawntickrate",
     "github_status": "metadata_only",
-    "workshop_url": null,
-    "workshop_id": null,
-    "workshop_status": "not_published"
+    "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052",
+    "workshop_id": "3849999052",
+    "workshop_status": "published",
+    "workshop_title": "Slower Pawn Tick Rate — русский перевод",
+    "coverage": "Russian text for all sixteen current settings keys in RimWorld 1.7.",
+    "published_at": "2026-12-03T08:27:28.377634+00:00",
+    "anonymous_page_verified": true,
+    "dependency_verified": true,
+    "collection_membership_verified": true,
+    "installation_tested": true,
+    "publication_evidence": "workshop-publication-evidence.json"
   },
   "integration": {
-    "status": "translation_offered",
+    "status": "author_requested_standalone_translation",
     "pr_url": null,
     "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178395541",
     "entries_offered": 16,
     "recipient": "Arky",
     "target_kind": "original_author",
     "scope": "Native integration offered for sixteen settings; separate publication permission requested.",
-    "offered_at": "2026-12-02"
+    "offered_at": "2026-12-02",
+    "original_native_accepted": false,
+    "contact_status": "author_replied",
+    "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178417224",
+    "response_evidence": "translation-rights-evidence.json"
   },
   "original": {
     "author": "Arkymn",
@@ -80,5 +109,28 @@
     "work_stage": "installed_local",
     "saved_translation_store": true
   },
-  "work_stage": "installed_local"
+  "work_stage": "published",
+  "duplicate_translation": {
+    "status": "checked_no_current_equivalent",
+    "checked_at": "2026-12-03T08:16:05.204336+00:00",
+    "evidence": "duplicate-evidence.json"
+  },
+  "literal_ui_prefix_exceptions": {
+    "entries": [
+      {
+        "key": "Keyed|SlowerPawnTickRate.ThingSectionLabel",
+        "source_hash": "70e20cb59edadb6c90bfb6f4ceae17176d753968ea7d370edfca60d8f947984e",
+        "source_prefix": "[Experimental]",
+        "translated_prefix": "[Экспериментально]"
+      },
+      {
+        "key": "Keyed|SlowerPawnTickRate.WorldObjectSectionLabel",
+        "source_hash": "011fd61370909c02daabc300aa744b070863e67644f9dd14bc8f332c7fbdb199",
+        "source_prefix": "[Experimental]",
+        "translated_prefix": "[Экспериментально]"
+      }
+    ],
+    "evidence": "literal-ui-prefix-review.json",
+    "evidence_sha256": "6df33a09daaf729399cb59ff0b36b4e1b72df18de8faad66b9df2980c871d55e"
+  }
 }

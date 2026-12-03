@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:50:15+00:00",
+  "generated_at": "2026-12-03T08:46:31+00:00",
   "scope": "Static files only; no RimWorld game test is performed.",
   "release_gates": false,
   "mods": [
@@ -139,10 +139,8 @@
     {
       "package_id": "arkymn.slowerpawntickrate",
       "errors": [],
-      "warnings": [
-        "payload_missing"
-      ],
-      "language_entries": 0,
+      "warnings": [],
+      "language_entries": 16,
       "release_eligible": false
     },
     {
@@ -693,7 +691,7 @@
       "package_id": "oskarpotocki.vanillafactionsexpanded.core",
       "errors": [],
       "warnings": [],
-      "language_entries": 13,
+      "language_entries": 7,
       "release_eligible": false
     },
     {

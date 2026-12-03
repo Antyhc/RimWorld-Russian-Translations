@@ -20,7 +20,8 @@
     "3834810607",
     "3835889134",
     "3849592957",
-    "3849690645"
+    "3849690645",
+    "3849999052"
   ],
   "membership_automation": "Official SteamUGC AddDependency and RemoveDependency with fresh membership readback.",
   "website_publication_verified": true,
@@ -31,15 +32,15 @@
     "sha256": "1e0d06c154f626c71899277e16cd6c50ccdfb8b5eae7c5a901c72b4fb2ba665b"
   },
   "website_blocker": "",
-  "website_checked_at": "2026-12-02T17:12:12.6705743Z",
+  "website_checked_at": "2026-12-03T08:37:36.446099+00:00",
   "legacy_unpublished_native_draft": {
     "workshop_id": "3828791160",
     "website_publication_verified": false,
     "retained_without_deletion": true,
     "superseded_reason": "Native-created draft had incorrect web-collection creation context and failed owner web save; replaced through the official web wizard. No duplicate public collection or translation items created."
   },
-  "membership_checked_at": "2026-12-02T17:37:47.260360+00:00",
-  "membership_evidence": "community/workshop-readback-2026-12-02.json",
+  "membership_checked_at": "2026-12-03T08:37:36.446099+00:00",
+  "membership_evidence": "community/workshop-readback-2026-12-03.json",
   "currently_unavailable_member_ids": [],
-  "website_evidence": "community/workshop-readback-2026-12-02.json"
+  "website_evidence": "community/workshop-readback-2026-12-03.json"
 }

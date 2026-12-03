@@ -6,11 +6,11 @@ Russian localization maintenance for RimWorld mods: missing text, upstream
 contributions and standalone packs with confirmed distribution rights.
 A registry record alone is not an installable release.
 
-## December 2, 2026
+## December 3, 2026
 
-Seventeen of our Russian translations are available on Steam Workshop. Vanilla Expanded Framework adds 13 strings. The game loaded all 13 from a fresh Workshop download. The public collection lists all 17 available releases. [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Workshop page checks](community/workshop-readback-2026-12-02.json)
+Eighteen of our Russian translations are available on Steam Workshop. Our new Slower Pawn Tick Rate release translates 16 settings. Vanilla Expanded Framework translates six interface texts and seven source combat-log rules. Its Russian dictionary uses 16 rules to handle combinations of injured and missing body parts. The updated Workshop download produced 1,344 verified complete messages across RimWorld builds 1.7.5026 and 1.7.5028. The public collection lists all 18 available releases. [Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052) · [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Workshop page checks](community/workshop-readback-2026-12-03.json)
 
-Twelve of 28 GitHub proposals are open. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. Nineteen mod and translation maintainers received offers on Steam on December 2. Fresh Workshop downloads confirm the edits to Humanoid Alien Races and Tucked Furniture. The Hot Spring translator will review the caption at the next update. Two Misc. Training entries and 24 Vanilla Cooking Expanded values were offered in GitHub discussions. [Proposal outcomes](community/integration-readback-2026-12-02.json) · [Maintainer outreach](community/outreach.json)
+Twelve of 28 GitHub proposals are open. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. Nineteen mod and translation maintainers received offers on Steam on December 2. Fresh Workshop downloads confirm the edits to Humanoid Alien Races and Tucked Furniture. The Hot Spring and MuGirl translators acknowledged the suggestions for future review. Arky granted permission to publish and maintain a standalone Russian translation of Slower Pawn Tick Rate. Two Misc. Training entries and 24 Vanilla Cooking Expanded values were offered in GitHub discussions. [Proposal outcomes](community/integration-readback-2026-12-02.json) · [Maintainer outreach](community/outreach.json)
 
 The downloaded Vehicle Framework package passed checks for all 14 strings. The Bulk Load For Transporters release in this repository has 54 strings checked against the current Steam mod. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters)
 
@@ -110,7 +110,7 @@ offers 41 Russian values and retains the `Vanilla` name: 42 IDs in two XML files
 The PR is open, with static semantic/token QA only; no new game test or 1.7
 compatibility certification is claimed.
 
-The Steam collection is publicly accessible and lists 17 releases as of December 2. [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
+The Steam collection is publicly accessible and lists 18 releases as of December 3. [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
 
 ## Installation
 

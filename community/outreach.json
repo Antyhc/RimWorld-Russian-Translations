@@ -910,14 +910,19 @@
       "channel": "steam_workshop_comment",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178395541",
       "date": "2026-12-02",
-      "status": "awaiting_response",
+      "status": "standalone_permission_granted",
       "entries_offered": 16,
       "target_kind": "original_author",
       "recipient": "Arky",
       "scope": "Native integration offered for sixteen settings; separate publication permission requested.",
       "previous_comments_checked": 416,
       "standalone_permission_requested": true,
-      "permission_received": false
+      "permission_received": true,
+      "respondent": "Arky",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178417224",
+      "response_status": "standalone_permission_granted",
+      "response_checked_on": "2026-12-03",
+      "permission_scope": "The original author invited the translator to publish and maintain a separate Russian language mod."
     },
     {
       "package_id": "hailuan.cathiss",
@@ -993,11 +998,15 @@
       "channel": "steam_workshop_comment",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611939083#comment_567052848806818878",
       "date": "2026-12-02",
-      "status": "awaiting_response",
+      "status": "acknowledged_for_future_review",
       "entries_offered": 1,
       "target_kind": "community_translation",
       "recipient": "FarTresh",
-      "scope": "Offered wording for a cost breakdown with two placeholders to the Russian provider."
+      "scope": "Offered wording for a cost breakdown with two placeholders to the Russian provider.",
+      "respondent": "FarTresh",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611939083#comment_567052848806828638",
+      "response_status": "acknowledged_for_future_review",
+      "response_checked_on": "2026-12-03"
     },
     {
       "package_id": "6224y.onewithdeath",
@@ -1018,8 +1027,14 @@
       "status": "open",
       "entries_submitted": 13,
       "target_kind": "community_translation",
-      "head_sha": "1c166989db1330d98c37947564f01e1d73549fab",
-      "base_branch": "main"
+      "head_sha": "54cf69160446e731e26a90ea68359a6a15d0b5b1",
+      "base_branch": "main",
+      "review_comment_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4773653446",
+      "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4774478798",
+      "rereview_status": "completed_no_findings",
+      "rereview_result_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#issuecomment-7355660062",
+      "rereview_completed_at": "2026-12-02T19:07:35Z",
+      "reviewed_rulepack_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90"
     },
     {
       "package_id": "lotusland.weaponupgrade",

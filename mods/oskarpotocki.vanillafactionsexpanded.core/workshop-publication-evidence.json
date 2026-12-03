@@ -45,5 +45,7 @@
   },
   "website_collection_publication_verified": true,
   "website_collection_evidence": "community/workshop-readback-2026-12-02.json",
-  "description_updated_with_workshop_verification_and_upstream_pr": true
+  "description_updated_with_workshop_verification_and_upstream_pr": true,
+  "historical_revision": "2026-12-02",
+  "superseded_by": "workshop-revision-evidence.json"
 }

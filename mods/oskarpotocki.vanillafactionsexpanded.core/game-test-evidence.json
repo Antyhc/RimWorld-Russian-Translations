@@ -60,5 +60,7 @@
     "3809372232",
     "3800150678"
   ],
-  "secondary_profile_evidence": "biotech-game-evidence.json"
+  "secondary_profile_evidence": "biotech-game-evidence.json",
+  "historical_revision": "2026-12-02",
+  "superseded_by": "workshop-revision-evidence.json"
 }

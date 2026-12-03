@@ -42,7 +42,15 @@
     "recipient": "FarTresh",
     "target_kind": "community_translation",
     "scope": "Offered wording for a cost breakdown with two placeholders to the Russian provider.",
-    "offered_at": "2026-12-02"
+    "offered_at": "2026-12-02",
+    "community_translation_response": {
+      "respondent": "FarTresh",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611939083#comment_567052848806828638",
+      "response_status": "acknowledged_for_future_review",
+      "response_checked_on": "2026-12-03",
+      "scope": "The Russian translation maintainer may address the suggested cost-display wording.",
+      "accepted": false
+    }
   },
   "original": {
     "author": "PCR、114、梓磐谷客、伊贝森、Marukun",

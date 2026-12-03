@@ -367,7 +367,7 @@
       "created_at": "2026-12-02T16:59:39Z",
       "closed_at": null,
       "merged_at": null,
-      "head_sha": "1c166989db1330d98c37947564f01e1d73549fab",
+      "head_sha": "54cf69160446e731e26a90ea68359a6a15d0b5b1",
       "merge_commit": null,
       "verified_outcome": "open",
       "modified_translation_files": [
@@ -375,7 +375,13 @@
         "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/DefInjected/StatDef/VEF_Update202612_Russian.xml",
         "Vanilla Expanded Framework Russian Language Pack/1.7/Framework/Languages/Russian/Keyed/VEF_Update202612_Russian.xml",
         "Vanilla Expanded Framework Russian Language Pack/LoadFolders.xml"
-      ]
+      ],
+      "review_comment_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4773653446",
+      "review_response_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4774478798",
+      "rereview_status": "completed_no_findings",
+      "rereview_result_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#issuecomment-7355660062",
+      "rereview_completed_at": "2026-12-02T19:07:35Z",
+      "reviewed_rulepack_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90"
     }
   ],
   "gravship_excluded_from_final_pr47": "https://github.com/OneCodeUnit/VanillaRussianExpanded/commit/0cc65add5d8e9cae74d9caab30fd71660de20103"

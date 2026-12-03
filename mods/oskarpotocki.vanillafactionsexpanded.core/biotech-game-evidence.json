@@ -71,5 +71,7 @@
       "разогнавшееся животное раздавило",
       "разогнавшееся животное размозжило"
     ]
-  }
+  },
+  "historical_revision": "2026-12-02",
+  "superseded_by": "workshop-revision-evidence.json"
 }

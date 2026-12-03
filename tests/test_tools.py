@@ -637,6 +637,110 @@ class ProjectTests(unittest.TestCase):
         self.mod["rights"]["icon"] = {"status": "confirmed", "license": "MIT", "evidence": "permission", "attribution": "Artist"}
         self.assertIn("icon_source_or_preview_hash_unbound", rw.validate_payload(self.folder, self.mod, True)[0])
 
+    def test_native_rule_lists_preserve_order_and_reject_mixed_or_overlapping_xml(self):
+        language = self.ru.parent
+        directory = language / "DefInjected/RulePackDef"
+        directory.mkdir(parents=True)
+        path = directory / "Rules.xml"
+        name = "Event.rulePack.rulesStrings"
+        key = "DefInjected|RulePackDef|" + name
+        def write(contents, extra=""):
+            path.write_text(f"<LanguageData><{name}>{contents}</{name}>{extra}</LanguageData>", encoding="utf-8")
+        write("<li>a-&gt;one</li><li>a-&gt;two</li>")
+        rows, errors = rw.extract_language(language)
+        self.assertEqual(errors, [])
+        self.assertEqual(json.loads(rows[key]), ["a->one", "a->two"])
+        for contents in ("", "noise<li>a</li>", "<li>a</li>tail", "<li/>", "<x>a</x>",
+                         '<li attr="x">a</li>', "<li><x>a</x></li>"):
+            with self.subTest(contents=contents):
+                write(contents)
+                self.assertIn("invalid_rule_list:" + key, rw.extract_language(language)[1])
+        write("<li>a</li>", f"<{name}.0>a</{name}.0>")
+        self.assertIn("overlapping_rule_list:" + key, rw.extract_language(language)[1])
+        write("<li>a</li>", f"<{name}><li>b</li></{name}>")
+        self.assertIn("duplicate_key:" + key, rw.extract_language(language)[1])
+        (self.ru / "Nested.xml").write_text("<LanguageData><Unrelated><li>x</li></Unrelated></LanguageData>", encoding="utf-8")
+        self.assertTrue(any(error.startswith("nested_language_node:") for error in rw.extract_language(language)[1]))
+
+    def rule_list_fixture(self, translated=None):
+        key = "DefInjected|RulePackDef|Event.rulePack.rulesStrings"
+        included_key = "DefInjected|RulePackDef|EventBase.rulePack.rulesStrings"
+        original = ["action->pushes [target] {0}"]
+        translated = translated or ["action->толкает [target] {0}", "r_logentry->[action] ([victim])."]
+        included = {"source": rw.rule_list_contract(["r_logentry->[action] [victim]."]),
+                    "localized": rw.rule_list_contract(["r_logentry->[action] ([victim])."])}
+        original_contract = rw.rule_list_contract(original)
+        path = self.ru.parent / "DefInjected/RulePackDef/Rules.xml"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        xml = rw.ET.Element("LanguageData")
+        node = rw.ET.SubElement(xml, key.split("|")[-1])
+        for rule in translated:
+            rw.ET.SubElement(node, "li").text = rule
+        rw.ET.ElementTree(xml).write(path, encoding="utf-8")
+        texts = {"Keyed|Greeting": "Hello, {0}!", key: rw.rule_list_text(original), key + ".0": original[0]}
+        snapshot = {"strings": rw.hashes(texts), "signatures": rw.signatures(texts), "texts": texts,
+                    "rule_list_context": {key: {"source": rw.rule_contract_digest(original_contract),
+                                               "included": {included_key: {k: rw.rule_contract_digest(v) for k, v in included.items()}}}}}
+        rw.write_json(self.folder / "source.snapshot.json", snapshot)
+        self.mod["qa"].update(in_game="passed", game_version="1.7.5026", payload_sha256=rw.payload_digest(self.payload),
+                              source_snapshot_sha256=rw.hashlib.sha256((self.folder / "source.snapshot.json").read_bytes()).hexdigest())
+        proof = {"schema": 1, "package_id": self.mod["package_id"], "game_version": "1.7.5026",
+                 "payload_sha256": self.mod["qa"]["payload_sha256"], "entries": {key: {
+                     "source_rules": original_contract, "included_rules": {included_key: included},
+                     "translation_sha256": rw.hashes({key: rw.rule_list_text(translated)})[key],
+                     "runtime": {"entry_point": "BattleLogEntry_DamageTaken.ToGameStringFromPOV",
+                                 "results": [{"root": "r_logentry", "output": "Животное толкает цель."}]}}}}
+        return key, proof
+
+    def bind_rule_list_review(self, proof):
+        path = self.folder / "grammar-review.json"
+        rw.write_json(path, proof)
+        self.mod["rule_list_reviews"] = {"evidence": path.name, "evidence_sha256": rw.hashlib.sha256(path.read_bytes()).hexdigest()}
+
+    def test_rule_list_requires_exact_sources_translation_and_full_runtime_result(self):
+        key, proof = self.rule_list_fixture()
+        # A public release has hashes and grammar metadata, without upstream prose.
+        path = self.folder / "source.snapshot.json"
+        snapshot = rw.read_json(path)
+        del snapshot["texts"]
+        rw.write_json(path, snapshot)
+        self.mod["qa"]["source_snapshot_sha256"] = rw.hashlib.sha256(path.read_bytes()).hexdigest()
+        self.assertNotIn("pushes", json.dumps(proof))
+        self.assertIn("rule_list_runtime_review_required", rw.validate_payload(self.folder, self.mod, True)[0])
+        self.bind_rule_list_review(proof)
+        self.assertEqual(rw.validate_payload(self.folder, self.mod, True)[0], [])
+        for mutation in ("source", "included", "translation", "leaf", "entry_point", "unresolved", "game_version", "payload"):
+            with self.subTest(mutation=mutation):
+                changed = json.loads(json.dumps(proof))
+                entry = changed["entries"][key]
+                if mutation == "source":
+                    entry["source_rules"]["rules"][0]["name"] = "changed"
+                elif mutation == "included":
+                    next(iter(entry["included_rules"].values()))["localized"]["rules"][0]["name"] = "invented"
+                elif mutation == "translation":
+                    entry["translation_sha256"] = "0" * 64
+                elif mutation == "leaf":
+                    entry["runtime"]["results"][0]["root"] = "action"
+                elif mutation == "entry_point":
+                    entry["runtime"]["entry_point"] = "GrammarResolver.Resolve"
+                elif mutation == "unresolved":
+                    entry["runtime"]["results"][0]["output"] = "[victim]"
+                else:
+                    changed["game_version" if mutation == "game_version" else "payload_sha256"] = "different"
+                self.bind_rule_list_review(changed)
+                self.assertIn("rule_list_review_missing_changed_or_unbound", rw.validate_payload(self.folder, self.mod, True)[0])
+
+    def test_reviewed_rule_list_keeps_format_tokens_and_requires_known_grammar_references(self):
+        for symbol, expected in (("{1}", "placeholder_mismatch"), ("[typo]", "rule_list_review_missing_changed_or_unbound")):
+            with self.subTest(symbol=symbol):
+                key, proof = self.rule_list_fixture(["action->толкает [target] " + symbol, "r_logentry->[action] ([victim])."])
+                self.bind_rule_list_review(proof)
+                errors = rw.validate_payload(self.folder, self.mod, True)[0]
+                self.assertTrue(any(error.split(":")[0] == expected for error in errors), errors)
+        key, proof = self.rule_list_fixture(["action->толкает [target]", "r_logentry->[action] {0} ([victim])."])
+        self.bind_rule_list_review(proof)
+        self.assertIn("rule_list_review_missing_changed_or_unbound", rw.validate_payload(self.folder, self.mod, True)[0])
+
     def test_required_license_notice_must_not_disappear(self):
         (self.payload / "About" / "License.txt").unlink()
         self.assertIn("required_notice_missing_or_changed:About/License.txt", rw.validate_payload(self.folder, self.mod, True)[0])

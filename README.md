@@ -6,11 +6,11 @@
 предложение переводов авторам и отдельные пакеты с подтверждёнными правами.
 Запись в реестре сама по себе не является готовым русификатором.
 
-## 2 декабря 2026 года
+## 3 декабря 2026 года
 
-В Steam Workshop доступны 17 наших русификаторов. Новый пакет Vanilla Expanded Framework добавляет 13 строк. В проверке скачанной копии игра загрузила все 13. В публичной коллекции собраны все 17 действующих выпусков. [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Проверка страниц Workshop](community/workshop-readback-2026-12-02.json)
+В Steam Workshop доступны 18 наших русификаторов. Новый пакет Slower Pawn Tick Rate переводит 16 настроек. Vanilla Expanded Framework переводит шесть текстов интерфейса и семь исходных правил боевого журнала. Русский словарь использует 16 правил для разных сочетаний повреждённых и утраченных частей тела. В скачанном пакете проверены 1 344 полных сообщения на сборках 1.7.5026 и 1.7.5028. В публичной коллекции собраны все 18 действующих выпусков. [Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052) · [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Проверка страниц Workshop](community/workshop-readback-2026-12-03.json)
 
-Из 28 предложений на GitHub открыты 12. Десять PR с переводами вошли в оригинальные моды. Автор Map Preview включил перевод вручную. Ещё два PR приняты в перевод сообщества, а Loading Progress добавил ссылку в README. Два PR закрыты без слияния. В Steam 19 авторов и переводчиков получили предложения 2 декабря. В русских пакетах Humanoid Alien Races и Tucked Furniture обновлённые поля подтверждены скачанными файлами. Переводчица Hot Spring проверит подпись при обновлении. В обсуждениях на GitHub предложены две строки Misc. Training и 24 значения Vanilla Cooking Expanded. [Статусы предложений](community/integration-readback-2026-12-02.json) · [Обращения к авторам](community/outreach.json)
+Из 28 предложений на GitHub открыты 12. Десять PR с переводами вошли в оригинальные моды. Автор Map Preview включил перевод вручную. Ещё два PR приняты в перевод сообщества, а Loading Progress добавил ссылку в README. Два PR закрыты без слияния. В Steam 19 авторов и переводчиков получили предложения 2 декабря. В русских пакетах Humanoid Alien Races и Tucked Furniture обновлённые поля подтверждены скачанными файлами. Переводчики Hot Spring и MuGirl планируют рассмотреть предложенные изменения. Arky разрешил выпустить и поддерживать отдельный русский перевод для Slower Pawn Tick Rate. В обсуждениях на GitHub предложены две строки Misc. Training и 24 значения Vanilla Cooking Expanded. [Статусы предложений](community/integration-readback-2026-12-02.json) · [Обращения к авторам](community/outreach.json)
 
 В скачанном пакете Vehicle Framework проверены 14 из 14 строк. В репозитории также доступен Bulk Load For Transporters с 54 исходными строками, сверенными с текущим модом в Steam. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters)
 
@@ -114,7 +114,7 @@ YART остаётся открытым, запросов исправлений 
 PR открыт; выполнена статическая смысловая проверка и проверка переменных,
 новый игровой тест и подтверждение совместимости с 1.7 не заявляются.
 
-Коллекция доступна без входа. На 2 декабря в ней 17 выпусков. [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
+Коллекция доступна без входа. На 3 декабря в ней 18 выпусков. [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
 
 ## Установка
 

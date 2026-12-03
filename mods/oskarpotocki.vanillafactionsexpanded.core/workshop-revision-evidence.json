@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "package_id": "oskarpotocki.vanillafactionsexpanded.core",
+  "item_id": "3849690645",
+  "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645",
+  "checked_at": "2026-12-03T08:22:34.291624+00:00",
+  "original_upload": "2026-12-02",
+  "verified_revision": "2026-12-03",
+  "game_version": "1.7.5028 rev48",
+  "tested_game_versions": [
+    "1.7.5026 rev1164",
+    "1.7.5028 rev48"
+  ],
+  "values_verified": 22,
+  "english_values_translated": 13,
+  "verified_scalar_values": 6,
+  "english_grammar_rules": 7,
+  "localized_grammar_rules": 16,
+  "payload_sha256": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+  "grammar_xml_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90",
+  "previous_grammar_xml_sha256": "ac68edbab879c07942715e384940293af7dab4cc0f477b1e822029d2dc54f597",
+  "upstream_pr": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49",
+  "review_discussion": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49#discussion_r4773653446",
+  "scope": "Actual BattleLogEntry_DamageTaken.FillTargets and ToGameStringFromPOV for human and wolf recipients of both sexes. Seven combinations of injuries and destroyed body parts, 12 entries for each combination of recipient and scenario. No colony save or combat playthrough.",
+  "coverage": "Cases included no damage, individual injury or loss, combined injury and loss, multiple injuries, multiple losses and a mixed multiple-parts case.",
+  "additional_localization_errors": 0,
+  "total_full_game_messages_on_downloaded_revision": 1344,
+  "configurations": [
+    {
+      "game_version": "1.7.5026 rev1164",
+      "profile": "Core with Biotech and Workshop Russian provider 2507140407",
+      "full_messages_verified": 336,
+      "previous_english_messages": 336,
+      "corrected_english_or_unresolved_messages": 0,
+      "current_game_diagnostics": 25,
+      "previous_game_diagnostics": 25,
+      "exact_diagnostics_multiset_unchanged": true,
+      "previous_capture_sha256": "201dfa8691c8ee15094b04a8ae1960601e69a6f2960ba2c45903c503077023ab",
+      "corrected_capture_sha256": "22345344301d590ab5fa2e39a2291c2a1697e7777c11044ac8015ea4102cb6fb",
+      "game_assembly_sha256": "bca2b2804b15db6fae713fc50903ca11ae0018f5d228d55df0ac2b98c6dc9096",
+      "game_executable_sha256": "1354ec1583eda9c5aec00e4ea747c8f0c1104c16e5792f12db052c2dcc9fda87",
+      "probe_sha256": "41a538179ff7a6915f40fb747d25c6bc5bbc43369e118ea0b2c2f016f0b147fe",
+      "six_scalar_values_verified": true,
+      "sixteen_grammar_rules_verified": true
+    },
+    {
+      "game_version": "1.7.5026 rev1164",
+      "profile": "Core without DLC",
+      "full_messages_verified": 336,
+      "previous_english_messages": 336,
+      "corrected_english_or_unresolved_messages": 0,
+      "current_game_diagnostics": 38,
+      "previous_game_diagnostics": 38,
+      "exact_diagnostics_multiset_unchanged": true,
+      "previous_capture_sha256": "a8d41187331045af0c644da65444e3a3f63b2f9150c3c8b8c4f6b55f44af3490",
+      "corrected_capture_sha256": "df7f168161f542c02bbf4a993ea8355d91e052e12ac05ce69a552d6cb36b355e",
+      "game_assembly_sha256": "bca2b2804b15db6fae713fc50903ca11ae0018f5d228d55df0ac2b98c6dc9096",
+      "game_executable_sha256": "1354ec1583eda9c5aec00e4ea747c8f0c1104c16e5792f12db052c2dcc9fda87",
+      "probe_sha256": "7edb3e4ff466500150117457c3eb320f17a2e7c2af2724d2959321a8a76361de",
+      "six_scalar_values_verified": true,
+      "sixteen_grammar_rules_verified": true
+    },
+    {
+      "game_version": "1.7.5028 rev48",
+      "profile": "Core with Biotech and Workshop Russian provider 2507140407",
+      "full_messages_verified": 336,
+      "previous_english_messages": 336,
+      "corrected_english_or_unresolved_messages": 0,
+      "current_game_diagnostics": 25,
+      "previous_game_diagnostics": 25,
+      "exact_diagnostics_multiset_unchanged": true,
+      "previous_capture_sha256": "595b48cdc5076ad0dc0a2b3595b09a6303ebf61cdd43946699f7611ea57a9a93",
+      "corrected_capture_sha256": "165ae0c568433407a08a4d69daa7e9a7d4e22689d6f6554f8573e77e344f2d93",
+      "game_assembly_sha256": "1903b8fca6e7b43aa557de3d56b55b5a1bc1f69e33cb6cab2eff9dbcdbdc2f1b",
+      "game_executable_sha256": "0ab321075e5823b71c4e417e3ed135ffda0f2c1138e43521be5822ae51f99b65",
+      "probe_sha256": "9ea320544f1dd44315de44d1e175fffb0f2ef0bb2a8b1c7efd08a98f1f22bb4c",
+      "six_scalar_values_verified": true,
+      "sixteen_grammar_rules_verified": true
+    },
+    {
+      "game_version": "1.7.5028 rev48",
+      "profile": "Core without DLC",
+      "full_messages_verified": 336,
+      "previous_english_messages": 336,
+      "corrected_english_or_unresolved_messages": 0,
+      "current_game_diagnostics": 38,
+      "previous_game_diagnostics": 38,
+      "exact_diagnostics_multiset_unchanged": true,
+      "previous_capture_sha256": "9e7846e0d2416f03dc257381f803c574666c069e560320b9e32531603e338b89",
+      "corrected_capture_sha256": "ac0bd8a95646edceb2bb8256921bb426849588ba3ddbfcced6fe696f7944b9c0",
+      "game_assembly_sha256": "1903b8fca6e7b43aa557de3d56b55b5a1bc1f69e33cb6cab2eff9dbcdbdc2f1b",
+      "game_executable_sha256": "0ab321075e5823b71c4e417e3ed135ffda0f2c1138e43521be5822ae51f99b65",
+      "probe_sha256": "b939ff2959e5a77bc8b4a00b476f87ad07c37562bc4a51f346edd975f48fc8c4",
+      "six_scalar_values_verified": true,
+      "sixteen_grammar_rules_verified": true
+    }
+  ],
+  "active_profile_unchanged": true,
+  "user_subscriptions_changed": false,
+  "public_page": {
+    "checked_at": "2026-12-03T08:14:38.0468283+00:00",
+    "id": "3849690645",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645",
+    "anonymous_http": 200,
+    "anonymous_title": "Vanilla Expanded Framework — Russian 1.7 supplement (13 strings)",
+    "anonymous_page_verified": true,
+    "steam_api_result": 1,
+    "visibility": 0,
+    "banned": 0,
+    "collection_api_member": true,
+    "collection": "3830036321",
+    "new_steam_bytes": 43810,
+    "new_description_confirmed": true,
+    "pr49_link": true,
+    "time_updated": 1796285557
+  },
+  "required_dependencies": [
+    "2009463077",
+    "2023507013"
+  ],
+  "collection_id": "3830036321",
+  "membership_verified": true,
+  "owner_confirmed": true,
+  "anonymous_download_manifests": {
+    "before": {
+      "2023507013": {
+        "steam_manifest_id": "4153672424427874866",
+        "files": 652,
+        "payload_digest": "89cecdbc46b81460b7a52af5845ee960fe7172160507b585db0dd022fdc7c929"
+      },
+      "2507140407": {
+        "steam_manifest_id": "3116642224898268494",
+        "files": 211,
+        "payload_digest": "8e835414638dd31bfc389d869c78e12465d6a2c04abd113ca2d476fa966cbb45"
+      },
+      "3849690645": {
+        "steam_manifest_id": "1321158547477302299",
+        "files": 6,
+        "payload_digest": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7"
+      }
+    },
+    "after": {
+      "3849690645": {
+        "steam_manifest_id": "2177673101332918666",
+        "files": 6,
+        "payload_digest": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c"
+      }
+    }
+  },
+  "workshop_copy": {
+    "identical_to_validated_release": true,
+    "workshop_copy_files": 6,
+    "digest": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+    "depot_manifest": "2177673101332918666",
+    "file_hashes": {
+      "About/About.xml": "e7c3f572c07fc38e38a8891850b065fb123fcd31a1aa01d1f75010edd1e1efef",
+      "About/Credits.txt": "1cfe65c46aa2001955976c1b5f099a39ad49e4d9c8fee8763c35ea3ff5366858",
+      "About/Preview.png": "85a31a82fe14298c455c0088c696a152f5815482bb0874f373de38d700d8c750",
+      "Languages/Russian/DefInjected/RulePackDef/VEF.xml": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90",
+      "Languages/Russian/DefInjected/StatDef/VEF.xml": "3c396749b76a5e2188dcadf5813ec88ff5740dbc02c182bfcefcb9b689db9d3f",
+      "Languages/Russian/Keyed/VEF.xml": "d03fbe2ffaf9c1d86557cd30ba8448ce870ad49aad76bc706bf0835eb139a39d"
+    },
+    "confirmed_at": "2026-12-03T08:22:34.291624+00:00",
+    "method": "Anonymous SteamCMD downloads into separate empty directories before and after the update."
+  }
+}
