@@ -35,9 +35,13 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "technical_fix_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3636239068#comment_570430548526374399",
+    "recipient": "Micharduio",
+    "target_kind": "community_translation",
+    "offered_at": "2026-12-03",
+    "scope": "For a possible 1.7 update, reported that the three base checkboxes use settings.2 and the three corresponding sliders use settings.3. The conditional indices vary when only Dubs Bad Hygiene or only Gravship is enabled. The translation currently declares 1.5 and 1.6."
   },
   "original": {
     "author": "Kattalisk",

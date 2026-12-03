@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T08:46:30+00:00",
+  "generated_at": "2026-12-03T09:10:16+00:00",
   "mods": [
     {
       "schema_version": 1,
@@ -2086,7 +2086,9 @@
         "original_native_accepted": false,
         "contact_status": "author_replied",
         "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178417224",
-        "response_evidence": "translation-rights-evidence.json"
+        "response_evidence": "translation-rights-evidence.json",
+        "release_followup_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178461080",
+        "release_followup_date": "2026-12-03"
       },
       "original": {
         "author": "Arkymn",
@@ -7086,9 +7088,13 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "technical_fix_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3636239068#comment_570430548526374399",
+        "recipient": "Micharduio",
+        "target_kind": "community_translation",
+        "offered_at": "2026-12-03",
+        "scope": "For a possible 1.7 update, reported that the three base checkboxes use settings.2 and the three corresponding sliders use settings.3. The conditional indices vary when only Dubs Bad Hygiene or only Gravship is enabled. The translation currently declares 1.5 and 1.6."
       },
       "original": {
         "author": "Kattalisk",
@@ -14452,9 +14458,27 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "technical_fix_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805477483#comment_563675149083290101",
+        "offered_at": "2026-12-03",
+        "target_kind": "community_translation",
+        "fields_affected": 2,
+        "provider_contacts": [
+          {
+            "recipient": "Xenomorphchyma (I'm sorry)",
+            "provider_workshop_id": "3805477483",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805477483#comment_563675149083290101",
+            "scope": "Reported two discovery letter captions left in English on 1.7. Replacing the list indices with comps.CompLetterOnRevealed.label was verified separately for VGE_EnemyGaussCannon and VGE_EnemyAnticraftBeam."
+          },
+          {
+            "recipient": "sup_stark (Эддард Старк)",
+            "provider_workshop_id": "3800571391",
+            "url": "https://steamcommunity.com/workshop/filedetails/discussion/3800571391/564793766239689579/#c567052848806887611",
+            "scope": "Shared the verified component paths for the same two discovery letter captions for a possible 1.7 update. The translation advertises 1.6."
+          }
+        ],
+        "effective_existing_provider_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812793205"
       },
       "original": {
         "author": "Oskar Potocki, Sarg Bjornson, Sokyran, Taranchuk",
@@ -15075,9 +15099,19 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
-        "pr_url": null,
-        "contact_url": null
+        "status": "open",
+        "pr_url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51",
+        "contact_url": null,
+        "head_sha": "c6c16e394d70ffd201ca99cabd8bc946e1f93149",
+        "base_sha": "3d3fa7c0c0df40a6388cc0986fd9ea0818c337bf",
+        "base_branch": "main",
+        "submitted_at": "2026-12-03T08:56:53Z",
+        "checked_at": "2026-12-03",
+        "entries_submitted": 1,
+        "original_native_accepted": false,
+        "target_kind": "community_translation",
+        "scope": "Corrected the mini-turret action description from back to shoulder in the existing Russian dictionary, matching both the English action and the existing item description.",
+        "response_evidence": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51/files"
       },
       "original": {
         "author": "Oskar Potocki, xrushha, SmashPhil, legodude17",
@@ -17394,9 +17428,20 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "technical_fix_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3239574222#comment_564801048991089386",
+        "target_kind": "community_translation",
+        "recipient": "fzfking",
+        "offered_at": "2026-12-03",
+        "fields_affected": 2,
+        "shared_contact_package_ids": [
+          "vanillaexpanded.vfeart",
+          "vanillaexpanded.vfeproduction",
+          "vanillaexpanded.vfesecurity",
+          "vanillaexpanded.vfespacer"
+        ],
+        "scope": "Reported the conditional language folders and load order for ten existing Russian storage descriptions across Furniture Art, Production, Security and Spacer. Each folder needs its corresponding addon. The storage translation must load after ow.ru.furniture. The message supplied paths and load order."
       },
       "original": {
         "author": "Oskar Potocki, Sarg Bjornson",
@@ -18087,9 +18132,20 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "technical_fix_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3239574222#comment_564801048991089386",
+        "target_kind": "community_translation",
+        "recipient": "fzfking",
+        "offered_at": "2026-12-03",
+        "fields_affected": 5,
+        "shared_contact_package_ids": [
+          "vanillaexpanded.vfeart",
+          "vanillaexpanded.vfeproduction",
+          "vanillaexpanded.vfesecurity",
+          "vanillaexpanded.vfespacer"
+        ],
+        "scope": "Reported the conditional language folders and load order for ten existing Russian storage descriptions across Furniture Art, Production, Security and Spacer. Each folder needs its corresponding addon. The storage translation must load after ow.ru.furniture. The message supplied paths and load order."
       },
       "original": {
         "author": "Oskar Potocki, Trunken, Sarg",
@@ -18312,9 +18368,20 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "technical_fix_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3239574222#comment_564801048991089386",
+        "target_kind": "community_translation",
+        "recipient": "fzfking",
+        "offered_at": "2026-12-03",
+        "fields_affected": 1,
+        "shared_contact_package_ids": [
+          "vanillaexpanded.vfeart",
+          "vanillaexpanded.vfeproduction",
+          "vanillaexpanded.vfesecurity",
+          "vanillaexpanded.vfespacer"
+        ],
+        "scope": "Reported the conditional language folders and load order for ten existing Russian storage descriptions across Furniture Art, Production, Security and Spacer. Each folder needs its corresponding addon. The storage translation must load after ow.ru.furniture. The message supplied paths and load order."
       },
       "original": {
         "author": "Oskar Potocki, Sokyran, Taranchuk",
@@ -18431,9 +18498,20 @@
         "workshop_status": "not_published"
       },
       "integration": {
-        "status": "not_sent",
+        "status": "technical_fix_offered",
         "pr_url": null,
-        "contact_url": null
+        "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3239574222#comment_564801048991089386",
+        "target_kind": "community_translation",
+        "recipient": "fzfking",
+        "offered_at": "2026-12-03",
+        "fields_affected": 2,
+        "shared_contact_package_ids": [
+          "vanillaexpanded.vfeart",
+          "vanillaexpanded.vfeproduction",
+          "vanillaexpanded.vfesecurity",
+          "vanillaexpanded.vfespacer"
+        ],
+        "scope": "Reported the conditional language folders and load order for ten existing Russian storage descriptions across Furniture Art, Production, Security and Spacer. Each folder needs its corresponding addon. The storage translation must load after ow.ru.furniture. The message supplied paths and load order."
       },
       "original": {
         "author": "OskarPotocki, Sokyran, Kikohi",
@@ -21096,8 +21174,8 @@
     "github_published": 19,
     "workshop_submitted": 21,
     "workshop_published": 18,
-    "pull_requests": 28,
-    "integration_records": 30,
+    "pull_requests": 29,
+    "integration_records": 31,
     "accepted": 10,
     "awaiting_rights": 81,
     "needs_update": 13,
@@ -21106,7 +21184,7 @@
     "static_inventory_flagged": 20,
     "static_findings": 49,
     "repository_monitors": 34,
-    "pull_request_monitors": 27,
+    "pull_request_monitors": 28,
     "icon_permission_requests": 2,
     "workshop_public_pages_verified": 18,
     "workshop_content_check_pending": 0,

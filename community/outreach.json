@@ -1103,6 +1103,88 @@
       "recipient": "BreadMO",
       "scope": "Offered two verified original labels, MutantDef/BreadMo_AAT_Mo.label and ThingDef/Bullet_556SABOT.label, checked against the current 1.7 source and provider 3488301098.",
       "previous_comments_checked": 492
+    },
+    {
+      "date": "2026-12-03",
+      "status": "awaiting_response",
+      "target_kind": "community_translation",
+      "game_version": "1.7.5028 rev48",
+      "package_id": "vanillaexpanded.vfeart",
+      "affected_package_ids": [
+        "vanillaexpanded.vfeart",
+        "vanillaexpanded.vfeproduction",
+        "vanillaexpanded.vfesecurity",
+        "vanillaexpanded.vfespacer"
+      ],
+      "provider_original_package_id": "reel.expanded.storage",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3239574222#comment_564801048991089386",
+      "recipient": "fzfking",
+      "provider_workshop_id": "3239574222",
+      "fields_affected": 10,
+      "scope": "Reported the conditional language folders and load order for ten existing Russian storage descriptions across Furniture Art, Production, Security and Spacer. Each folder needs its corresponding addon. The storage translation must load after ow.ru.furniture. The message supplied paths and load order."
+    },
+    {
+      "date": "2026-12-03",
+      "package_id": "arkymn.slowerpawntickrate",
+      "channel": "steam_workshop_followup",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050#comment_562549249178461080",
+      "recipient": "Arky",
+      "target_kind": "original_author",
+      "status": "published_release_shared",
+      "release_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052",
+      "scope": "Shared the published 16-setting Workshop translation with the original author after their permission to publish and maintain it."
+    },
+    {
+      "date": "2026-12-03",
+      "status": "open",
+      "target_kind": "community_translation",
+      "game_version": "1.7.5028 rev48",
+      "package_id": "vanillaexpanded.vaeaccessories",
+      "channel": "github_pull_request",
+      "url": "https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51",
+      "recipient": "OliveWizard / OneCodeUnit",
+      "head_sha": "c6c16e394d70ffd201ca99cabd8bc946e1f93149",
+      "entries_submitted": 1,
+      "scope": "Corrected the mini-turret action description from back to shoulder in the existing Russian dictionary, matching both the English action and the existing item description."
+    },
+    {
+      "date": "2026-12-03",
+      "status": "awaiting_response",
+      "target_kind": "community_translation",
+      "game_version": "1.7.5028 rev48",
+      "package_id": "vanillaexpanded.gravship2",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805477483#comment_563675149083290101",
+      "recipient": "Xenomorphchyma (I'm sorry)",
+      "provider_workshop_id": "3805477483",
+      "fields_affected": 2,
+      "scope": "Reported two discovery letter captions left in English on 1.7. Replacing the list indices with comps.CompLetterOnRevealed.label was verified separately for VGE_EnemyGaussCannon and VGE_EnemyAnticraftBeam."
+    },
+    {
+      "date": "2026-12-03",
+      "status": "awaiting_response",
+      "target_kind": "community_translation",
+      "game_version": "1.7.5028 rev48",
+      "package_id": "vanillaexpanded.gravship2",
+      "channel": "steam_workshop_discussion_reply",
+      "url": "https://steamcommunity.com/workshop/filedetails/discussion/3800571391/564793766239689579/#c567052848806887611",
+      "recipient": "sup_stark (Эддард Старк)",
+      "provider_workshop_id": "3800571391",
+      "fields_affected": 2,
+      "scope": "Shared the verified component paths for the same two discovery letter captions for a possible 1.7 update. The translation advertises 1.6."
+    },
+    {
+      "date": "2026-12-03",
+      "status": "awaiting_response",
+      "target_kind": "community_translation",
+      "game_version": "1.7.5028 rev48",
+      "package_id": "kattalisk.allproductionxp",
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3636239068#comment_570430548526374399",
+      "recipient": "Micharduio",
+      "provider_workshop_id": "3636239068",
+      "scope": "For a possible 1.7 update, reported that the three base checkboxes use settings.2 and the three corresponding sliders use settings.3. The conditional indices vary when only Dubs Bad Hygiene or only Gravship is enabled. The translation currently declares 1.5 and 1.6."
     }
   ]
 }

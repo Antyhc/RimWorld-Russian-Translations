@@ -2,7 +2,7 @@
 
 Generated from `mods/*/manifest.json` by `python scripts/rwtranslations.py registry`.
 
-Last inventory generation (UTC): 2026-12-03T08:46:30+00:00
+Last inventory generation (UTC): 2026-12-03T09:10:16+00:00
 
 The registry tracks **168 mods**: 156 saved-store records and 10 additional draft/review metadata records; 2 records have unverified store scope. Saved stores can also contain unfinished drafts. Original and translation package IDs are separate namespaces. Discovery has no fixed mod limit.
 
@@ -65,6 +65,7 @@ Integration proposals:
 - [HugsLib](https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119): open.
 - [No Burn Metal](https://github.com/Nonunon/NoBurnMetal/pull/1): accepted.
 - [Vanilla Gravship Expanded - Chapter 1, earlier contribution](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): excluded_from_final_diff.
+- [Vanilla Apparel Expanded — Accessories](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51): open (community translation repository; original-native acceptance not claimed).
 - [Vanilla Events Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Landmarks Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Furniture Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48): open (community translation repository; original-native acceptance not claimed).
@@ -95,8 +96,8 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 | github_published | 19 |
 | workshop_submitted | 21 |
 | workshop_published | 18 |
-| pull_requests | 28 |
-| integration_records | 30 |
+| pull_requests | 29 |
+| integration_records | 31 |
 | accepted | 10 |
 | awaiting_rights | 81 |
 | needs_update | 13 |
@@ -105,7 +106,7 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 | static_inventory_flagged | 20 |
 | static_findings | 49 |
 | repository_monitors | 34 |
-| pull_request_monitors | 27 |
+| pull_request_monitors | 28 |
 | icon_permission_requests | 2 |
 | workshop_public_pages_verified | 18 |
 | workshop_content_check_pending | 0 |

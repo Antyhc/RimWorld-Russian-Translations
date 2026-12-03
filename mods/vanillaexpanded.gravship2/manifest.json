@@ -44,9 +44,27 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "technical_fix_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805477483#comment_563675149083290101",
+    "offered_at": "2026-12-03",
+    "target_kind": "community_translation",
+    "fields_affected": 2,
+    "provider_contacts": [
+      {
+        "recipient": "Xenomorphchyma (I'm sorry)",
+        "provider_workshop_id": "3805477483",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3805477483#comment_563675149083290101",
+        "scope": "Reported two discovery letter captions left in English on 1.7. Replacing the list indices with comps.CompLetterOnRevealed.label was verified separately for VGE_EnemyGaussCannon and VGE_EnemyAnticraftBeam."
+      },
+      {
+        "recipient": "sup_stark (Эддард Старк)",
+        "provider_workshop_id": "3800571391",
+        "url": "https://steamcommunity.com/workshop/filedetails/discussion/3800571391/564793766239689579/#c567052848806887611",
+        "scope": "Shared the verified component paths for the same two discovery letter captions for a possible 1.7 update. The translation advertises 1.6."
+      }
+    ],
+    "effective_existing_provider_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3812793205"
   },
   "original": {
     "author": "Oskar Potocki, Sarg Bjornson, Sokyran, Taranchuk",
