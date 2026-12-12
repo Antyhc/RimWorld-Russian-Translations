@@ -1,39 +1,19 @@
-# RimWorld — Russian Translations Collection
+# [Русские переводы модов RimWorld](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
 
-## Русский
+Здесь собраны русские переводы модов для RimWorld 1.7. Выберите переводы для своей сборки. Подписываться на всю коллекцию не нужно.
 
-Русские переводы модификаций RimWorld с прозрачным учётом авторства, версий,
-проверок и предложений интеграции в оригинальные моды.
+На странице каждого перевода есть ссылка на оригинал. Включите оригинал и его зависимости, а ниже поставьте русификатор. В настройках игры выберите русский язык.
 
-Подпишитесь на оригинальный мод по ссылке в описании русификатора и на сам
-русификатор. Загружайте перевод после оригинала и выберите русский язык игры.
-Поддерживаемую версию проверяйте на странице каждого перевода. Не включайте
-две копии одного русификатора одновременно.
+**Если используете несколько переводов**
 
-Исходники и реестр: https://github.com/Antyhc/RimWorld-Russian-Translations
-Ошибки перевода: https://github.com/Antyhc/RimWorld-Russian-Translations/issues
+- Для Empire и Traits сначала включите основной русификатор, затем наше дополнение.
+- Для [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) поставьте [наше дополнение](https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645) выше [основного русификатора](https://steamcommunity.com/sharedfiles/filedetails/?id=2507140407). Так в сообщениях о столкновениях с животными не останется английского «and».
+- В новых версиях Hospital, WVC — Work Modes и YART наш перевод уже встроен. Если всё на русском, отдельные пакеты можно отключить.
 
-Переводы подготовлены с помощью ИИ; фактические проверки указаны для каждого
-пакета. Оригинальные моды и иллюстрации принадлежат их авторам. Если русский
-язык принят автором оригинала, информация об отдельном переводе обновляется.
+Нашли ошибку? [Напишите, где её заметили](https://github.com/Antyhc/RimWorld-Russian-Translations/issues). По возможности приложите скриншот и укажите версию игры.
+
+Переводы подготовил Antyhc с помощью OpenAI Codex. [Список модов, авторы и исходники](https://github.com/Antyhc/RimWorld-Russian-Translations).
 
 ## English
 
-Russian localizations for RimWorld mods, with per-mod credits, supported versions,
-validation evidence and upstream integration tracking.
-
-Subscribe to both the original mod and its translation. Load the translation after
-the original and select Russian in RimWorld. Check the supported game version on
-each translation page. Enable only one copy of each translation.
-
-Sources and registry: https://github.com/Antyhc/RimWorld-Russian-Translations
-Translation issues: https://github.com/Antyhc/RimWorld-Russian-Translations/issues
-
-Translations are AI-assisted; actual checks are listed per package. Original mods
-and artwork belong to their respective authors. When Russian is integrated upstream,
-the separate translation's status is updated accordingly.
-
----
-
-Preparation artifact only. Collection creation and membership are recorded in
-`collection.json` after the authenticated Steam action has succeeded.
+Russian language packs for RimWorld 1.7. Pick only the ones you need. Load each original mod before its translation. For Empire and Traits, put the main translation first. For Vanilla Expanded Framework, put this collection’s supplement before the main Russian pack. Recent versions of Hospital, WVC — Work Modes and YART already include the translations.

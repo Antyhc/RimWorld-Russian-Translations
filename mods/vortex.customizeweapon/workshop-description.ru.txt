@@ -1,8 +1,5 @@
-Дополнение к встроенному русскому переводу Customize Weapon для RimWorld 1.7. Переведены 23 отсутствующих поля способностей, типов урона, заданий, работы с модулями и названий зарядов. Требуются оригинальный Customize Weapon от Vortex и Harmony. Загружать после оригинала. Перевод подготовлен и отредактирован с помощью OpenAI Codex.
+Дополняет встроенный перевод Customize Weapon для RimWorld 1.7. По-русски подписаны способности, задания, типы урона и названия зарядов. Всего 23 строки.
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103
+Включите [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103]Customize Weapon[/url]. Поставьте дополнение ниже оригинала.
 
-В отдельных запусках оригинала и дополнения на RimWorld 1.7.5000 rev1275 проверены все 23 значения, включая четыре вложенных названия зарядов. Ошибки локализации и журналы сравнены с контрольным запуском, новых ошибок не обнаружено. Встроенные 207 русских ключей сохранены. Игровая колония и расположение подписей в окнах модификации оружия отдельно не проверялись. Независимая вычитка человеком не проводилась.
-
-Оригинал распространяется по MIT. В пакет включено уведомление об авторских правах Vortex. Обложка — собственная типографика.
-Файлы и проверки — https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/vortex.customizeweapon
+Автор мода — Vortex. Перевод — Antyhc с помощью OpenAI Codex. [url=https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/vortex.customizeweapon]Файлы и лицензия MIT[/url].

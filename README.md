@@ -1,159 +1,62 @@
-# RimWorld — Russian Mod Translations
+# Русские переводы модов RimWorld 1.7
 
-[English](README.en.md) · [Реестр](registry.json) · [Статус](PROJECT_STATUS.md) · [Участие](CONTRIBUTING.md)
+[English](README.en.md) · [Коллекция в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Статус переводов](PROJECT_STATUS.md)
 
-Русские локализации модификаций RimWorld: исправление отсутствующих строк,
-предложение переводов авторам и отдельные пакеты с подтверждёнными правами.
-Запись в реестре сама по себе не является готовым русификатором.
-
-<!-- verified-release-summary -->
-6 ноября 2026 года опубликованы **3 новых пакета**, перечисленных ниже. Steam подтвердил загрузку, публичную видимость и зависимости; точные скачанные Workshop-копии прошли отдельные игровые проверки. Проверка доступа к новым веб-страницам пока задержана ответом Steam HTTP 429. [Фактическое состояние Steam](community/release-status-2026-11-06.json).
-
-Отдельные No Burn Metal и Designator Shapes удалены: оригиналы уже включают весь соответствующий русский перевод. Используйте оригинальные моды. Cooking по прежнему ID недоступен; причина не установлена, повторная публикация не создавалась.
-
-Записи реестра включают готовые пакеты, собственные черновики и материалы на проверке. Loading Progress принял ссылку на русификатор в README; это не включение языковых файлов в оригинал. [Все обращения](community/outreach.json) · [Новые PR и запросы](community/outreach-2026-11-06.json) · [Проверка всех модов](community/all-mods-outreach-ledger-2026-11-07.json).
-
-<!-- november7-update -->
-HAR проверен в отдельной игре: существующий русификатор покрывает 198 из 199 подготовленных полей; одна подпись сценария остаётся английской. Дублирующий пакет не опубликован. [Результат проверки](mods/erdelf.humanoidalienraces/existing-translation-game-evidence.json).
-
-7 ноября обновлён [WVC Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549): две недостающие строки, остальные 21 уже в оригинале. Скачанная новая версия проверена в игре по всем 23 значениям. [Map Preview принял 71 строку](community/native-acceptance-2026-11-07.json); лишняя локальная копия архивирована. Sanguophage и 51 спорное оружейное поле уже покрываются существующими переводами. [Новые обращения и исправления](community/author-actions-2026-11-07.json) · [Текущее состояние Steam](community/workshop-state-2026-11-07.json).
-
-Пустая оболочка Better Traders Guild архивирована; ссылка на новый ID Prioritize Research того же Workshop-мода исправлена. Основной список:360записей; остальные настройки и журналы сохранены. [Проверка совместимости](community/compatibility-current-2026-11-07.json).
-
-| Модификация | Строк в пакете | Steam Workshop |
-|---|---:|---|
-| [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3830000511) | 3 | Публичен |
-| [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3830035919) | 399 | Публичен |
-| [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3828883103) | 108 | Публичен |
-| [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=3830050048) | 12 | Публичен |
-| [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790822) | 7 | Публичен |
-| [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | — | Перевод включён в оригинал; отдельный пакет удалён |
-| [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3830014953) | 2 | Публичен |
-| [Reel's Turret Pipeline](https://steamcommunity.com/sharedfiles/filedetails/?id=3830009448) | 21 | Публичен |
-| [Yet Another Research Tree (YART)](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790757) | 30 | Публичен |
-| [No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111) | — | Перевод включён в оригинал; отдельный пакет удалён |
-| [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830022947) | 1 | Публичен |
-| [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830032379) | 2 | Публичен |
-| [WVC - Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549) | 2 | Публичен |
-| [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830078437) | 24 | Ранее опубликован. Сейчас недоступен в Steam. [Файлы перевода](mods/vanillaexpanded.vcooke/payload/) |
-| [Clean Command Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420) | 3 | Публикация и установка подтверждены; веб-доступ проверяется |
-| [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3834796180) | 23 | Публикация и установка подтверждены; веб-доступ проверяется |
-| [Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3834810607) | 83 | Публикация и установка подтверждены; веб-доступ проверяется |
-
-Девять новых выпусков 30 октября: Blood Animations, Turret Pipeline, WVC Work Modes,
-REEL Storage, Achievements, Traits, Loading Progress, Empire и Cooking. В отдельных запусках
-английского контроля и русского кандидата проверено 487 уникальных значений на **1.7.4990 rev1069**.
-Затем фактически загружены скачанные через подписку Workshop-копии; все файлы
-совпали с проверенными пакетами. Для повторного сравнения использован сохранённый
-английский контроль после проверки неизменности игры, исходников, состава профиля
-и диагностического модуля. Loading Progress также прошёл свежую отдельную
-контрольную и русскую проверку собственного раннего словаря из 399 строк.
-На Workshop-копии наблюдались русские промежуточные надписи загрузки,
-итоговое время, подсказка и пустое состояние отчёта. Полные наборы ошибок локализации не изменились внутри
-каждой пары. Обновлённый Achievements повторно проверен с Odyssey и без него,
-включая фактическую Workshop-копию: строка без DLC не внедряется, а полный набор
-записей ERROR/FATAL в Player.log не меняется. Пустой контейнер языка исправил
-ошибку «мод не загрузил содержимое» без добавления фиктивной строки.
-Сохранения и длительное прохождение не проверялись.
-
-Cooking прошёл четыре новые пары локальных запусков:
-без интеграций, только Alpha Animals, только Genetics и с обеими интеграциями.
-Загружены соответственно 0/6/18/24 перевода; неактивные строки не внедряются.
-Все 24 уникальные строки и полные наборы ошибок локализации и ERROR/FATAL
-проверены; новых ошибок нет. Затем точная Workshop-копия прошла четыре новых
-запуска в тех же режимах. Для сравнения повторно использованы реальные английские
-контроли после проверки неизменности всех входных данных.
-[Локальные проверки](mods/vanillaexpanded.vcooke/game-test-evidence.json) ·
-[Workshop-проверки](mods/vanillaexpanded.vcooke/workshop-game-test-evidence.json).
-
-Это дополнения ограниченного объёма. Blood Animations добавляет две подписи и
-русское название окна настроек; остальной перевод рекомендуется установить
-отдельно. Turret Pipeline содержит 21 строку основной части без четырёх строк
-необязательной Factory-интеграции. WVC требует Biotech и сохраняет существующий
-русский. REEL Storage добавляет два поля холодильника; его обязательная
-Adaptive Storage Framework пока заявляет версии только до 1.6, поэтому успешная
-проверка загрузки перевода не означает проверку всех механик зависимости.
-Achievements переводит одно описательное название Odyssey, сохраняя названия игр
-и сокращения. Traits требует также основной русский пакет OliveWizard 2337425872
-и добавляет две внутренние подписи стадий эффекта; новый видимый интерфейс этим
-дополнением не обещается. Чужой русский текст в эти дополнения не скопирован.
-Empire добавляет 12 строк и требует Royalty и основной русский пакет
-[2942002763](https://steamcommunity.com/sharedfiles/filedetails/?id=2942002763).
-Cooking добавляет 24 подписи и описания 12 процессов изготовления сыра и требует
-основной русский пакет [2914375951](https://steamcommunity.com/sharedfiles/filedetails/?id=2914375951).
-Alpha Animals и Vanilla Genetics Expanded для Cooking необязательны: каждая
-ветвь перевода загружается только при включённой соответствующей модификации.
-Оба основных русских пакета Empire и Cooking заявляют версии только до 1.6;
-их метаданные не менялись. Проверка этих дополнений на 1.7 подтверждает загрузку
-указанных строк с основным переводом, а не совместимость всего основного перевода
-и игровых механик.
-Loading Progress содержит полный собственный перевод 399 ключей: его загрузчик
-не объединяет частичные пакеты. Отключите старый ilyvion.loadingprogress.ru
-3585898788, если он установлен; новый пакет не отключает другие моды сам.
-
-No Burn Metal принят в оригинал: все 19 строк уже поставляются в его текущем
-Workshop-пакете. 6 ноября отдельная страница удалена после повторной проверки оригинала.
-ReGrowth принят в [Vanilla Russian Expanded#46](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/46),
-и согласованный вариант уже найден в Workshop-переводе сообщества.
-2 ноября merthsoft принял перевод Designator Shapes и опубликовал обновление в Steam. Все 208 строк совпали с русскими строками в текущем оригинале. Для новой установки достаточно самого мода. [Принятый PR](https://github.com/merthsoft/designator-shapes/pull/15) · [Оригинал в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370)
-YART остаётся открытым, запросов исправлений от автора нет. [YART #6](https://github.com/csh1668/YetAnotherResearchTree/pull/6)
-Ещё 16 строк VEF, Gravship Chapter 1, Events и Landmarks предложены существующим переводам сообщества
-в [PR47](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47);
-проверка этого вклада статическая, новый игровой тест не заявляется.
-В оригинальный Adaptive Storage Framework отправлен
-[PR41](https://github.com/bbradson/Adaptive-Storage-Framework/pull/41):
-41 русский текст и сохранённое название `Vanilla`, всего 42 ключа в двух XML.
-PR открыт; выполнена статическая смысловая проверка и проверка переменных,
-новый игровой тест и подтверждение совместимости с 1.7 не заявляются.
-
-[Коллекция 3830036321](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
-создана официальным веб-мастером: собственная обложка, двуязычное описание,
-Steam API подтвердил 15 ссылок в коллекции, включая недоступный Cooking. Она остаётся закрытой: кнопка публикации
-не завершает действие, а Steam API возвращает 15 «Доступ запрещён». Публичная доступность не заявляется;
-используйте прямые ссылки на моды выше. Ранний неудачный нативный черновик
-3828791160 сохранён и больше не является текущей коллекцией.
+В коллекции 18 русификаторов. Выберите те, что нужны вашей сборке. Одни переводят мод целиком, другие добавляют несколько пропущенных строк к существующему переводу.
 
 ## Установка
 
-Подпишитесь на оригинал и выбранное дополнение, включите их в RimWorld в порядке
-оригинал → русский перевод, выберите русский язык. Проверяйте обязательные
-моды и DLC на странице каждого выпуска. Для Traits, Empire и Cooking необходимы
-также указанные основные русские пакеты; Empire требует Royalty, WVC — Biotech.
-Alpha Animals и Genetics для Cooking остаются необязательными.
-Не включайте одновременно локальную и Workshop-копию одного packageId.
+1. Откройте в таблице оригинал мода и подпишитесь на него вместе с указанными на странице зависимостями.
+2. Нажмите на название русификатора и подпишитесь на него. Если в таблице указан обязательный основной перевод, установите и его.
+3. В списке модов RimWorld поставьте оригинал выше перевода. Для Empire и Traits поставьте наше дополнение после основного русификатора. Выберите русский язык в настройках игры.
 
-Для ручной установки копируйте только содержимое `mods/<packageId>/payload/`
-в отдельную папку `RimWorld/Mods/`. Если `payload/` отсутствует, запись пока
-не является устанавливаемым модом.
+Если используете оба перевода **Vanilla Expanded Framework (VEF)**, расставьте их в списке сверху вниз.
 
-## Права и сопровождение
+1. [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+2. [Наше дополнение](https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645)
+3. [Основной русификатор OliveWizard](https://steamcommunity.com/sharedfiles/filedetails/?id=2507140407)
 
-[Oskar Potocki разрешил самостоятельные текстовые переводы 23 указанных модов Vanilla Expanded](community/vanilla-expanded-text-permission-2026-10-30.json),
-включая раскрытое использование ИИ. Одобрение пакетов со стороны Vanilla Expanded
-не заявляется. Разрешение не распространяется на исходные обложки и чужие
-переводы. Используются собственные типографические обложки с надписью RUSSIAN.
-6 ноября полное авторское разрешение дополнительно сопоставлено с 27 модами того же подтверждённого издателя. [Точный охват и ограничения](community/vanilla-expanded-text-permission-extension-2026-11-06.json).
-[Запрос AOBA](https://github.com/AobaKuma/MechsuitFramework/issues/34) ещё без ответа;
-пакеты с неподтверждёнными правами не публикуются. Лицензии, авторы и изменения
-указаны отдельно для каждого выпуска; CC BY-NC-SA-тексты сохраняют свои условия.
+Если поменять переводы местами, в боевом журнале иногда пропадают названия травм и встречается английское «and».
 
-Все 166 записей находятся по `mods/*/manifest.json` без ограничения размера реестра:
-156 хранилищ переводов и 10 дополнительных записей о партиях и черновиках.
-Мониторинг охватывает 166 исходных Workshop ID, 34 GitHub-репозитория и зарегистрированные PR.
-Изменения источников поступают на проверку; монитор не объявляется автономным
-переводчиком или публикатором. Добавление опубликованных пакетов в коллекцию
-через официальный Steam API реализовано и проверено; доступность её веб-страницы
-проверяется отдельно. [Сопровождение](docs/MAINTENANCE.md).
+## Русификаторы в Steam
 
-Закрытые результаты 28 октября — исторические:3474 значения 42 пакетов плюс 473 новых,
-3947/3947 при фактическом чтении. Все 616 черновиков разобраны:291 сохранён,
-315 исправлены,10 удержаны. Этот результат не означает публикационную готовность
-всех текстов. После обновлений NoBurn и ReGrowth защита старого общего профиля
-правильно блокирует запуск до повторной проверки; её хеши не ослаблялись.
-Все 9 прежних предупреждений о поддержке версии остаются.
-[Счётчики закрытых партий](reports/reviewed-batches-2026-10-28.json).
+| Русификатор | Мод | Что переведено и что понадобится |
+|---|---|---|
+| [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3830000511) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321) | Две настройки эффектов и заголовок окна. Остальные настройки переведены в [основном русификаторе](https://steamcommunity.com/sharedfiles/filedetails/?id=3278851736). |
+| [Bulk Load For Transporters](https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908) | Погрузка партиями. Для работы мода нужен Pick Up And Haul или совместимая версия. |
+| [Clean Command Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3688400757) | Кнопка группового применения способности и две подсказки. |
+| [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3834796180) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) | Названия способностей, заданий и модулей. |
+| [Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3834810607) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=2992224079) | Список пациентов, события и настройки. В новых версиях перевод уже встроен. |
+| [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3830035919) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557) | Экран загрузки и отчёты о времени запуска. Отключите старый перевод `ilyvion.loadingprogress.ru` ([3585898788](https://steamcommunity.com/sharedfiles/filedetails/?id=3585898788)). |
+| [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3828883103) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3365118555) | Улучшения механоидов, фильтры и сообщения. Нужен Biotech. |
+| [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050) | Все 16 подписей настроек мода Arky. |
+| [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3830014953) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097) | Название и описание холодильника. Нужны Adaptive Storage Framework и Vanilla Furniture Expanded — Props and Decor. |
+| [Reel's Turret Pipeline](https://steamcommunity.com/sharedfiles/filedetails/?id=3830009448) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3424132769) | Основная часть мода без интеграции с Factory. |
+| [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790822) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) | Стабилизация пациентов и настройки вкладки «Здоровье». |
+| [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830022947) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657) | Название достижения «Закладывая основу». Появляется только с Odyssey. |
+| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | Боевой журнал и шесть подписей интерфейса. См. порядок загрузки выше. |
+| [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=3830050048) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380) | Парады и прибытие знати. Нужны Royalty и [перевод Mewn Goddess](https://steamcommunity.com/sharedfiles/filedetails/?id=2942002763). |
+| [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830032379) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655) | Две подписи для эффекта замедления работы. Нужен [перевод OliveWizard](https://steamcommunity.com/sharedfiles/filedetails/?id=2337425872). |
+| [Vehicle Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3849592957) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404) | Торможение, погрузка, спасение и движение по дорогам. |
+| [WVC - Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373) | Вкладка работы механоидов и её подсказка. Нужен Biotech. В новых версиях перевод уже встроен. |
+| [Yet Another Research Tree (YART)](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790757) | [Оригинал](https://steamcommunity.com/sharedfiles/filedetails/?id=3745434121) | Настройки дерева исследований и условия открытия технологий. В новых версиях перевод уже встроен. |
 
-Переводы подготовлены и смыслово проверены с помощью ИИ. Независимая вычитка
-человеком не заявляется. Технические проверки, чтение значений в игре и
-прохождение колонии учитываются отдельно. Основные настройки пользователя
-сохранены и остались неизменны при тестировании.
+Для [No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111) и [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) достаточно оригинала. Авторы уже включили русский текст в свои моды.
+
+### Установка вручную
+
+Файлы для Slower Pawn Tick Rate, VEF, Vehicle Framework и Bulk Load собраны в [PR № 2](https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2) вместе с обновлённым реестром. Все четыре перевода уже доступны в Steam.
+
+Найдите мод в [реестре](registry.json). Скопируйте содержимое `mods/<packageId>/payload/` в отдельную папку, например `RimWorld/Mods/MyTranslation/`. Файл `About/About.xml` должен лежать прямо в ней. Включайте только одну копию перевода — локальную или из Steam. В реестре есть и черновики. Без папки `payload/` устанавливать пока нечего.
+
+[Дополнение для Vanilla Cooking Expanded](mods/vanillaexpanded.vcooke/payload/) доступно здесь для ручной установки. Оно переводит рецепты сыра. Поставьте его после [оригинала](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) и [основного русификатора](https://steamcommunity.com/sharedfiles/filedetails/?id=2914375951). Три рецепта появятся с Alpha Animals, ещё девять — с Vanilla Genetics Expanded.
+
+## Нашли ошибку?
+
+[Напишите в Issues](https://github.com/Antyhc/RimWorld-Russian-Translations/issues) и укажите мод, версию игры и место, где заметили ошибку. Особенно полезны снимок экрана и порядок загрузки переводов.
+
+Сначала предлагаем исправления авторам модов или действующих переводов. [Переписка и предложения](community/outreach.json) · [Как помочь](CONTRIBUTING.md) · [Проверки](docs/QA.md) · [Сопровождение](docs/MAINTENANCE.md) · [Публикация](docs/PUBLISHING.md)
+
+Переводы подготовил Antyhc с помощью OpenAI Codex. [Статус переводов](PROJECT_STATUS.md) показывает, какие пакеты проверяли в игре.
+
+[Лицензия MIT](LICENSE) действует на инструменты и документацию. Авторы и условия использования каждого перевода указаны в `manifest.json` и в папке `payload/About/`. [Oskar Potocki разрешил](community/vanilla-expanded-text-permission-2026-10-30.json) выпускать собственные переводы текста для [ряда модов Vanilla Expanded](community/vanilla-expanded-text-permission-extension-2026-11-06.json). Разрешение не распространяется на чужие переводы и иллюстрации. Проект не связан с командой Vanilla Expanded.

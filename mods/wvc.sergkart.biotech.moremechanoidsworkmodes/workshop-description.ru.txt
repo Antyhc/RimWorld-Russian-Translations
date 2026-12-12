@@ -1,3 +1,7 @@
-Дополнение русского перевода WVC — Work Modes от Sergkart для RimWorld 1.7: название вкладки работы механоидов и её подсказка. Остальные 21 строка прежнего выпуска уже приняты автором и включены в оригинальный мод. Требуются оригинальный WVC — Work Modes, Harmony и Biotech. Загружать после оригинала. Перевод подготовлен и отредактирован с помощью OpenAI Codex; независимая вычитка человеком не заявляется.
+[b]В актуальной версии WVC — Work Modes перевод уже встроен.[/b] Если вкладка «Работа механоидов» и её подсказка у вас на русском, это дополнение можно отключить.
 
-В отдельных запусках на RimWorld 1.7.5000 rev1275 проверены 23 значения: 21 строка, включённая автором в оригинал, сохранена точно; два поля вкладки меняются с английского на русский. Полные наборы ошибок локализации и предупреждений совпали с контрольным запуском. Основные настройки и личные журналы сохранены. Расположение текста во вкладке и игровой процесс колонии не проверялись.
+Пакет пригодится для старых версий мода, где эти две строки ещё на английском. Sergkart уже добавил в оригинал [url=https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/8]основную часть перевода[/url], а затем и [url=https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/9]название вкладки с подсказкой[/url].
+
+Для RimWorld 1.7 нужны [url=https://store.steampowered.com/app/1826140/]Biotech[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373]WVC — Work Modes[/url] от Sergkart. Если перевод нужен, ставьте его ниже оригинала.
+
+Перевод — Antyhc с помощью OpenAI Codex. [url=https://github.com/WVCSergkart/MoreMechanoidsWorkModes/blob/3111581a6d12930d4066013f7a7fa7961ced7b2c/LICENSE]Лицензия MIT[/url].

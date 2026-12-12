@@ -1,0 +1,5 @@
+В Smart Medicine теперь по-русски подписаны стабилизация пациента, лечение на месте и настройка оптимизации вкладки «Здоровье». В этом дополнении семь строк. Остальной перевод уже есть в самом моде.
+
+В RimWorld 1.7 включите [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680]Smart Medicine — Continued[/url]. Поставьте дополнение ниже оригинала.
+
+Автор оригинала — Uuugggg. Перевод — Antyhc с помощью OpenAI Codex. Лицензия MIT, текст лицензии в пакете.

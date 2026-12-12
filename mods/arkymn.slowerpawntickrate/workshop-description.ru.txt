@@ -1,0 +1,5 @@
+Переводит все 16 строк в настройках [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050]Slower Pawn Tick Rate[/url]. На русском будут переключатели, множители для персонажей, животных и предметов, названия экспериментальных функций и кнопка сброса.
+
+Для RimWorld 1.7 включите [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и оригинальный мод. Поставьте перевод ниже оригинала.
+
+Автор мода Arky (Arkymn) попросил выпустить перевод отдельно. Русский текст — Antyhc с помощью OpenAI Codex.

@@ -1,10 +1,5 @@
-Русский перевод Clean Command Bar для RimWorld 1.7.
+Переводит три надписи Clean Command Bar. Когда выбрано несколько персонажей, видно, сколько из них могут применить способность. Кнопка для всей группы называется «Применить всеми».
 
-Переведены все три строки локализации оригинала. Автор оригинального мода — Leo39994.
-Оригинал — https://steamcommunity.com/sharedfiles/filedetails/?id=3688400757
-Требуются оригинальный Clean Command Bar и его зависимость Harmony. Загружать этот перевод после оригинала.
+Для RimWorld 1.7 включите [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3688400757]Clean Command Bar[/url]. Поставьте перевод ниже оригинала.
 
-На RimWorld 1.7.5000 rev1275 проверены отдельные запуски оригинала и русского пакета, загрузка всех трёх русских значений и журналы. Новых ошибок в сравнении с контрольным запуском не появилось. Игровая колония и расположение подписей в меню групповых способностей отдельно не проверялись.
-
-Перевод подготовлен и отредактирован с помощью OpenAI Codex. Независимая вычитка человеком не проводилась. Автор оригинала разрешает отдельные переводы в разделе Translation своей страницы. Использована собственная типографическая обложка.
-Исходные файлы и сведения о проверках — https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/leo.cleancommandbar
+Автор мода — Leo39994. Перевод — Antyhc с помощью OpenAI Codex. [url=https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/leo.cleancommandbar]Файлы перевода и лицензия MIT[/url].

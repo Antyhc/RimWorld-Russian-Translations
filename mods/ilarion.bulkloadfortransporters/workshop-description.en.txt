@@ -1,0 +1,3 @@
+Russian text for loading and unloading commands, settings and messages. On RimWorld 1.7, enable Harmony and Pick Up And Haul or a compatible fork. Load this pack after Bulk Load For Transporters.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908]Bulk Load For Transporters[/url] by Ilarion. Russian text by Antyhc with help from OpenAI Codex. MIT.

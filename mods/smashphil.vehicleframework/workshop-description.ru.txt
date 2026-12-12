@@ -1,0 +1,7 @@
+Если в Vehicle Framework на английском остались настройки ручного тормоза и Burst, этот пакет переведёт их. Ещё он добавляет русские подсказки для погрузки, спасения раненых, работы экипажа, рыбалки и поездок по дорогам.
+
+Здесь 14 строк для RimWorld 1.7. Для остального текста можно оставить [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3224248431]основной русификатор[/url].
+
+Включите [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404]Vehicle Framework[/url]. Поставьте дополнение ниже оригинала.
+
+Авторы мода — Smash Phil и команда Vehicle Framework. Лицензия MIT. Перевод — Antyhc с помощью OpenAI Codex.

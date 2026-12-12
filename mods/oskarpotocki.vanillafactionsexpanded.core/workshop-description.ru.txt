@@ -1,0 +1,13 @@
+Исправляет русский текст в боевом журнале, когда животное сбивает кого-то с ног. Имена склоняются по падежам, а в сообщении видно, какие части тела повреждены, а какие потеряны.
+
+Ещё здесь переведены подсказки для генов, сообщение о нехватке ресурса в турели и описание того, как часто животное пытается приласкаться.
+
+[b]Порядок загрузки для RimWorld 1.7[/b]
+1. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
+2. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013]Vanilla Expanded Framework[/url]
+3. Это дополнение
+4. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2507140407]Основной русификатор[/url], если пользуетесь им
+
+Если поставить основной русификатор выше дополнения, в журнале снова могут появиться английские слова. DLC не нужны.
+
+Авторы VEF — Oskar Potocki, XeoNovaDan, Orion, Kikohi, Taranchuk, Sarg Bjornson и Erdelf. Независимый перевод — Antyhc с помощью OpenAI Codex. [url=https://github.com/Vanilla-Expanded/VanillaExpandedFramework/issues/195#issuecomment-6519584242]Об отдельных переводах[/url] · [url=https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49]Что вошло в основной русификатор[/url]
