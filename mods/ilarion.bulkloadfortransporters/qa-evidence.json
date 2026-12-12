@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-08T07:05:45.247316+00:00",
+  "translation_rows": 54,
+  "independently_authored_rows": 54,
+  "semantic_review": "All54current English/Russian pairs individually reread with OpenAI Codex; correct existing own wording preserved.",
+  "independent_human_review": false,
+  "third_party_russian_copied": false,
+  "game_tested": true,
+  "payload_sha256": "dcd9ea64951c5f3e26259f2b28c7e03678beb04c2b7d10ba52f151497c8cf0af",
+  "payload_file_hashes": {
+    "About/About.xml": "300f76db355568d9e82af08f8f40fcfd619612f611da242993ff722754ee7a60",
+    "About/Credits.txt": "014a9ba2f0e1c6ce507996a743e509fc7c8e5285ae3d67ce64b5301c765a189d",
+    "About/License.txt": "ff5a610c0abe5d97d004f3197033628b7766c66113def0ee46e45f220ff37e6b",
+    "About/Preview.png": "36200301ae727bba4ba16f97174de12906c845959ab516d748e4f0ae70e34173",
+    "Languages/Russian/Keyed/BulkLoadRussian.xml": "23f0e2bbb12f246eaf4c6f5364bb7bd5c1176e4ca52bc9bc397c9109d4812646"
+  },
+  "source_snapshot_sha256": "974e45130d57189983e8a2b9c05335aae3859dfb07ad5fea4ab8f7d6a34dfc7b",
+  "game_evidence": "game-test-evidence.json",
+  "source_variants": {
+    "GitHub52": 52,
+    "Steam54": 54,
+    "shared_exact_English": 49,
+    "GitHub_only": 3,
+    "Steam_only": 5,
+    "private_union_store": 57,
+    "existing_PR_preserved": true
+  },
+  "game_scope": "Actual isolated original control and same-source54-field Russian candidate. No colony, hauling execution, settings-panel layout or independent human proofreading test.",
+  "game_evidence_sha256": "a8e80821aa947367ccd4843f0f8b0eb06f4ab28e92538341c449ea6ad198a283",
+  "literal_bracket_translations_reviewed": [
+    {
+      "key": "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip",
+      "source_sha256": "8a83566ee812b40b78349a4fd752873f2fb4226a49390a042100f95647ff2a59",
+      "source_literal": "[Recommended]",
+      "translation_literal": "[Рекомендуется]",
+      "position": "prefix",
+      "actual_Russian_game_readback_verified": true,
+      "reason": "Visible recommendation prefix, not a game variable. Exact source hash, key and translated prefix only; all other placeholders retain normal checks."
+    },
+    {
+      "key": "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip",
+      "source_sha256": "ec63cab6291459c50cc0eb04ac1cd5e2cfda79328f6d99e6f2a07597a4ffacb9",
+      "source_literal": "[Recommended]",
+      "translation_literal": "[Рекомендуется]",
+      "position": "prefix",
+      "actual_Russian_game_readback_verified": true,
+      "reason": "Visible recommendation prefix, not a game variable. Exact source hash, key and translated prefix only; all other placeholders retain normal checks."
+    }
+  ],
+  "literal_ui_prefix_evidence": "literal-ui-prefix-review.json",
+  "literal_ui_prefix_evidence_sha256": "8ea8653083f94daabd5829c3d87116ab98d9f23e08d1472e7f67ad648e231e1a"
+}

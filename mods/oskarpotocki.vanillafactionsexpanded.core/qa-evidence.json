@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-02T16:45:07.126420+00:00",
+  "english_keys": 13,
+  "russian_keys": 13,
+  "own_translation": true,
+  "ai_assisted": true,
+  "independent_human_review": false,
+  "coverage": "Four Keyed messages about gene conditions and a missing turret resource, two nuzzling stat fields and seven grammar rules for animal charge damage.",
+  "providers_static_check": [
+    "2507140407",
+    "2425546734",
+    "3807122175",
+    "3819054392",
+    "3807830484",
+    "3809372232",
+    "3800150678"
+  ],
+  "source_snapshot_sha256": "394d62804f6cec3cdc4ee017c6a88c96d050c10e7e36b148f1875bb03b30ad92",
+  "game_evidence": "game-test-evidence.json",
+  "biotech_and_community_pack": "biotech-game-evidence.json",
+  "payload_sha256": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7",
+  "historical_revision": "2026-12-02",
+  "superseded_by": "workshop-revision-evidence.json"
+}

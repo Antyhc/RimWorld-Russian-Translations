@@ -3,7 +3,9 @@
   "package_id": "smashphil.vehicleframework",
   "name": "Vehicle Framework",
   "translation_package_id": "antyhc.russian.smashphil.vehicleframework",
-  "supported_versions": [],
+  "supported_versions": [
+    "1.7"
+  ],
   "rights": {
     "translation": {
       "status": "confirmed",
@@ -16,28 +18,58 @@
         "Attribute the original authors and identify Antyhc's Russian additions; do not reuse unrelated third-party Russian wording without its own permission."
       ],
       "source_permission_review": "community/rights-updates.public.json",
-      "source_permission_checked_date": "2026-11-06"
+      "source_permission_checked_date": "2026-11-06",
+      "required_notice_files": {
+        "About/License.txt": "66c0bda031886f7b1477b0a577469993fc05a7121a06a9088e5206303750ae01",
+        "About/Credits.txt": "b313dc5496ee0cd000f97fe9066b802bf25f0c31777c3e18a48a32d27b3225b8"
+      }
     },
     "icon": {
-      "status": "unknown",
-      "license": null,
-      "evidence": null,
-      "attribution": null
+      "status": "confirmed",
+      "license": "MIT",
+      "evidence": "cover-evidence.json",
+      "attribution": "Original typographic cover by Antyhc.",
+      "kind": "original_typographic_fallback",
+      "original_mod_art_used": false,
+      "source_sha256": "d5e94ca3d1e8dcc24183b6a594777ac2aa6de5d15e56d6edb06b750c17324910",
+      "preview_sha256": "d5e94ca3d1e8dcc24183b6a594777ac2aa6de5d15e56d6edb06b750c17324910"
     }
   },
   "qa": {
-    "technical": "pending",
-    "linguistic": "pending",
-    "source_current": false,
-    "in_game": "not_tested",
-    "checked_at": "2026-10-28T09:15:27.268425+00:00"
+    "technical": "passed",
+    "linguistic": "ai_reviewed",
+    "source_current": true,
+    "in_game": "passed",
+    "checked_at": "2026-12-02T13:19:55.098804+00:00",
+    "evidence": "qa-evidence.json",
+    "game_evidence": "game-test-evidence.json",
+    "source_checked_at": "2026-12-02T13:19:55.098804+00:00",
+    "game_test_evidence_sha256": "019713c02800c6c01d11fcfe57314cfbe199a3bcce6ba2c761efa2c2e1b446f0",
+    "payload_sha256": "b880ec84ee10eacf41ad38172730c51b6eec7cecb1bd8951848977d3e226432e",
+    "source_snapshot_sha256": "9218c23d56d1321a5d0cd0d2b594d71231c2b895935e009e67582697eca32b6f",
+    "game_version": "1.7.5026 rev1164",
+    "ui_inspected": true,
+    "ui_scope": "The engine screenshot shows the Russian main menu. The covered vehicle interactions were not played.",
+    "workshop_installation_tested": true,
+    "workshop_installation_evidence": "workshop-publication-evidence.json"
   },
   "publication": {
-    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/main/mods/smashphil.vehicleframework",
-    "github_status": "metadata_only",
-    "workshop_url": null,
-    "workshop_id": null,
-    "workshop_status": "not_published"
+    "github_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/tree/21521bc16a953321ed197033c772e96cde39fb12/mods/smashphil.vehicleframework",
+    "github_status": "translation_published",
+    "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849592957",
+    "workshop_id": "3849592957",
+    "workshop_status": "published",
+    "workshop_title": "Vehicle Framework — Russian 1.7 supplement (14 strings)",
+    "coverage": "14 new interface and settings strings; complementary Russian-only XML.",
+    "anonymous_page_verified": true,
+    "dependency_verified": true,
+    "collection_membership_verified": true,
+    "published_at": "2026-12-02T13:24:38.373732+00:00",
+    "installation_tested": true,
+    "publication_evidence": "workshop-publication-evidence.json",
+    "release_blockers": [],
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json",
+    "github_export_review_url": "https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2"
   },
   "integration": {
     "status": "translation_offered",
@@ -48,7 +80,10 @@
     "response_evidence": "community/author-actions-2026-11-07.json",
     "response_url": "https://github.com/SmashPhil/Vehicle-Framework/issues/380#issuecomment-6698493289",
     "reply_url": "https://github.com/SmashPhil/Vehicle-Framework/issues/380#issuecomment-6710399810",
-    "current_candidate_decision": "VF_JobLimitations held: original author confirms it is largely unused."
+    "current_candidate_decision": "VF_JobLimitations held: original author confirms it is largely unused.",
+    "standalone_route": "Author asks translators to distribute separate language-only mods with Vehicle Framework as a dependency.",
+    "standalone_route_evidence": "https://github.com/SmashPhil/Vehicle-Framework/issues/204#issuecomment-2622791828",
+    "source_commit_checked_for_published_keys": "c161b5c8f49a31572b52186a2a8fff7fcfc361a8"
   },
   "original": {
     "author": "Smash Phil",
@@ -57,7 +92,8 @@
     "supported_versions": [
       "1.4",
       "1.5",
-      "1.6"
+      "1.6",
+      "1.7"
     ],
     "repository_url": "https://github.com/SmashPhil/Vehicle-Framework",
     "repository_candidates": [
@@ -199,5 +235,15 @@
       "baseline_file": "source.tree.json"
     }
   },
-  "work_stage": "installed_local"
+  "work_stage": "installed_local",
+  "duplicate_translation": {
+    "status": "checked_no_current_equivalent",
+    "checked_at": "2026-12-02T13:19:55.098804+00:00",
+    "public_reference_ids": [
+      "3224248431",
+      "3708514147",
+      "3233872148"
+    ],
+    "scope": "All fourteen selected 1.7 keys absent from the three downloaded Russian providers; all other source keys excluded."
+  }
 }

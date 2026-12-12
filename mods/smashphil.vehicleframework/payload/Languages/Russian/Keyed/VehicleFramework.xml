@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VF_BurstDisabledFromCrash>RimWorld аварийно завершил работу при загрузке внешней библиотеки Burst для Vehicle Framework. Чтобы сбой не повторился, мод отключил библиотеку. Её можно снова включить в настройках мода. Она нужна только для ускорения работы игры и не влияет на игровые механики.</VF_BurstDisabledFromCrash>
+  <VF_CantLoadInVehicle>Невозможно погрузить {0_labelShort} в транспорт «{1_labelShort}»</VF_CantLoadInVehicle>
+  <VF_CaravanCantReachExit>Невозможно добраться до края карты.</VF_CaravanCantReachExit>
+  <VF_CarryToVehicle>Перенести {0_labelShort} в транспорт «{1_labelShort}»</VF_CarryToVehicle>
+  <VF_FishingInVehicle>Рыбачит с борта «{0}».</VF_FishingInVehicle>
+  <VF_MultiplierFromOffRoad>Множитель вне дороги — {0}</VF_MultiplierFromOffRoad>
+  <VF_MultiplierFromRoad>Множитель на дороге — {0}</VF_MultiplierFromRoad>
+  <VF_NoRoleAvailable>Свободных мест нет.</VF_NoRoleAvailable>
+  <VF_NotEnoughCrewFor>В транспорте «{0_labelShort}» не хватает поселенцев для управления {1}.</VF_NotEnoughCrewFor>
+  <VF_RescueToVehicle>Спасти {0_labelShort}, перенеся в транспорт «{1_labelShort}»</VF_RescueToVehicle>
+  <VF_UseBurstLib>Использовать Burst</VF_UseBurstLib>
+  <VF_UseBurstLibTooltip>Загружать внешнюю библиотеку Burst для повышения производительности.</VF_UseBurstLibTooltip>
+  <VF_UseHandBrakes>Использовать ручной тормоз</VF_UseHandBrakes>
+  <VF_UseHandBrakesTooltip>По команде остановиться транспорт применяет ручной тормоз. Он замедляется быстрее, но теряет часть прочности.</VF_UseHandBrakesTooltip>
+</LanguageData>

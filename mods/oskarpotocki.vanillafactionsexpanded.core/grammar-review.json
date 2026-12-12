@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "package_id": "oskarpotocki.vanillafactionsexpanded.core",
+  "game_version": "1.7.5028 rev48",
+  "payload_sha256": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+  "entries": {
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings": {
+      "source_rules": {
+        "signature": {
+          "source_hash": "20c941040199f260e9e7f72a2dab9091b7846364ee4bcb9833de1560f74b88e0",
+          "tokens": [
+            "[charging]",
+            "[crushed]"
+          ],
+          "tags": [],
+          "source_empty": false
+        },
+        "rules": [
+          {
+            "name": "damage_source",
+            "signature": {
+              "source_hash": "51ee83ea378cec770319fb73a92590f5d8db59de8be1d6e16afdcc25046ad265",
+              "tokens": [
+                "[charging]",
+                "[crushed]"
+              ],
+              "tags": [],
+              "source_empty": false
+            }
+          },
+          {
+            "name": "destroyed_present",
+            "signature": {
+              "source_hash": "18f941dc74e8cebac3f9b2cb8d1ed83bbdc6b5cdcdc8ca4edd4167cd3681b5cd",
+              "tokens": [],
+              "tags": [],
+              "source_empty": false
+            }
+          },
+          {
+            "name": "charging",
+            "signature": {
+              "source_hash": "c856561269d8582b48f37a9ee135fbe988991aeba9bbeb985b50bc80be379ef0",
+              "tokens": [],
+              "tags": [],
+              "source_empty": false
+            }
+          },
+          {
+            "name": "charging",
+            "signature": {
+              "source_hash": "a70c54a93cddd1f3f85bf6235608f550685d4fcb6cb0a334cfe7f738a04c208c",
+              "tokens": [],
+              "tags": [],
+              "source_empty": false
+            }
+          },
+          {
+            "name": "crushed",
+            "signature": {
+              "source_hash": "e2529f55729c3c5a3a2aa5044fe77790aa4cc2b5664d8fdb87edd266acaeeaf7",
+              "tokens": [],
+              "tags": [],
+              "source_empty": false
+            }
+          },
+          {
+            "name": "crushed",
+            "signature": {
+              "source_hash": "be42deb8a61657b12dc96235809a5c5bc21452cd0f004179127578cdc32fbabb",
+              "tokens": [],
+              "tags": [],
+              "source_empty": false
+            }
+          },
+          {
+            "name": "crushed",
+            "signature": {
+              "source_hash": "1e20658357e8d070bfb592e3f479b72c856165914a23b32b8fba5f55d99aaecf",
+              "tokens": [],
+              "tags": [],
+              "source_empty": false
+            }
+          }
+        ]
+      },
+      "included_rules": {
+        "DefInjected|RulePackDef|DamageEvent_Include.rulePack.rulesStrings": {
+          "source": {
+            "signature": {
+              "source_hash": "c5471b10f0da1a1a9397140970bda3722b9fe6c8ba5f86cd9971c2df6dff952d",
+              "tokens": [
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_possessive]",
+                "[RECIPIENT_possessive]",
+                "[RECIPIENT_possessive]",
+                "[RECIPIENT_possessive]",
+                "[damage_source]",
+                "[damage_source]",
+                "[damage_source]",
+                "[damage_source]",
+                "[damaged_present]",
+                "[damaged_present]",
+                "[damaged_targets]",
+                "[damaged_targets]",
+                "[destroyed_present]",
+                "[destroyed_present]",
+                "[destroyed_targets]",
+                "[destroyed_targets]"
+              ],
+              "tags": [],
+              "source_empty": false
+            },
+            "rules": [
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "0eebb069012eb3b8559937461b7ea6eff5455d7ec0f839536054f8f6813dc007",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[RECIPIENT_possessive]",
+                    "[damage_source]",
+                    "[destroyed_present]",
+                    "[destroyed_targets]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              },
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "16e438370679d55702a54d39c98afb5f55ac1397351f4d01a591eee0abe4f1c8",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[RECIPIENT_possessive]",
+                    "[RECIPIENT_possessive]",
+                    "[damage_source]",
+                    "[damaged_present]",
+                    "[damaged_targets]",
+                    "[destroyed_present]",
+                    "[destroyed_targets]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              },
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "547a3058d914ffc1ac384e9bb3e10c498c6bd484b1d9d6833b761a6eac25efdd",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[RECIPIENT_possessive]",
+                    "[damage_source]",
+                    "[damaged_present]",
+                    "[damaged_targets]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              },
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "0ba7654b61cae9143ac223cc49671323a00b422caf5d51fa20dffaf59ddffed6",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[damage_source]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              }
+            ]
+          },
+          "localized": {
+            "signature": {
+              "source_hash": "acffb4d95a70e635fb8ba8a5e2e3f7e36e1509f574205a6a220451322d803350",
+              "tokens": [
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_nameDef]",
+                "[RECIPIENT_possessive]",
+                "[RECIPIENT_possessive]",
+                "[RECIPIENT_possessive]",
+                "[RECIPIENT_possessive]",
+                "[damageSource]",
+                "[damageSource]",
+                "[damageSource]",
+                "[damageSource]",
+                "[damaged_participle]",
+                "[damaged_participle]",
+                "[damaged_targets]",
+                "[damaged_targets]",
+                "[destroyed_participle]",
+                "[destroyed_participle]",
+                "[destroyed_targets]",
+                "[destroyed_targets]"
+              ],
+              "tags": [],
+              "source_empty": false
+            },
+            "rules": [
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "54204f246691a68fc9e3d91bc988916ad20052844f542f63eb405268998d9df1",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[RECIPIENT_possessive]",
+                    "[damageSource]",
+                    "[destroyed_participle]",
+                    "[destroyed_targets]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              },
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "79c8a7030f03d72d790c8e45c95f132bb27fe36c38507fb3ebf6b06c952567ee",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[RECIPIENT_possessive]",
+                    "[RECIPIENT_possessive]",
+                    "[damageSource]",
+                    "[damaged_participle]",
+                    "[damaged_targets]",
+                    "[destroyed_participle]",
+                    "[destroyed_targets]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              },
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "9458ec71f6e4de5f0957f83717becae50ed3ff77796e33ec98a45d09ef12779e",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[RECIPIENT_possessive]",
+                    "[damageSource]",
+                    "[damaged_participle]",
+                    "[damaged_targets]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              },
+              {
+                "name": "r_logentry",
+                "signature": {
+                  "source_hash": "b5b5d1445aaa1c403b9fd9825574047dbe4e26fa5a6e67c12bac94d79f9c0a11",
+                  "tokens": [
+                    "[RECIPIENT_nameDef]",
+                    "[damageSource]"
+                  ],
+                  "tags": [],
+                  "source_empty": false
+                }
+              }
+            ]
+          }
+        }
+      },
+      "translation_sha256": "e01180e4678cf723ee1bcc743e016d1573ffd9681e15a4139e0d251ff8e146a7",
+      "runtime": {
+        "entry_point": "BattleLogEntry_DamageTaken.ToGameStringFromPOV",
+        "game_capture_sha256": "165ae0c568433407a08a4d69daa7e9a7d4e22689d6f6554f8573e77e344f2d93",
+        "capture_type": "local_candidate",
+        "language": "Russian (Русский)",
+        "tested_entries": 336,
+        "scenarios": {
+          "none": 48,
+          "injury": 48,
+          "destruction": 48,
+          "both": 48,
+          "multiple_injuries": 48,
+          "multiple_losses": 48,
+          "multiple_both": 48
+        },
+        "victims": [
+          "human",
+          "animal"
+        ],
+        "victim_genders_tested": [
+          "Female",
+          "Male"
+        ],
+        "samples": "One actual output per scenario.",
+        "results": [
+          {
+            "root": "r_logentry",
+            "scenario": "none",
+            "output": "Пробегающее мимо животное расплющивает жертву (<color=#D09B61FF>Ирина</color>)."
+          },
+          {
+            "root": "r_logentry",
+            "scenario": "injury",
+            "output": "Разогнавшееся животное сминает жертву (<color=#D09B61FF>Ирина</color>). Повреждённая часть тела — левое ухо."
+          },
+          {
+            "root": "r_logentry",
+            "scenario": "destruction",
+            "output": "Пробегающее мимо животное расплющивает жертву (<color=#D09B61FF>Ирина</color>). Оторванная часть тела — левое ухо."
+          },
+          {
+            "root": "r_logentry",
+            "scenario": "both",
+            "output": "Пробегающее мимо животное сминает жертву (<color=#D09B61FF>Ирина</color>). Оторванная часть тела — левое ухо. Повреждённая часть тела — правое ухо."
+          },
+          {
+            "root": "r_logentry",
+            "scenario": "multiple_injuries",
+            "output": "Пробегающее мимо животное сминает жертву (<color=#D09B61FF>Ирина</color>). Повреждённые части тела — левое ухо и правое ухо."
+          },
+          {
+            "root": "r_logentry",
+            "scenario": "multiple_losses",
+            "output": "Разогнавшееся животное сминает жертву (<color=#D09B61FF>Ирина</color>). Оторванные части тела — левое ухо и правое ухо."
+          },
+          {
+            "root": "r_logentry",
+            "scenario": "multiple_both",
+            "output": "Разогнавшееся животное сминает жертву (<color=#D09B61FF>Ирина</color>). Оторванные части тела — левое ухо и правое ухо. Повреждённые части тела — левая рука и правая рука."
+          }
+        ]
+      }
+    }
+  }
+}

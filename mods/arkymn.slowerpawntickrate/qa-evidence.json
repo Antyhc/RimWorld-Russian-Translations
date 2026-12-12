@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-03T08:18:58+00:00",
+  "english_keys": 16,
+  "russian_keys": 16,
+  "own_translation": true,
+  "ai_assisted": true,
+  "independent_human_review": false,
+  "source_inventory_sha256": "dc1148c3e38b1ca2e14fb97e1b3a828550e2aac5328b94371d882eab1ddb8723",
+  "source_snapshot_sha256": "e4daa884c1387655f7f61a4c051b70666eb001acb3a812339e5d37494fcb52b1",
+  "game_evidence": "game-test-evidence.json",
+  "payload_sha256": "014664ab32fc1129620b457f17e60be5e92754dde7f8f5932cf470dfffdf56b9"
+}

@@ -35,9 +35,15 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2869438250#comment_564801048991034275",
+    "entries_offered": 2,
+    "recipient": "PiaRex",
+    "target_kind": "community_translation",
+    "scope": "Offered two DamageDef messages. A follow-up clarified how names inflect in Russian. Other static misses remain unverified.",
+    "offered_at": "2026-12-02",
+    "followup_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2869438250#comment_564801048991034300"
   },
   "original": {
     "author": "Sarg, erdelf, Oskar Potocki, Luizi, Reann Shepard",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-07T18:34:00+00:00",
+  "generated_at": "2026-12-03T08:46:31+00:00",
   "scope": "Static files only; no RimWorld game test is performed.",
   "release_gates": false,
   "mods": [
@@ -139,10 +139,8 @@
     {
       "package_id": "arkymn.slowerpawntickrate",
       "errors": [],
-      "warnings": [
-        "payload_missing"
-      ],
-      "language_entries": 0,
+      "warnings": [],
+      "language_entries": 16,
       "release_eligible": false
     },
     {
@@ -441,10 +439,8 @@
     {
       "package_id": "ilarion.bulkloadfortransporters",
       "errors": [],
-      "warnings": [
-        "payload_missing"
-      ],
-      "language_entries": 0,
+      "warnings": [],
+      "language_entries": 54,
       "release_eligible": false
     },
     {
@@ -694,10 +690,8 @@
     {
       "package_id": "oskarpotocki.vanillafactionsexpanded.core",
       "errors": [],
-      "warnings": [
-        "payload_missing"
-      ],
-      "language_entries": 0,
+      "warnings": [],
+      "language_entries": 7,
       "release_eligible": false
     },
     {
@@ -929,10 +923,8 @@
     {
       "package_id": "smashphil.vehicleframework",
       "errors": [],
-      "warnings": [
-        "payload_missing"
-      ],
-      "language_entries": 0,
+      "warnings": [],
+      "language_entries": 14,
       "release_eligible": false
     },
     {
@@ -946,6 +938,24 @@
     },
     {
       "package_id": "tsa.worlddomination",
+      "errors": [],
+      "warnings": [
+        "payload_missing"
+      ],
+      "language_entries": 0,
+      "release_eligible": false
+    },
+    {
+      "package_id": "unlimitedhugs.allowtool",
+      "errors": [],
+      "warnings": [
+        "payload_missing"
+      ],
+      "language_entries": 0,
+      "release_eligible": false
+    },
+    {
+      "package_id": "unlimitedhugs.hugslib",
       "errors": [],
       "warnings": [
         "payload_missing"

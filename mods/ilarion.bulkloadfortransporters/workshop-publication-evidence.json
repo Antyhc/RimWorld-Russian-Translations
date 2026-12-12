@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "package_id": "ilarion.bulkloadfortransporters",
+  "verified_at": "2026-11-08T07:18:11.175067+00:00",
+  "workshop_id": "3835889134",
+  "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134",
+  "create_callback_result": 1,
+  "content_submit_callback_result": 1,
+  "visibility_submit_callback_result": 1,
+  "visibility": 0,
+  "required_dependencies": [
+    "2009463077",
+    "3559292908"
+  ],
+  "dependencies_verified": true,
+  "content_nonempty": true,
+  "preview_nonempty": true,
+  "payload_sha256": "dcd9ea64951c5f3e26259f2b28c7e03678beb04c2b7d10ba52f151497c8cf0af",
+  "collection_id": "3830036321",
+  "collection_membership_verified": true,
+  "authenticated_web_page_verified": true,
+  "anonymous_web_page_verified": false,
+  "installation_tested": false,
+  "scope": "Exact local payload passed isolated real startup/readback for all54values. Workshop creation, upload, dependencies, public visibility and collection membership confirmed by callbacks/readback and owner web page. No Workshop-installed game test; work paused at user request."
+}

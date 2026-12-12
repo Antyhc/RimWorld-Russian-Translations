@@ -69,7 +69,8 @@
     "retired_at": "2026-11-06T16:59:21.103464+00:00",
     "retirement_evidence": "community/retirements-2026-11-06.json",
     "retirement_reason": "All contributed Russian values are included in the current original Steam mod.",
-    "replacement_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111"
+    "replacement_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "accepted",
@@ -87,11 +88,12 @@
     "community_translation_accepted": false,
     "review_changes_requested": false,
     "merge_conflicts": null,
-    "response_evidence": "community/integration-status-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": null,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json"
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+    "closed_at": "2026-10-29T19:36:32Z"
   },
   "original": {
     "author": "Unon",

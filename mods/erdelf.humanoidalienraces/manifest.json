@@ -111,7 +111,26 @@
     "response_url": "https://github.com/erdelf/AlienRaces/issues/126#issuecomment-6710979837",
     "response_checked_at": "2026-11-07T18:26:00Z",
     "response_summary": "Owner cannot verify Russian and declines native integration; explicitly permits an independent translation mod.",
-    "original_native_accepted": false
+    "original_native_accepted": false,
+    "community_translation_offer": {
+      "channel": "steam_workshop_comment",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713642245",
+      "status": "accepted_into_community_translation",
+      "date": "2026-12-02",
+      "target_kind": "community_translation",
+      "physical_key": "HAR_StartingHumanlikes.label",
+      "runtime_key": "StartingHumanlikes.label",
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713649834",
+      "respondent": "kamikadza13",
+      "response_status": "accepted_into_community_translation",
+      "downloaded_updated_fields_verified": 1
+    },
+    "community_translation_response": {
+      "response_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2792392550#comment_568178748713649834",
+      "respondent": "kamikadza13",
+      "response_status": "accepted_into_community_translation",
+      "downloaded_updated_fields_verified": 1
+    }
   },
   "work_stage": "held_existing_provider198_of199_scenario_caption_needs_targeted_fix",
   "inventory": {

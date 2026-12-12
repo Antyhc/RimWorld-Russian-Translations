@@ -96,36 +96,48 @@
     "github_first_public_commit": "a386b9120f422473c895d475aa35e17f4ea78893",
     "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
     "workshop_updated_at": "2026-11-07T17:12:04.152107+00:00",
-    "anonymous_page_verification_scope": "Historical page access; the 7November content update requires separate current-site verification."
+    "anonymous_page_verification_scope": "Historical page access; the 7November content update requires separate current-site verification.",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
-    "status": "open",
+    "status": "accepted",
     "pr_url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/9",
     "contact_url": null,
     "target_kind": "original_mod",
     "head_sha": "772a66e2863430974efbf8b7577f22fa65949569",
     "submitted_at": "2026-11-07T17:00:31Z",
     "native_xml_submitted": true,
-    "original_native_accepted": false,
+    "original_native_accepted": true,
     "entries_submitted": 2,
     "fresh_game_test_claimed": false,
-    "response_evidence": "community/author-actions-2026-11-07.json",
-    "checked_at": "2026-11-07T18:26:00Z",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/final-author-readback-2026-11-07.json",
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
     "pr_history": [
       {
         "pr_url": "https://github.com/WVCSergkart/MoreMechanoidsWorkModes/pull/8",
         "status": "accepted",
         "entries_submitted": 21,
         "original_native_accepted": true,
-        "evidence": "community/native-acceptance-2026-11-07.json"
+        "evidence": "community/native-acceptance-2026-11-07.json",
+        "checked_at": "2026-12-02",
+        "head_sha": "dd820d445b9beb2307555bd9628f6b19bc1d26ab",
+        "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+        "closed_at": "2026-11-06T19:26:53Z",
+        "merged": true,
+        "merged_at": "2026-11-06T19:26:53Z",
+        "merge_commit": "d8fc61b6a8070e9b52ee17c1e55a866b11149c2b"
       }
     ],
     "native_entries_accepted": 21,
     "native_integration_partial": true,
-    "scope": "Two missing MainButtonDef fields proposed; 21 earlier fields already native."
+    "scope": "Two missing MainButtonDef fields proposed; 21 earlier fields already native.",
+    "closed_at": "2026-11-08T05:07:33Z",
+    "merged": true,
+    "merged_at": "2026-11-08T05:07:32Z",
+    "merge_commit": "6c2e05c52b440083431693b55f70cae09239cbca"
   },
   "work_stage": "published_workshop_revision_verified",
   "inventory": {

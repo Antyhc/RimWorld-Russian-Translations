@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3523843973#comment_562549249178395563",
+    "entries_offered": 9,
+    "recipient": "HaiLuan",
+    "target_kind": "original_author",
+    "scope": "Nine independently authored Russian entries offered for native integration.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "HaiLuan,昏暗",

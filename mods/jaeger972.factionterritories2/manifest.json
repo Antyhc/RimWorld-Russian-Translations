@@ -35,9 +35,19 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3825320105#comment_567052848806806878",
+    "contact_status": "awaiting_response",
+    "offered_at": "2026-12-02",
+    "target_kind": "original_author",
+    "sample_field": "FT2_CoastalFishery.description",
+    "scope": "Offered the author Russian wording for the coastal fishery and asked whether upstream integration or a standalone translation is preferred.",
+    "permission_received": false,
+    "source_comparison": {
+      "matching_english_source_fields": 56,
+      "comparison": "Current installed English definitions matched all 56 proposed revisions after normalizing serialized newlines. The installed original has no Russian language folder."
+    }
   },
   "original": {
     "author": "jaeger972",

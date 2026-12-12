@@ -80,7 +80,8 @@
     "anonymous_page_checked_at": "2026-10-30T10:36:24.293Z",
     "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
     "installation_tested": true,
-    "installation_scope": "Official subscription exact6files; actual subscribed root12values compared against identical preserved real English control; Royalty and required base Russian active."
+    "installation_scope": "Official subscription exact6files; actual subscribed root12values compared against identical preserved real English control; Royalty and required base Russian active.",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "not_sent",

@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-12-03T08:37:36.446099+00:00",
+  "scope": "Two release downloads and in-game readbacks on December 3. The full collection membership was verified using the public API and anonymous collection page.",
+  "arky": {
+    "id": "3849999052",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052",
+    "title": "Slower Pawn Tick Rate — русский перевод",
+    "anonymous_page_verified": true,
+    "checked_at": "2026-12-03T08:34:20.893239+00:00",
+    "game": "1.7.5028 rev48",
+    "original_english_values": 16,
+    "russian_values_verified": 16,
+    "additional_localization_errors": 0,
+    "downloaded_copy_matches": true,
+    "downloaded_payload_sha256": "014664ab32fc1129620b457f17e60be5e92754dde7f8f5932cf470dfffdf56b9",
+    "downloaded_file_count": 4,
+    "depot_manifest": "6587964998923753190",
+    "evidence": "mods/arkymn.slowerpawntickrate/workshop-publication-evidence.json"
+  },
+  "vef": {
+    "id": "3849690645",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645",
+    "checked_at": "2026-12-03T08:22:34.291624+00:00",
+    "downloaded_copy_matches": true,
+    "downloaded_payload_sha256": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+    "depot_manifest": "2177673101332918666",
+    "downloaded_file_count": 6,
+    "full_game_messages": 1344,
+    "tested_game_versions": [
+      "1.7.5026 rev1164",
+      "1.7.5028 rev48"
+    ],
+    "additional_localization_errors": 0,
+    "evidence": "mods/oskarpotocki.vanillafactionsexpanded.core/workshop-revision-evidence.json"
+  },
+  "collection": {
+    "id": "3830036321",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321",
+    "title": "RimWorld — Russian Translations Collection",
+    "anonymous_page_verified": true,
+    "member_ids": [
+      "3830000511",
+      "3830035919",
+      "3828883103",
+      "3830014953",
+      "3830009448",
+      "3828790822",
+      "3830022947",
+      "3830032379",
+      "3830010549",
+      "3828790757",
+      "3830050048",
+      "3834788420",
+      "3834796180",
+      "3834810607",
+      "3835889134",
+      "3849592957",
+      "3849690645",
+      "3849999052"
+    ],
+    "member_count": 18
+  }
+}

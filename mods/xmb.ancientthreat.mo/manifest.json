@@ -49,9 +49,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3313313985#comment_562549249178401378",
+    "entries_offered": 2,
+    "recipient": "BreadMO",
+    "target_kind": "original_author",
+    "scope": "Offered two verified original labels, MutantDef/BreadMo_AAT_Mo.label and ThingDef/Bullet_556SABOT.label, checked against the current 1.7 source and provider 3488301098.",
+    "offered_at": "2026-12-02"
   },
   "work_stage": "reviewed_uninstalled",
   "inventory": {

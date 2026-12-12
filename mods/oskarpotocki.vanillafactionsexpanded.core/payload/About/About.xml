@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Vanilla Expanded Framework — дополнение русского перевода</name>
+  <author>Antyhc</author>
+  <packageId>antyhc.russian.oskarpotocki.vanillafactionsexpanded.core</packageId>
+  <description>Русский текст новой характеристики ласки у животных, условий действия генов, сообщения турели о нехватке ресурса и описаний повреждений при столкновении с животным. Авторы оригинала — команда Vanilla Expanded. Русский текст подготовлен Antyhc с помощью OpenAI Codex.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>oskarpotocki.vanillafactionsexpanded.core</li>
+  </loadAfter>
+</ModMetaData>

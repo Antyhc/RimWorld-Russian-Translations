@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SlowerPawnTickRate.AllPawnMultiplier>  Множитель замедления: {0}x</SlowerPawnTickRate.AllPawnMultiplier>
+  <SlowerPawnTickRate.AnimalMultiplier>  Множитель замедления: {0}x</SlowerPawnTickRate.AnimalMultiplier>
+  <SlowerPawnTickRate.ApplyToAllPawns>Применять ко всем персонажам и животным</SlowerPawnTickRate.ApplyToAllPawns>
+  <SlowerPawnTickRate.ApplyToAnimals>Применять только к животным</SlowerPawnTickRate.ApplyToAnimals>
+  <SlowerPawnTickRate.ApplyToSlaves>Применять только к рабам</SlowerPawnTickRate.ApplyToSlaves>
+  <SlowerPawnTickRate.ApplyToThings>Применять ко всем остальным объектам</SlowerPawnTickRate.ApplyToThings>
+  <SlowerPawnTickRate.ApplyToWorldObjects>Применять ко всем объектам на карте мира</SlowerPawnTickRate.ApplyToWorldObjects>
+  <SlowerPawnTickRate.DebugLog>Включить журнал отладки</SlowerPawnTickRate.DebugLog>
+  <SlowerPawnTickRate.ExperimentalToggle>Экспериментальная функция</SlowerPawnTickRate.ExperimentalToggle>
+  <SlowerPawnTickRate.PawnTickSlowdownLabel>Замедление обновлений персонажей и животных:</SlowerPawnTickRate.PawnTickSlowdownLabel>
+  <SlowerPawnTickRate.ResetButton>Восстановить настройки по умолчанию</SlowerPawnTickRate.ResetButton>
+  <SlowerPawnTickRate.SlaveMultiplier>  Множитель замедления: {0}x</SlowerPawnTickRate.SlaveMultiplier>
+  <SlowerPawnTickRate.ThingMultiplier>  Множитель замедления: {0}</SlowerPawnTickRate.ThingMultiplier>
+  <SlowerPawnTickRate.ThingSectionLabel>[Экспериментально] Замедление обновлений объектов:</SlowerPawnTickRate.ThingSectionLabel>
+  <SlowerPawnTickRate.WorldObjectMultiplier>  Множитель замедления: {0}x</SlowerPawnTickRate.WorldObjectMultiplier>
+  <SlowerPawnTickRate.WorldObjectSectionLabel>[Экспериментально] Замедление обновлений объектов на карте мира:</SlowerPawnTickRate.WorldObjectSectionLabel>
+</LanguageData>

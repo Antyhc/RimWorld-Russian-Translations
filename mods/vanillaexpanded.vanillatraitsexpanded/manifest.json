@@ -66,7 +66,8 @@
     "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
     "collection_id": "3830036321",
     "collection_member_verified": true,
-    "github_publication_date": "2026-10-30"
+    "github_publication_date": "2026-10-30",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "not_sent",

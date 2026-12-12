@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "scope": "Local release candidate before Workshop update",
+  "checked_at": "2026-12-03T07:36:20+00:00",
+  "package_id": "oskarpotocki.vanillafactionsexpanded.core",
+  "game_version": "1.7.5026 rev1164",
+  "profile": "Core, Biotech, Harmony, Vanilla Expanded Framework, base Russian translation and an isolated test probe",
+  "selected_english_values_rechecked": 13,
+  "scalar_values_observed": 6,
+  "vef_source_rules": 7,
+  "localized_rules_observed": 16,
+  "full_game_entries_verified": 336,
+  "capture_localization_diagnostics_all_mods": 25,
+  "diagnostics_identifying_these_targets": 0,
+  "payload_sha256": "d23b334aa4f213d7f8bb55d39bea14c3d938e9fafceb6651bc7d5f11dde48c7c",
+  "grammar_xml_sha256": "09fbe3746a5a87b71442b6d39a440ff85469b63e0dec15282af59e89647eec90",
+  "game_capture_sha256": "22345344301d590ab5fa2e39a2291c2a1697e7777c11044ac8015ea4102cb6fb",
+  "grammar_evidence_sha256": "b18c16306a632ceec094ae46d31ab0f950c57505aaeff996419b64ab43cb9038",
+  "source_snapshot_sha256": "e18917416ce4e81b9bd905ff673e4736539e6781869f20d35dc2306d23a8e969",
+  "independent_human_review": false
+}

@@ -35,9 +35,21 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
-    "contact_url": null
+    "status": "open",
+    "pr_url": "https://github.com/Zhuma5/XenotypeSummary/pull/1",
+    "contact_url": null,
+    "submitted_at": "2026-12-02T16:03:49Z",
+    "head_sha": "1c02d317fd9fc350ed49d7d67fe8d29e0156204e",
+    "base_sha": "4a4e5cc83ae4841ac2ab19c3cdae2931ea9ba3de",
+    "base_branch": "master",
+    "checked_at": "2026-12-02",
+    "entries_submitted": 50,
+    "native_xml_submitted": true,
+    "fresh_game_test_claimed": false,
+    "original_native_accepted": false,
+    "scope": "Fifty Russian values in the upstream xenotype summary dictionary.",
+    "response_evidence": "https://github.com/Zhuma5/XenotypeSummary/pull/1/files",
+    "target_kind": "original_mod"
   },
   "original": {
     "author": "Waggish Pluto",
@@ -52,7 +64,9 @@
       "https://github.com/pardeike/HarmonyRimWorld"
     ],
     "repository_verification": "not_remote_checked",
-    "activity": "not_remote_checked"
+    "activity": "not_remote_checked",
+    "maintained_repository_url": "https://github.com/Zhuma5/XenotypeSummary",
+    "maintained_branch": "master"
   },
   "inventory": {
     "saved_records": 50,

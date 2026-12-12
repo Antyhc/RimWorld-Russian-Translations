@@ -54,11 +54,11 @@
     "original_native_accepted": true,
     "entries_submitted": 71,
     "fresh_game_test_claimed": false,
-    "response_evidence": "community/outreach-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json",
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
     "accepted_entries": 71,
     "acceptance_method": "manual_source_inclusion_verified",
     "manual_acceptance": {
@@ -67,7 +67,11 @@
       "evidence": "community/native-acceptance-2026-11-07.json",
       "author_reply_url": "https://github.com/m00nl1ght-dev/MapPreview/pull/23#issuecomment-6706681340",
       "github_pr_merged": false
-    }
+    },
+    "closed_at": "2026-11-07T12:02:15Z",
+    "merged": false,
+    "merged_at": null,
+    "merge_commit": null
   },
   "original": {
     "author": "m00nl1ght",

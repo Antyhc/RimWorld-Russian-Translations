@@ -8,13 +8,14 @@
   ],
   "rights": {
     "translation": {
-      "status": "permission_requested",
-      "license": null,
-      "evidence": null,
-      "attribution": null,
+      "status": "confirmed",
+      "license": "MIT",
+      "evidence": "https://github.com/fernyrepos/Better-Architect-Menu/blob/92b502a1313d23280224372e925e4226a0920b32/.github/LICENSE",
+      "attribution": "Copyright (c) 2025 fernyrepos",
       "request_url": "https://github.com/fernyrepos/Character-Development/issues/17",
       "requested_at": "2026-11-06",
-      "permission_received": false
+      "permission_received": false,
+      "scope": "Independently authored Russian translation of upstream text. Third-party translations, bundled third-party material and artwork are outside this review."
     },
     "icon": {
       "status": "unknown",
@@ -38,12 +39,21 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "translation_offered_permission_requested",
-    "pr_url": null,
+    "status": "open",
+    "pr_url": "https://github.com/fernyrepos/Better-Architect-Menu/pull/224",
     "contact_url": "https://github.com/fernyrepos/Character-Development/issues/17",
     "contact_status": "awaiting_response",
     "offered_at": "2026-11-06",
-    "response_evidence": "community/outreach-2026-11-06.json"
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "target_kind": "original_mod",
+    "head_sha": "d345d63f76c12f044fc269fb9d2bbef222faef6a",
+    "submitted_at": "2026-12-02T12:48:38Z",
+    "native_xml_submitted": true,
+    "original_native_accepted": false,
+    "entries_submitted": 4,
+    "fresh_game_test_claimed": false,
+    "checked_at": "2026-12-02",
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json"
   },
   "original": {
     "author": "ferny",
@@ -53,11 +63,11 @@
       "1.6",
       "1.7"
     ],
-    "repository_url": null,
+    "repository_url": "https://github.com/fernyrepos/Better-Architect-Menu",
     "repository_candidates": [
       "https://github.com/pardeike/HarmonyRimWorld"
     ],
-    "repository_verification": "not_remote_checked",
+    "repository_verification": "confirmed_package_id_and_published_file_id_at_upstream_head",
     "activity": "not_remote_checked"
   },
   "inventory": {

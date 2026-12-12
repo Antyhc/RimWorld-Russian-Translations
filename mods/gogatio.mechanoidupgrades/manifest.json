@@ -90,7 +90,8 @@
     "installation_game_tested": true,
     "installation_game_evidence": "workshop-game-test-evidence.json",
     "installation_game_evidence_sha256": "19d22c6cfb2c049bbbde9cf9894811b99790a35fb45327d375832d114287dafa",
-    "installation_game_checked_at": "2026-10-28T14:21:16.469092+00:00"
+    "installation_game_checked_at": "2026-10-28T14:21:16.469092+00:00",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "not_sent",

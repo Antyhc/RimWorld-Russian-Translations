@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-08T07:05:45.247316+00:00",
+  "scope": "Current installed Steam3559292908: all54Keyed values. GitHub base52 is a separate variant; no sourcehash/signature altered to make validation pass.",
+  "strings": {
+    "Keyed|BulkLoadForTransporters.CannotLoad.AlreadyLoading": "f11d6e047036212239cfa77f2452a3173791dff46d9e5ebee8eb70a8b8c8333c",
+    "Keyed|BulkLoadForTransporters.CannotLoad.CarriedByOtherHaulers": "cf45c74673ea94777293dc3e228e9c65bc25003ee3c2106de2a6055a2282d989",
+    "Keyed|BulkLoadForTransporters.CannotLoad.ClaimedByOtherHaulers": "21bea840f3cd232b79c64d1e461342f350024fe33851c825bf0c9211d93dcf19",
+    "Keyed|BulkLoadForTransporters.CannotLoad.HaulingDisabled": "b42780a8ae86a133e8f0d4e7c0d590f492af565729634bc2d5b230c61fe36c9f",
+    "Keyed|BulkLoadForTransporters.CannotLoad.NoCargoFound": "6b1adcb81a32936fb7168c90bb66ef3275e573d438e413a437db6b7b59f665f9",
+    "Keyed|BulkLoadForTransporters.NoHaulPlanFound": "34712a8621067add5de8f46382a3efb38d54c98c9e6a61155e8eae30cd179392",
+    "Keyed|BulkLoadForTransporters.PriorityLoadCommand": "fbfef30e466e44921198d892b8879f941e621a5ffe59d0f6da6ae50aefd84f32",
+    "Keyed|BulkLoadForTransporters.PriorityUnloadCommand": "321a29d3f44cf6ba896a775307852392327b0da20959a09cf214766200d92c85",
+    "Keyed|BulkLoadForTransporters.ReportString.Loading": "3dbadf04f252922ee9e574db70d703e20f3a57dee385bb27cc6565b9186f77b1",
+    "Keyed|BulkLoadForTransporters.ReportString.LoadingPortal": "c30e726b272423f6f6a627ba7dccf1b420e9f0a0992861fa3b88d1fb5d6543d8",
+    "Keyed|BulkLoadForTransporters.ReportString.LoadingPortal_Generic": "28aee278c05890bd219ecf55417b2b8e86d1e139a00bcbd9acdaf4941ece58d6",
+    "Keyed|BulkLoadForTransporters.ReportString.Loading_Generic": "28aee278c05890bd219ecf55417b2b8e86d1e139a00bcbd9acdaf4941ece58d6",
+    "Keyed|BulkLoadForTransporters.ReportString.Unloading": "b6aaf8cdde74086e364cbdbe5ef1202421e6b4b9940bf3e74cf2c18e6f5079f8",
+    "Keyed|BulkLoadForTransporters.ReportString.Unloading_Generic": "0ec0e2e8cc0cd07b59c6a9833655c085871c77b43cc707f812f81580ec45e166",
+    "Keyed|BulkLoadForTransporters.Settings.AiUpdateFrequency": "43eab0d99ee95d3e8b0a274632c97d66a099a759adb2bffb3601b0eb4f9bf21a",
+    "Keyed|BulkLoadForTransporters.Settings.AiUpdateFrequency.Tooltip": "1122958495a85bc8fc95b6e8a77facfe098ad4d8d345bd2f4d3f63133d30bf95",
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenCarrierGear": "0a16aa6031e1ab826a8f42ffec103faead702bd97ba391cd2687474d194c9b51",
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenCarrierGear.Tooltip": "2a46dd671fc56207c62f6bd466f3c032ee1bd20fe1c88fc5493db8440acc1e14",
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenTransporterContents": "f394aceb824cd5d846dcbef494856003f01a56226f1f537c2d5d1f4aadeae5b4",
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenTransporterContents.Tooltip": "91363bb8aed2f8b3c8b070ee68c010b62e78d296f34ea6cdebd76ca68477ff65",
+    "Keyed|BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass": "b295e918005bcaf1096b2e0b7a9a41bb3eba3e4012401cebf04c9bcc7ac5a17d",
+    "Keyed|BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass.Tooltip": "99dab8a202c496b1fbc89382323e07804d895397fcc43f40c3c8f614a8bebaf8",
+    "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave": "171892aba0c295cab68dc2ffd7426fd70cad1899fa458b37c8b8589f6e3cb34d",
+    "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip": "8a83566ee812b40b78349a4fd752873f2fb4226a49390a042100f95647ff2a59",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogManager": "59668eb5036f109d1a213423f64876b1c3f9ee27f9f53d7b4a6fd8b77fd8c209",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogManager.Tooltip": "9eb925a4618adbfb9cb4d6a469d270d22ff09de49a3ff635d7d271dfbeb1f3ca",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogPlanner": "35ab795c95025b8a57aa5a5b7358105f04707d0b9d7b0f03aa648ac19e2fb5ba",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogPlanner.Tooltip": "7860340bf77a94010719c81982c5c02663bf0cab0001a867887dbabc78c3a1fe",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogToils": "0e1753332b0410d087b555b002bb57be6a052a69215a220938829e16482c054a",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogToils.Tooltip": "d3a690d8de507fc567c74fa28b2938226e610d4c9909e178c42d21170d1e2522",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogWorkGiver": "f5fbb8fce8bda080097185f3bacb70fda75a8c122783e056aee9263361479860",
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogWorkGiver.Tooltip": "f018006d767cdfe653066935dcd1ae44ec3e124c97d8b13ead0fa8d6a319fba4",
+    "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner": "f4a45022d860d9d7b9ec1962574a02b3d4f795daccd01636627a2b73a9ffb5d3",
+    "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip": "ec63cab6291459c50cc0eb04ac1cd5e2cfda79328f6d99e6f2a07597a4ffacb9",
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoad": "fcd6264aab78bace76dbf35c79e365c3ff570fab286e40ee606f6b147cc0f237",
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoad.Tooltip": "0abb3b942686b285879d5efbeba2fc0f415ef0bcdcb195e0b55d42dcee730ab1",
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoadPortal": "4ab6c7dc3eb24d8ce396d480f12da31b6593cd88f3d29dee7eacf64c8750cbe2",
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoadPortal.Tooltip": "d73890e36460b7ac55312c0f7136680c3528c6c102d107df253a4c14fc745ac4",
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkUnload": "a758231fcf777f9822c2947188e3bc8489fbf3f0d49197750e1bd8491dc1d14b",
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkUnload.Tooltip": "02f022dcad376d02e3b737d962e42eaf6379c262db5e13d0edc4ebe8fff8f526",
+    "Keyed|BulkLoadForTransporters.Settings.Header.Debug": "9ba4bf12126a353e5d01eb479f8a9d8a98a783ca817181e751ac3883352fb23c",
+    "Keyed|BulkLoadForTransporters.Settings.Header.Debug.Tooltip": "656095c3195bf716d2e284f1852170f9933873e50ac3509337cd5f2288b954be",
+    "Keyed|BulkLoadForTransporters.Settings.Header.General": "de322f87b5f5957b54dc467054983c18cbd04a213066155347d00d04b34215e2",
+    "Keyed|BulkLoadForTransporters.Settings.OpportunityScanRadius": "26ea4046d248cba9811519299f2c47b056f735cfabf38b2c18afa6ac37230345",
+    "Keyed|BulkLoadForTransporters.Settings.OpportunityScanRadius.Tooltip": "689e353dde0ecfa2c0fd8a7e91dee28008ad9d3b5ee724b48b38dce49f571c81",
+    "Keyed|BulkLoadForTransporters.Settings.OpportunityScanRadius.Unlimited": "11dde17d6c3e2098e13810f19beedb83a10fb7035853db1a054ddecf0679b99f",
+    "Keyed|BulkLoadForTransporters.Settings.PathfindingCandidates": "65e0a062823d33858cc23354e57bae7387b7cc619512f6831852358d098d46c6",
+    "Keyed|BulkLoadForTransporters.Settings.PathfindingCandidates.Tooltip": "1cabd2ff5e2a1557fe7146b1acb923c71785adb76f34c5a180b0c56c5b43305f",
+    "Keyed|BulkLoadForTransporters.Settings.ReserveCarrierOnUnload": "37cc174f6f011277ab1acca151f461e7cc30a54f85c31279d4cd0ffbce439efc",
+    "Keyed|BulkLoadForTransporters.Settings.ReserveCarrierOnUnload.Tooltip": "cc9bab362ebdd3b1ea6635a38a458da3337863454ad122e3d983f7d620744a72",
+    "Keyed|BulkLoadForTransporters.Settings.ResetButton": "0953e0d5167d771d81c95db0e1393dac062bb8965b7515d26e720613d9a95b34",
+    "Keyed|BulkLoadForTransporters.Settings.ResetConfirmDialog": "3704670f7d40d1b38943410a203a50db131614bddb0222c49132ca26c9ee8b0c",
+    "Keyed|BulkLoadForTransporters.Settings.VisualUnloadDelay": "a9c7a9fe8a5fa4ac7b85920785d994cc591372c4e5fbffa2d74705616cb27c2d",
+    "Keyed|BulkLoadForTransporters.Settings.VisualUnloadDelay.Tooltip": "27e9b051c643e9fa00c73e080acaf2a1c1559da3590f3dd980e523a1938efa03"
+  },
+  "signatures": {
+    "Keyed|BulkLoadForTransporters.CannotLoad.AlreadyLoading": {
+      "source_hash": "f11d6e047036212239cfa77f2452a3173791dff46d9e5ebee8eb70a8b8c8333c",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.CannotLoad.CarriedByOtherHaulers": {
+      "source_hash": "cf45c74673ea94777293dc3e228e9c65bc25003ee3c2106de2a6055a2282d989",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.CannotLoad.ClaimedByOtherHaulers": {
+      "source_hash": "21bea840f3cd232b79c64d1e461342f350024fe33851c825bf0c9211d93dcf19",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.CannotLoad.HaulingDisabled": {
+      "source_hash": "b42780a8ae86a133e8f0d4e7c0d590f492af565729634bc2d5b230c61fe36c9f",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.CannotLoad.NoCargoFound": {
+      "source_hash": "6b1adcb81a32936fb7168c90bb66ef3275e573d438e413a437db6b7b59f665f9",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.NoHaulPlanFound": {
+      "source_hash": "34712a8621067add5de8f46382a3efb38d54c98c9e6a61155e8eae30cd179392",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.PriorityLoadCommand": {
+      "source_hash": "fbfef30e466e44921198d892b8879f941e621a5ffe59d0f6da6ae50aefd84f32",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.PriorityUnloadCommand": {
+      "source_hash": "321a29d3f44cf6ba896a775307852392327b0da20959a09cf214766200d92c85",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.ReportString.Loading": {
+      "source_hash": "3dbadf04f252922ee9e574db70d703e20f3a57dee385bb27cc6565b9186f77b1",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.ReportString.LoadingPortal": {
+      "source_hash": "c30e726b272423f6f6a627ba7dccf1b420e9f0a0992861fa3b88d1fb5d6543d8",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.ReportString.LoadingPortal_Generic": {
+      "source_hash": "28aee278c05890bd219ecf55417b2b8e86d1e139a00bcbd9acdaf4941ece58d6",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.ReportString.Loading_Generic": {
+      "source_hash": "28aee278c05890bd219ecf55417b2b8e86d1e139a00bcbd9acdaf4941ece58d6",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.ReportString.Unloading": {
+      "source_hash": "b6aaf8cdde74086e364cbdbe5ef1202421e6b4b9940bf3e74cf2c18e6f5079f8",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.ReportString.Unloading_Generic": {
+      "source_hash": "0ec0e2e8cc0cd07b59c6a9833655c085871c77b43cc707f812f81580ec45e166",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.AiUpdateFrequency": {
+      "source_hash": "43eab0d99ee95d3e8b0a274632c97d66a099a759adb2bffb3601b0eb4f9bf21a",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.AiUpdateFrequency.Tooltip": {
+      "source_hash": "1122958495a85bc8fc95b6e8a77facfe098ad4d8d345bd2f4d3f63133d30bf95",
+      "tokens": [
+        "\\n"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenCarrierGear": {
+      "source_hash": "0a16aa6031e1ab826a8f42ffec103faead702bd97ba391cd2687474d194c9b51",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenCarrierGear.Tooltip": {
+      "source_hash": "2a46dd671fc56207c62f6bd466f3c032ee1bd20fe1c88fc5493db8440acc1e14",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenTransporterContents": {
+      "source_hash": "f394aceb824cd5d846dcbef494856003f01a56226f1f537c2d5d1f4aadeae5b4",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.AutoOpenTransporterContents.Tooltip": {
+      "source_hash": "91363bb8aed2f8b3c8b070ee68c010b62e78d296f34ea6cdebd76ca68477ff65",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass": {
+      "source_hash": "b295e918005bcaf1096b2e0b7a9a41bb3eba3e4012401cebf04c9bcc7ac5a17d",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass.Tooltip": {
+      "source_hash": "99dab8a202c496b1fbc89382323e07804d895397fcc43f40c3c8f614a8bebaf8",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave": {
+      "source_hash": "171892aba0c295cab68dc2ffd7426fd70cad1899fa458b37c8b8589f6e3cb34d",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip": {
+      "source_hash": "8a83566ee812b40b78349a4fd752873f2fb4226a49390a042100f95647ff2a59",
+      "tokens": [
+        "[Recommended]",
+        "\\n",
+        "\\n",
+        "\\n",
+        "\\n"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogManager": {
+      "source_hash": "59668eb5036f109d1a213423f64876b1c3f9ee27f9f53d7b4a6fd8b77fd8c209",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogManager.Tooltip": {
+      "source_hash": "9eb925a4618adbfb9cb4d6a469d270d22ff09de49a3ff635d7d271dfbeb1f3ca",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogPlanner": {
+      "source_hash": "35ab795c95025b8a57aa5a5b7358105f04707d0b9d7b0f03aa648ac19e2fb5ba",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogPlanner.Tooltip": {
+      "source_hash": "7860340bf77a94010719c81982c5c02663bf0cab0001a867887dbabc78c3a1fe",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogToils": {
+      "source_hash": "0e1753332b0410d087b555b002bb57be6a052a69215a220938829e16482c054a",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogToils.Tooltip": {
+      "source_hash": "d3a690d8de507fc567c74fa28b2938226e610d4c9909e178c42d21170d1e2522",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogWorkGiver": {
+      "source_hash": "f5fbb8fce8bda080097185f3bacb70fda75a8c122783e056aee9263361479860",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Debug.LogWorkGiver.Tooltip": {
+      "source_hash": "f018006d767cdfe653066935dcd1ae44ec3e124c97d8b13ead0fa8d6a319fba4",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner": {
+      "source_hash": "f4a45022d860d9d7b9ec1962574a02b3d4f795daccd01636627a2b73a9ffb5d3",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip": {
+      "source_hash": "ec63cab6291459c50cc0eb04ac1cd5e2cfda79328f6d99e6f2a07597a4ffacb9",
+      "tokens": [
+        "[Recommended]"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoad": {
+      "source_hash": "fcd6264aab78bace76dbf35c79e365c3ff570fab286e40ee606f6b147cc0f237",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoad.Tooltip": {
+      "source_hash": "0abb3b942686b285879d5efbeba2fc0f415ef0bcdcb195e0b55d42dcee730ab1",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoadPortal": {
+      "source_hash": "4ab6c7dc3eb24d8ce396d480f12da31b6593cd88f3d29dee7eacf64c8750cbe2",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkLoadPortal.Tooltip": {
+      "source_hash": "d73890e36460b7ac55312c0f7136680c3528c6c102d107df253a4c14fc745ac4",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkUnload": {
+      "source_hash": "a758231fcf777f9822c2947188e3bc8489fbf3f0d49197750e1bd8491dc1d14b",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.BulkUnload.Tooltip": {
+      "source_hash": "02f022dcad376d02e3b737d962e42eaf6379c262db5e13d0edc4ebe8fff8f526",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.Debug": {
+      "source_hash": "9ba4bf12126a353e5d01eb479f8a9d8a98a783ca817181e751ac3883352fb23c",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.Debug.Tooltip": {
+      "source_hash": "656095c3195bf716d2e284f1852170f9933873e50ac3509337cd5f2288b954be",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.Header.General": {
+      "source_hash": "de322f87b5f5957b54dc467054983c18cbd04a213066155347d00d04b34215e2",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.OpportunityScanRadius": {
+      "source_hash": "26ea4046d248cba9811519299f2c47b056f735cfabf38b2c18afa6ac37230345",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.OpportunityScanRadius.Tooltip": {
+      "source_hash": "689e353dde0ecfa2c0fd8a7e91dee28008ad9d3b5ee724b48b38dce49f571c81",
+      "tokens": [
+        "\\n"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.OpportunityScanRadius.Unlimited": {
+      "source_hash": "11dde17d6c3e2098e13810f19beedb83a10fb7035853db1a054ddecf0679b99f",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.PathfindingCandidates": {
+      "source_hash": "65e0a062823d33858cc23354e57bae7387b7cc619512f6831852358d098d46c6",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.PathfindingCandidates.Tooltip": {
+      "source_hash": "1cabd2ff5e2a1557fe7146b1acb923c71785adb76f34c5a180b0c56c5b43305f",
+      "tokens": [
+        "\\n",
+        "\\n",
+        "\\n",
+        "\\n",
+        "\\n",
+        "\\n"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.ReserveCarrierOnUnload": {
+      "source_hash": "37cc174f6f011277ab1acca151f461e7cc30a54f85c31279d4cd0ffbce439efc",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.ReserveCarrierOnUnload.Tooltip": {
+      "source_hash": "cc9bab362ebdd3b1ea6635a38a458da3337863454ad122e3d983f7d620744a72",
+      "tokens": [
+        "\\n",
+        "\\n",
+        "\\n",
+        "\\n"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.ResetButton": {
+      "source_hash": "0953e0d5167d771d81c95db0e1393dac062bb8965b7515d26e720613d9a95b34",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.ResetConfirmDialog": {
+      "source_hash": "3704670f7d40d1b38943410a203a50db131614bddb0222c49132ca26c9ee8b0c",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.VisualUnloadDelay": {
+      "source_hash": "a9c7a9fe8a5fa4ac7b85920785d994cc591372c4e5fbffa2d74705616cb27c2d",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|BulkLoadForTransporters.Settings.VisualUnloadDelay.Tooltip": {
+      "source_hash": "27e9b051c643e9fa00c73e080acaf2a1c1559da3590f3dd980e523a1938efa03",
+      "tokens": [
+        "\\n"
+      ],
+      "tags": [],
+      "source_empty": false
+    }
+  }
+}

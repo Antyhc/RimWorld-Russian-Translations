@@ -36,7 +36,7 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "open",
+    "status": "closed_unmerged",
     "pr_url": "https://github.com/bbradson/Adaptive-Storage-Framework/pull/41",
     "contact_url": null,
     "target_kind": "original_mod",
@@ -53,11 +53,12 @@
     "merged": false,
     "merged_at": null,
     "merge_commit": null,
-    "response_evidence": "community/integration-status-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json"
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json",
+    "closed_at": "2026-11-22T13:13:54Z"
   },
   "original": {
     "author": "Soul, Phaneron, Bradson",

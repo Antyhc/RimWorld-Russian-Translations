@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3670324783#comment_570430548526309474",
+    "entries_offered": 2,
+    "recipient": "Treblya",
+    "target_kind": "community_translation",
+    "scope": "Offered two settings for disabling the image, both absent from the downloaded XML.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "Salvador143",

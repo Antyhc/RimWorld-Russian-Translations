@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "harness_version": 2,
+  "status": "actual_conditional_control_and_candidate_verified",
+  "checked_at": "2026-12-02T16:45:07.126420+00:00",
+  "case_id": "vef13-biotech-dec2",
+  "package_id": "oskarpotocki.vanillafactionsexpanded.core",
+  "translation_package_id": "antyhc.russian.oskarpotocki.vanillafactionsexpanded.core",
+  "game_version": "1.7.5026 rev1164",
+  "payload_sha256": "955c67ed7f5542d465ecafcd118a0abe93c8fad4d20f1305290977a2f6fc4aa7",
+  "values_verified": 13,
+  "english_control_values_verified": 13,
+  "master_targets_observed": 13,
+  "active_target_ids": [
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.0",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.1",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.2",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.3",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.4",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.5",
+    "DefInjected|RulePackDef|VEF_DamageEvent_Charge.rulePack.rulesStrings.6",
+    "DefInjected|StatDef|VEF_NuzzleIntervalFactor.description",
+    "DefInjected|StatDef|VEF_NuzzleIntervalFactor.label",
+    "Keyed|PipeSystem_TurretResourceOff",
+    "Keyed|VGE_StatsReport_Below50Health",
+    "Keyed|VGE_StatsReport_Day",
+    "Keyed|VGE_StatsReport_Night"
+  ],
+  "inactive_target_ids": [],
+  "inactive_targets_verified_unchanged_and_not_injected": 0,
+  "baseline_localization_errors": 25,
+  "candidate_localization_errors": 25,
+  "additional_localization_errors": 0,
+  "exact_error_multiset_unchanged": true,
+  "candidate_root_verified": true,
+  "keyed_owner_verified": true,
+  "source_inputs_unchanged": true,
+  "control_capture_sha256": "67b976c2486724b37d610aacd2f258619b298abdf0958869c3865a32256afeee",
+  "candidate_capture_sha256": "44238c90b76daf1533cb8013adaadf954f037bf2f17690613917729de5361c8e",
+  "request_sha256": "a5175c334ab5664cfdc0a85ebcde78bf88446de769c953286cab8733301da985",
+  "probe_dll_sha256": "ce066ac66f3ead82267f2715da872097974ed376130bd8e3be94707403a303be",
+  "active_packages": [
+    "brrainz.harmony",
+    "ludeon.rimworld",
+    "ludeon.rimworld.biotech",
+    "oskarpotocki.vanillafactionsexpanded.core",
+    "ow.ru.core",
+    "local.verify.vefgrammar",
+    "antyhc.russian.oskarpotocki.vanillafactionsexpanded.core",
+    "publicationqa.session4.vef13-biotech-dec2"
+  ],
+  "conditional_context": "RimWorld Core + Biotech, Harmony, Vanilla Expanded Framework, current community Russian language pack 2507140407 and private grammar readback.",
+  "gameplay_tested": false,
+  "scope": "Actual isolated startup and all-master-target readback. Enabled targets match English then Russian with physical/Keyed ownership; disabled targets preserve exact control state and receive no candidate injection. Exact active context, source/payload/probe hashes and full error multiset verified. No save, extended gameplay or full human proofreading claim.",
+  "control_grammar": {
+    "source_sha256": "98d2dabdd01623a303adae62a3b896a4e6156bdc041d598419bdd9a67923d8d1",
+    "successful_resolutions": 128,
+    "distinct_damage_source_phrases": [
+      "A charging animal crushed",
+      "A charging animal pulverized",
+      "A passing animal crushed",
+      "A passing animal squashed"
+    ]
+  },
+  "candidate_grammar": {
+    "source_sha256": "17c4a4e924bd3edf0dcc29a8b50511d352608a4933d2adce8160f653c89fe678",
+    "successful_resolutions": 128,
+    "distinct_damage_source_phrases": [
+      "пробегавшее мимо животное раздавило",
+      "пробегавшее мимо животное расплющило",
+      "разогнавшееся животное раздавило",
+      "разогнавшееся животное размозжило"
+    ]
+  },
+  "historical_revision": "2026-12-02",
+  "superseded_by": "workshop-revision-evidence.json"
+}

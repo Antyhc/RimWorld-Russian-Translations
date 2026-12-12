@@ -48,9 +48,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3545374124#comment_565926948898937656",
+    "entries_offered": 2,
+    "recipient": "Alsariul",
+    "target_kind": "original_author",
+    "scope": "Two native gaps reported with Russian label suggestions for the gravity lens and the gravity beam.",
+    "offered_at": "2026-12-02"
   },
   "work_stage": "reviewed_pending_runtime",
   "inventory": {

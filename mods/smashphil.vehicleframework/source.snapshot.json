@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T13:19:55.098804+00:00",
+  "scope": "Fourteen new 1.7 English keys in Vehicle Framework 1.7.2537 rev31438, Steam 3014915404.",
+  "strings": {
+    "Keyed|VF_BurstDisabledFromCrash": "06dd28688f4aa9e17902d1ee1e82cc735a70177c0f2537c4b56a25011774977b",
+    "Keyed|VF_CantLoadInVehicle": "d8eb065b02f2556975e149807102748e956af277f0a5b4f11953eed65ec474cc",
+    "Keyed|VF_CaravanCantReachExit": "e55ece773efbd60eaf599e60fd42fb7f96d3ceaebc3197e3cd5e1446dc34abbd",
+    "Keyed|VF_CarryToVehicle": "39c71d90dab5737f50f0ca88716eece12324c5fb4501fe930382467c1b320b1d",
+    "Keyed|VF_FishingInVehicle": "4d1719df08f0bf7d5bd4c0fd77969165b2c3cbf8fc75314ffe5622531879b453",
+    "Keyed|VF_MultiplierFromOffRoad": "5bd16d899af7be9acec7a693e319f74a51774694f1fee0c289056600ddfca705",
+    "Keyed|VF_MultiplierFromRoad": "170b617406275c57b9e38b1d36f2920c7c66edacd1da95b9133fcd4f81eadb51",
+    "Keyed|VF_NoRoleAvailable": "5e1000cea6df976609ac1c4f9a33e52f4821315c4071203f5add2e1c315ed6a8",
+    "Keyed|VF_NotEnoughCrewFor": "ada4ea0da879966c99863ca8b57b3a47f548809bc16f1651f5635bfaf7129632",
+    "Keyed|VF_RescueToVehicle": "a866deeb80b7561e0b531ccd06576add0f059ea9c5b21da8b2a0da27020291c4",
+    "Keyed|VF_UseBurstLib": "5231b9812d813469ade39f9ea637f7087adfcabc504275ffb9e9fd73c9b17421",
+    "Keyed|VF_UseBurstLibTooltip": "0656e83643ec7fd3348421428b710051e4f2cd90d9b062e7b34b8575b4c5b970",
+    "Keyed|VF_UseHandBrakes": "a9222fd087d6acf095935115d2b0b1109eb891547dbba9177b2caa063f49ca57",
+    "Keyed|VF_UseHandBrakesTooltip": "638f7e0db471a9e97071d187ee2660918826da35edb1d911a15d15583bb62ee2"
+  },
+  "signatures": {
+    "Keyed|VF_BurstDisabledFromCrash": {
+      "source_hash": "06dd28688f4aa9e17902d1ee1e82cc735a70177c0f2537c4b56a25011774977b",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_CantLoadInVehicle": {
+      "source_hash": "d8eb065b02f2556975e149807102748e956af277f0a5b4f11953eed65ec474cc",
+      "tokens": [
+        "{0_labelShort}",
+        "{1_labelShort}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_CaravanCantReachExit": {
+      "source_hash": "e55ece773efbd60eaf599e60fd42fb7f96d3ceaebc3197e3cd5e1446dc34abbd",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_CarryToVehicle": {
+      "source_hash": "39c71d90dab5737f50f0ca88716eece12324c5fb4501fe930382467c1b320b1d",
+      "tokens": [
+        "{0_labelShort}",
+        "{1_labelShort}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_FishingInVehicle": {
+      "source_hash": "4d1719df08f0bf7d5bd4c0fd77969165b2c3cbf8fc75314ffe5622531879b453",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_MultiplierFromOffRoad": {
+      "source_hash": "5bd16d899af7be9acec7a693e319f74a51774694f1fee0c289056600ddfca705",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_MultiplierFromRoad": {
+      "source_hash": "170b617406275c57b9e38b1d36f2920c7c66edacd1da95b9133fcd4f81eadb51",
+      "tokens": [
+        "{0}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_NoRoleAvailable": {
+      "source_hash": "5e1000cea6df976609ac1c4f9a33e52f4821315c4071203f5add2e1c315ed6a8",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_NotEnoughCrewFor": {
+      "source_hash": "ada4ea0da879966c99863ca8b57b3a47f548809bc16f1651f5635bfaf7129632",
+      "tokens": [
+        "{0_labelShort}",
+        "{1}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_RescueToVehicle": {
+      "source_hash": "a866deeb80b7561e0b531ccd06576add0f059ea9c5b21da8b2a0da27020291c4",
+      "tokens": [
+        "{0_labelShort}",
+        "{1_labelShort}"
+      ],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_UseBurstLib": {
+      "source_hash": "5231b9812d813469ade39f9ea637f7087adfcabc504275ffb9e9fd73c9b17421",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_UseBurstLibTooltip": {
+      "source_hash": "0656e83643ec7fd3348421428b710051e4f2cd90d9b062e7b34b8575b4c5b970",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_UseHandBrakes": {
+      "source_hash": "a9222fd087d6acf095935115d2b0b1109eb891547dbba9177b2caa063f49ca57",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    },
+    "Keyed|VF_UseHandBrakesTooltip": {
+      "source_hash": "638f7e0db471a9e97071d187ee2660918826da35edb1d911a15d15583bb62ee2",
+      "tokens": [],
+      "tags": [],
+      "source_empty": false
+    }
+  }
+}

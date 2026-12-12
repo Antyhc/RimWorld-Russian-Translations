@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-02T13:19:55.098804+00:00",
+  "english_keys": 14,
+  "russian_keys": 14,
+  "own_translation": true,
+  "ai_assisted": true,
+  "independent_human_review": false,
+  "coverage": "Fourteen current interface and settings texts selected after comparing three existing Russian packages.",
+  "providers_static_check": [
+    "3224248431",
+    "3708514147",
+    "3233872148"
+  ],
+  "source_snapshot_sha256": "9218c23d56d1321a5d0cd0d2b594d71231c2b895935e009e67582697eca32b6f",
+  "game_evidence": "game-test-evidence.json",
+  "payload_sha256": "b880ec84ee10eacf41ad38172730c51b6eec7cecb1bd8951848977d3e226432e"
+}

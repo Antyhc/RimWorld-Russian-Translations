@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3506972031#comment_570430548526309491",
+    "entries_offered": 3,
+    "recipient": "Micharduio",
+    "target_kind": "community_translation",
+    "scope": "Offered three giant plant labels missing from both examined Russian providers.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "LingLuo;金兔子拉面;冰皮汤圆",

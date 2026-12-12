@@ -69,7 +69,8 @@
     "installation_tested": true,
     "installation_scope": "Official Steam subscription/download and exact recursive payload byte comparison; actual Workshop-root game loading is separate.",
     "github_first_public_commit": "a386b9120f422473c895d475aa35e17f4ea78893",
-    "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json"
+    "anonymous_page_evidence": "community/workshop-public-pages-2026-10-30.json",
+    "current_page_evidence": "community/workshop-readback-2026-12-02.json"
   },
   "integration": {
     "status": "open",
@@ -82,11 +83,11 @@
     "original_native_accepted": false,
     "entries_submitted": 2,
     "fresh_game_test_claimed": false,
-    "response_evidence": "community/outreach-2026-11-06.json",
-    "checked_at": "2026-11-07 16:53:25 UTC",
+    "response_evidence": "community/integration-readback-2026-12-02.json",
+    "checked_at": "2026-12-02",
     "mergeable": true,
     "human_change_request_pending": false,
-    "latest_status_evidence": "community/author-status-2026-11-07.json"
+    "latest_status_evidence": "community/integration-readback-2026-12-02.json"
   },
   "original": {
     "author": "Fuu Chan",

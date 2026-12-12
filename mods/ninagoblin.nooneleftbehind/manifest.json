@@ -35,9 +35,14 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
+    "status": "translation_offered",
     "pr_url": null,
-    "contact_url": null
+    "contact_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3536586707#comment_567052848806817038",
+    "entries_offered": 7,
+    "recipient": "Mia Goblin",
+    "target_kind": "current_continuation_author",
+    "scope": "Seven settings offered to the current continuation maintainer after checking the matching keys and original source text.",
+    "offered_at": "2026-12-02"
   },
   "original": {
     "author": "Nina.Goblin",

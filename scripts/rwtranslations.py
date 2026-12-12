@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 10 * 1024 * 1024
 TOKEN = re.compile(r"(?<!\{)\{[^{}\r\n]+\}(?!\})|\$\([^\r\n)]+\)|\[[A-Za-z_][A-Za-z0-9_.: /=-]*\]|%(?:\d+\$)?[sdif]|\\[nrt]")
 TAG = re.compile(r"</?[A-Za-z][^<>]*>")
+RULE_LIST = re.compile(r"DefInjected\|RulePackDef\|[A-Za-z_][A-Za-z0-9_]*\.rulePack\.rulesStrings")
+RULE_REFERENCE = re.compile(r"\[[A-Za-z_][A-Za-z0-9_]*\]")
 PACKAGE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]*$")
 TRANSLATION_PACKAGE_ID = re.compile(r"^[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)+$")
 NOTICE_FILES = {"About/License.txt", "About/Credits.txt", "LICENSE", "LICENSE.txt", "CREDITS.txt", "NOTICE"}
@@ -94,6 +96,21 @@ def balanced_tags(value):
     return not stack
 
 
+def rule_list_text(rules):
+    """Canonical representation used for ordering, text comparison and source hashes."""
+    return json.dumps(rules, ensure_ascii=False, separators=(",", ":"))
+
+
+def rule_list_overlaps(rows):
+    """An indexed injection and a whole-list injection would write the same field."""
+    errors = []
+    for key in rows:
+        base, _, suffix = key.rpartition(".")
+        if suffix.isdecimal() and base in rows and RULE_LIST.fullmatch(base):
+            errors.append(f"overlapping_rule_list:{base}")
+    return errors
+
+
 def extract_language(root):
     """Read language files only. This does not extract arbitrary C# literals/Defs."""
     root = Path(root)
@@ -118,11 +135,19 @@ def extract_language(root):
                 prefix = "Keyed|" if parts[0] == "Keyed" else f"DefInjected|{parts[1]}|"
                 for node in doc:
                     key = prefix + node.tag
-                    if list(node):
+                    value = node.text or ""
+                    if RULE_LIST.fullmatch(key):
+                        if (not len(node) or node.attrib or value.strip()
+                                or any(item.tag != "li" or item.attrib or len(item)
+                                       or not (item.text or "").strip() or (item.tail or "").strip() for item in node)):
+                            errors.append(f"invalid_rule_list:{key}")
+                        else:
+                            value = rule_list_text([item.text for item in node])
+                    elif list(node):
                         errors.append(f"nested_language_node:{rel}:{node.tag}")
                     if key in rows:
                         errors.append(f"duplicate_key:{key}")
-                    rows[key] = node.text or ""
+                    rows[key] = value
             except (ET.ParseError, ValueError) as ex:
                 errors.append(f"invalid_xml:{rel}:{ex}")
         elif parts[0] == "Strings" and path.suffix.lower() == ".txt":
@@ -131,7 +156,7 @@ def extract_language(root):
                 rows[f"Strings|{Path(*rel.parts[1:]).as_posix()}|{i}"] = value
         else:
             errors.append(f"unsupported_language_file:{rel}")
-    return rows, errors
+    return rows, errors + rule_list_overlaps(rows)
 
 
 def hashes(rows):
@@ -326,7 +351,205 @@ def extract_payload_language(folder, manifest, conditional_roots=None):
                 errors.append("duplicate_key_across_language_roots:" + key)
             else:
                 rows[key] = value
-    return rows, sorted(set(errors))
+    return rows, sorted(set(errors + rule_list_overlaps(rows)))
+
+
+def reviewed_literal_ui_prefixes(folder, manifest, snapshot, rows):
+    """Bind a reviewed literal prefix to one exact source and translation key.
+
+    Bracketed UI labels can resemble grammar tokens. An exception never changes
+    their stored source signature: a hashed review supplies the original text,
+    and only its single leading literal may be excluded from token comparison.
+    """
+    declared = manifest.get("literal_ui_prefix_exceptions")
+    if declared is None:
+        return {}, []
+    if (not isinstance(declared, dict)
+            or set(declared) != {"evidence", "evidence_sha256", "entries"}
+            or not isinstance(declared.get("entries"), list) or not declared["entries"]):
+        return {}, ["literal_ui_prefix_exceptions_invalid"]
+    evidence, digest = declared.get("evidence"), declared.get("evidence_sha256")
+    if (not isinstance(evidence, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*\.json", evidence)
+            or not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+        return {}, ["literal_ui_prefix_evidence_invalid"]
+    try:
+        path = within(Path(folder) / evidence, folder)
+        data = path.read_bytes()
+        if len(data) > 256 * 1024 or hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError("Review evidence changed or exceeded its bound")
+        proof = json.loads(data.decode("utf-8-sig"))
+        if (not isinstance(proof, dict) or proof.get("schema") != 1
+                or proof.get("package_id") != manifest.get("package_id")
+                or proof.get("review_type") != "literal_ui_prefix"
+                or not isinstance(proof.get("entries"), list)):
+            raise ValueError("Review does not identify this package and literal-prefix scope")
+        fields = {"key", "source_hash", "source_prefix", "translated_prefix"}
+        reviewed, normalized = {}, {}
+        for item in proof["entries"]:
+            if not isinstance(item, dict) or not isinstance(item.get("key"), str) or item["key"] in reviewed:
+                raise ValueError("Duplicate or malformed reviewed key")
+            reviewed[item["key"]] = item
+        for item in declared["entries"]:
+            if (not isinstance(item, dict) or set(item) != fields
+                    or not all(isinstance(item.get(field), str) for field in fields)
+                    or item["key"] in normalized):
+                raise ValueError("Duplicate or malformed declared key")
+            normalized[item["key"]] = item
+        if set(reviewed) != set(normalized):
+            raise ValueError("Reviewed and declared keys differ")
+        source_hashes = snapshot.get("strings", {})
+        source_texts = snapshot.get("texts", {})
+        source_signatures = snapshot.get("signatures", signatures(source_texts))
+        result = {}
+        for key, item in normalized.items():
+            review = reviewed[key]
+            if any(review.get(field) != item[field] for field in fields):
+                raise ValueError("Review and declared binding differ")
+            source_prefix, translated_prefix = item["source_prefix"], item["translated_prefix"]
+            # Exclude grammar-variable punctuation such as underscores and colons.
+            # The Russian prefix is plain bracketed text, never a token or tag.
+            if (not re.fullmatch(r"\[[A-Za-z][A-Za-z ]{0,78}\]", source_prefix)
+                    or TOKEN.fullmatch(source_prefix) is None
+                    or not re.fullmatch(r"\[[^\[\]\r\n<>{}\\%]+\]", translated_prefix)
+                    or not re.search(r"[\u0400-\u04ff]", translated_prefix)
+                    or TOKEN.findall(translated_prefix) or TAG.findall(translated_prefix)):
+                raise ValueError("Only plain English/Russian bracketed literal prefixes are supported")
+            source_text = review.get("source_text")
+            if (review.get("literal_ui_prefix_confirmed") is not True
+                    or not isinstance(review.get("reviewer"), str) or not review["reviewer"].strip()
+                    or not isinstance(review.get("review_reason"), str) or not review["review_reason"].strip()
+                    or not isinstance(source_text, str) or not source_text.startswith(source_prefix)
+                    or source_text.count(source_prefix) != 1 or key not in rows
+                    or not re.fullmatch(r"[0-9a-f]{64}", item["source_hash"])
+                    or hashlib.sha256(source_text.encode("utf-8")).hexdigest() != item["source_hash"]
+                    or source_hashes.get(key) != item["source_hash"]
+                    or key in source_texts and source_texts[key] != source_text):
+                raise ValueError("Review is not bound to the exact source and one leading literal")
+            expected = signatures({key: source_text})[key]
+            if source_signatures.get(key) != expected:
+                raise ValueError("Review must retain every original source token and tag")
+            if not rows[key].startswith(translated_prefix) or rows[key].count(translated_prefix) != 1:
+                raise ValueError("Translation must contain exactly one reviewed leading prefix")
+            result[key] = (source_prefix, translated_prefix)
+        return result, []
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        # Never let invalid review metadata disable the ordinary token checks.
+        return {}, ["literal_ui_prefix_evidence_missing_changed_or_unbound"]
+
+
+def rule_list_contract(rules):
+    """Extract public validation facts from private source rules without storing their prose."""
+    if not isinstance(rules, list) or not rules:
+        raise ValueError("Empty or malformed grammar list")
+    entries = []
+    for rule in rules:
+        head, arrow, body = rule.partition("->")
+        match = re.fullmatch(r"([A-Za-z_][A-Za-z0-9_]*)(?:\([^()]*\))?", head.strip())
+        if not arrow or not match or not balanced_tags(body):
+            raise ValueError("Malformed grammar production")
+        entries.append({"name": match[1], "signature": signatures({"rule": rule})["rule"]})
+    return {"signature": signatures({"list": rule_list_text(rules)})["list"], "rules": entries}
+
+
+def rule_contract_digest(contract):
+    canonical = json.dumps(contract, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def rule_contract_symbols(contract):
+    names, references, formats = set(), Counter(), Counter()
+    if set(contract) != {"rules", "signature"} or not contract["rules"]:
+        raise ValueError("Invalid rule-list contract")
+    for item in contract["rules"]:
+        name, signature = item["name"], item["signature"]
+        if set(item) != {"name", "signature"} or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", name):
+            raise ValueError("Invalid rule name")
+        names.add(name)
+        tokens = signature["tokens"]
+        references.update(token for token in tokens if RULE_REFERENCE.fullmatch(token))
+        other_tokens = tuple(token for token in tokens if not RULE_REFERENCE.fullmatch(token))
+        if other_tokens or signature["tags"]:
+            formats[(name, other_tokens, tuple(signature["tags"]))] += 1
+    return names, references, formats
+
+
+def reviewed_rule_lists(folder, manifest, snapshot, rows):
+    """Verify whole-list adaptations against their sources and full-entry game results."""
+    declared = manifest.get("rule_list_reviews")
+    if declared is None:
+        return set(), []
+    try:
+        name = declared["evidence"]
+        if (set(declared) != {"evidence", "evidence_sha256"}
+                or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*\.json", name)):
+            raise ValueError("Invalid grammar review path")
+        evidence = within(folder / name, folder).read_bytes()
+        if len(evidence) > MAX_BYTES or hashlib.sha256(evidence).hexdigest() != declared["evidence_sha256"]:
+            raise ValueError("Grammar review digest mismatch")
+        proof = json.loads(evidence)
+        qa = manifest["qa"]
+        if (proof["schema"] != 1 or proof["package_id"] != manifest["package_id"]
+                or qa.get("in_game") != "passed" or not qa.get("game_version")
+                or proof["game_version"] != qa["game_version"]
+                or proof["payload_sha256"] != payload_digest(folder / "payload")):
+            raise ValueError("Grammar review lacks matching in-game evidence")
+        groups = {key for key in rows if RULE_LIST.fullmatch(key)}
+        if not groups or set(proof["entries"]) != groups:
+            raise ValueError("Grammar review must identify every whole-list injection")
+        context = snapshot.get("rule_list_context", {})
+        source_hashes = snapshot["strings"]
+        source_signatures = snapshot.get("signatures", signatures(snapshot.get("texts", {})))
+        for key, entry in proof["entries"].items():
+            originals = entry["source_rules"]
+            names, required, original_formats = rule_contract_symbols(originals)
+            provenance = context[key]
+            if rule_contract_digest(originals) != provenance["source"]:
+                raise ValueError("Changed source rule contract")
+            source = {key: originals["signature"]}
+            indexed = {f"{key}.{i}": rule["signature"] for i, rule in enumerate(originals["rules"])}
+            old_indices = {k for k in source_hashes if k.startswith(key + ".") and k[len(key) + 1:].isdecimal()}
+            if old_indices:
+                if old_indices != indexed.keys():
+                    raise ValueError("Incomplete source rule indices")
+                source.update(indexed)
+            for source_key, signature in source.items():
+                if (source_hashes.get(source_key) != signature["source_hash"]
+                        or source_signatures.get(source_key) != signature):
+                    raise ValueError("Source rules differ from their snapshot")
+                if source_key in snapshot.get("texts", {}) and signatures({source_key: snapshot["texts"][source_key]})[source_key] != signature:
+                    raise ValueError("Source rules differ from their source text")
+            allowed = set(required)
+            included = entry["included_rules"]
+            if set(included) != set(provenance["included"]):
+                raise ValueError("Included rules differ from their source snapshot")
+            for included_key, versions in included.items():
+                if not RULE_LIST.fullmatch(included_key) or included_key == key or set(versions) != {"source", "localized"}:
+                    raise ValueError("Invalid included rule reference")
+                if {kind: rule_contract_digest(contract) for kind, contract in versions.items()} != provenance["included"][included_key]:
+                    raise ValueError("Included rule source digest mismatch")
+                for contract in versions.values():
+                    included_names, refs, _ = rule_contract_symbols(contract)
+                    names.update(included_names)
+                    allowed.update(refs)
+            translated = rule_list_contract(json.loads(rows[key]))
+            translated_names, translated_refs, translated_formats = rule_contract_symbols(translated)
+            allowed.update(f"[{symbol}]" for symbol in names | translated_names)
+            if (entry["translation_sha256"] != hashes({key: rows[key]})[key]
+                    or required - translated_refs or set(translated_refs) - allowed or original_formats != translated_formats):
+                raise ValueError("Changed grammar list or unaccounted grammar references")
+            runtime = entry["runtime"]
+            if (not re.fullmatch(r"(?:[A-Za-z_]\w*\.)+[A-Za-z_]\w*", runtime["entry_point"])
+                    or "GrammarResolver" in runtime["entry_point"] or not isinstance(runtime["results"], list)
+                    or not runtime["results"]):
+                raise ValueError("Missing complete runtime entry results")
+            for result in runtime["results"]:
+                if (result["root"] not in translated_names or f"[{result['root']}]" in translated_refs
+                        or not result["output"].strip() or "ERR:" in result["output"]
+                        or RULE_REFERENCE.search(result["output"])):
+                    raise ValueError("Unresolved grammar in runtime result")
+        return groups, []
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        return set(), ["rule_list_review_missing_changed_or_unbound"]
 
 
 def validate_payload(folder, manifest, release=False):
@@ -400,6 +623,7 @@ def validate_payload(folder, manifest, release=False):
     if not rows:
         errors.append("translation_empty")
     source = folder / "source.snapshot.json"
+    reviewed_groups = set()
     if source.is_file():
         snapshot = read_json(source)
         source_hashes = snapshot.get("strings", {})
@@ -410,14 +634,38 @@ def validate_payload(folder, manifest, release=False):
         # Public hash-only snapshots are deliberately insufficient to claim that check.
         texts = snapshot.get("texts", {})
         source_signatures = snapshot.get("signatures", signatures(texts))
+        literal_prefixes, prefix_errors = reviewed_literal_ui_prefixes(folder, manifest, snapshot, rows)
+        errors.extend(prefix_errors)
+        reviewed_groups, grammar_errors = reviewed_rule_lists(folder, manifest, snapshot, rows)
+        errors.extend(grammar_errors)
         for key in rows.keys() & texts.keys():
-            errors.extend(f"{kind}:{key}" for kind in compare_tokens(texts[key], rows[key]))
+            findings = compare_tokens(texts[key], rows[key])
+            if key in reviewed_groups:
+                # The bound grammar graph handles rule references only. All other
+                # placeholders are still compared to the verified signature below.
+                findings = [kind for kind in findings if kind != "placeholder_mismatch"]
+            if key in literal_prefixes:
+                source_prefix, translated_prefix = literal_prefixes[key]
+                if Counter(TOKEN.findall(texts[key][len(source_prefix):])) == Counter(TOKEN.findall(rows[key][len(translated_prefix):])):
+                    findings = [kind for kind in findings if kind != "placeholder_mismatch"]
+            errors.extend(f"{kind}:{key}" for kind in findings)
         for key, value in rows.items():
             signature = source_signatures.get(key)
             if key not in source_hashes or not signature or signature.get("source_hash") != source_hashes[key]:
                 (errors if release else warnings).append(f"source_signature_missing_or_unbound:{key}")
                 continue
-            if sorted(TOKEN.findall(value)) != signature.get("tokens"):
+            expected_tokens = signature.get("tokens")
+            token_value = value
+            if key in literal_prefixes:
+                source_prefix, translated_prefix = literal_prefixes[key]
+                expected_tokens = list(expected_tokens)
+                expected_tokens.remove(source_prefix)
+                token_value = value[len(translated_prefix):]
+            actual_tokens = sorted(TOKEN.findall(token_value))
+            if key in reviewed_groups:
+                actual_tokens = [token for token in actual_tokens if not RULE_REFERENCE.fullmatch(token)]
+                expected_tokens = [token for token in expected_tokens if not RULE_REFERENCE.fullmatch(token)]
+            if actual_tokens != expected_tokens:
                 errors.append(f"placeholder_mismatch:{key}")
             if sorted(TAG.findall(value)) != signature.get("tags"):
                 errors.append(f"format_tag_mismatch:{key}")
@@ -427,7 +675,13 @@ def validate_payload(folder, manifest, release=False):
                 errors.append(f"empty_translation:{key}")
     else:
         warnings.append("source_snapshot_missing")
+        if manifest.get("literal_ui_prefix_exceptions") is not None:
+            errors.append("literal_ui_prefix_source_snapshot_missing")
+        if manifest.get("rule_list_reviews") is not None:
+            errors.append("rule_list_source_snapshot_missing")
     if release:
+        if any(RULE_LIST.fullmatch(key) and key not in reviewed_groups for key in rows):
+            errors.append("rule_list_runtime_review_required")
         if not confirmed_rights(manifest, "translation"):
             errors.append("translation_rights_unconfirmed")
         required_notices = manifest.get("rights", {}).get("translation", {}).get("required_notice_files", {})
