@@ -1,0 +1,3 @@
+Adds 14 Russian strings for the hand brake, Burst, loading, rescue, crew, fishing and travel. You can keep your main Russian translation. Load after Harmony and Vehicle Framework on RimWorld 1.7.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404]Vehicle Framework[/url] by Smash Phil. Russian text by Antyhc with help from OpenAI Codex. MIT.

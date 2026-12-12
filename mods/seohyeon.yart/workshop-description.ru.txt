@@ -1,0 +1,7 @@
+[b]В актуальной версии YART все 30 строк уже переведены.[/b] Автор [url=https://github.com/csh1668/YetAnotherResearchTree/pull/6]включил их в оригинал[/url], так что отдельный русификатор можно отключить.
+
+Для старых версий YART здесь есть перевод настроек дерева исследований, цветовых схем и подсказок об условиях исследования.
+
+Если эти строки у вас ещё на английском, включите [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url] и [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3745434121]Yet Another Research Tree[/url] от SeoHyeon. В списке модов RimWorld 1.7 поставьте перевод ниже YART.
+
+Перевод — Antyhc с помощью OpenAI Codex. [url=https://github.com/csh1668/YetAnotherResearchTree/blob/6daf17cd978f412853fcca49999504652fb59d6d/LICENSE]Лицензия MIT[/url].

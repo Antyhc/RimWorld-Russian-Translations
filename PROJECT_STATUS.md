@@ -2,7 +2,7 @@
 
 Generated from `mods/*/manifest.json` by `python scripts/rwtranslations.py registry`.
 
-Last inventory generation (UTC): 2026-12-03T09:10:16+00:00
+Last inventory generation (UTC): 2026-12-12T09:03:54+00:00
 
 The registry tracks **168 mods**: 156 saved-store records and 10 additional draft/review metadata records; 2 records have unverified store scope. Saved stores can also contain unfinished drafts. Original and translation package IDs are separate namespaces. Discovery has no fixed mod limit.
 
@@ -53,11 +53,14 @@ Integration proposals:
 - [LWM's Deep Storage](https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/pull/1): open.
 - [Map Preview](https://github.com/m00nl1ght-dev/MapPreview/pull/23): accepted_manually.
 - [Pick Up And Haul](https://github.com/Mehni/PickUpAndHaul/pull/72): accepted.
+- [Giddy-Up 2 - Continued](https://github.com/MemeGoddess/GiddyUp2/pull/32): open.
+- [Replace Stuff - Continued](https://github.com/MemeGoddess/RimWorld-ReplaceStuff/pull/21): open.
+- [RunAndGun - Continued](https://github.com/MemeGoddess/RunAndGun/pull/5): open.
 - [Smart Medicine - Continued](https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24): closed_unmerged.
 - [Designator Shapes](https://github.com/merthsoft/designator-shapes/pull/15): accepted.
 - [Show Me Your Hands](https://github.com/emipa606/ShowMeYourHands/pull/12): accepted.
 - [Hospitality (Continued)](https://github.com/Zaljerem/Hospitality/pull/16): accepted.
-- [Vanilla Expanded Framework](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49): open (community translation repository; original-native acceptance not claimed).
+- [Vanilla Expanded Framework](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/49): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Expanded Framework, earlier contribution](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation.
 - [ReGrowth 2](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/46): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Yet Another Research Tree (YART)](https://github.com/csh1668/YetAnotherResearchTree/pull/6): accepted.
@@ -65,10 +68,10 @@ Integration proposals:
 - [HugsLib](https://github.com/UnlimitedHugs/RimworldHugsLib/pull/119): open.
 - [No Burn Metal](https://github.com/Nonunon/NoBurnMetal/pull/1): accepted.
 - [Vanilla Gravship Expanded - Chapter 1, earlier contribution](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): excluded_from_final_diff.
-- [Vanilla Apparel Expanded — Accessories](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51): open (community translation repository; original-native acceptance not claimed).
+- [Vanilla Apparel Expanded — Accessories](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/51): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Events Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Landmarks Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
-- [Vanilla Furniture Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48): open (community translation repository; original-native acceptance not claimed).
+- [Vanilla Furniture Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/48): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Ideology Expanded - Memes and Structures](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Vanilla Psycasts Expanded](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47): accepted_into_community_translation (community translation repository; original-native acceptance not claimed).
 - [Customize Weapon](https://github.com/realloon/CustomizeWeapon/pull/10): open.
@@ -96,8 +99,8 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 | github_published | 19 |
 | workshop_submitted | 21 |
 | workshop_published | 18 |
-| pull_requests | 29 |
-| integration_records | 31 |
+| pull_requests | 32 |
+| integration_records | 34 |
 | accepted | 10 |
 | awaiting_rights | 81 |
 | needs_update | 13 |
@@ -106,7 +109,7 @@ The 13 source-drift packages were refreshed. Targeted repairs added 20 strings, 
 | static_inventory_flagged | 20 |
 | static_findings | 49 |
 | repository_monitors | 34 |
-| pull_request_monitors | 28 |
+| pull_request_monitors | 31 |
 | icon_permission_requests | 2 |
 | workshop_public_pages_verified | 18 |
 | workshop_content_check_pending | 0 |

@@ -1,153 +1,62 @@
-# RimWorld — Russian Mod Translations
+# Russian translations for RimWorld 1.7 mods
 
-[Русский](README.md) · [Registry](registry.json) · [Status](PROJECT_STATUS.md) · [Contributing](CONTRIBUTING.md)
+[Русский](README.md) · [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Translation status](PROJECT_STATUS.md)
 
-Russian localization maintenance for RimWorld mods: missing text, upstream
-contributions and standalone packs with confirmed distribution rights.
-A registry record alone is not an installable release.
-
-## December 3, 2026
-
-Eighteen of our Russian translations are available on Steam Workshop. Our new Slower Pawn Tick Rate release translates 16 settings. Vanilla Expanded Framework translates six interface texts and seven source combat-log rules. Its Russian dictionary uses 16 rules to handle combinations of injured and missing body parts. The updated Workshop download produced 1,344 verified complete messages across RimWorld builds 1.7.5026 and 1.7.5028. The public collection lists all 18 available releases. [Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052) · [Vanilla Expanded Framework](mods/oskarpotocki.vanillafactionsexpanded.core) · [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321) · [Workshop page checks](community/workshop-readback-2026-12-03.json)
-
-Thirteen of 29 GitHub proposals are open. The new PR corrects the mounting location in the mini-turret description for Vanilla Apparel Expanded — Accessories. Original mod repositories merged ten translation PRs, and Map Preview incorporated its translation manually. The community translation project merged two PRs. Loading Progress accepted a README link. Two PRs closed without a merge. Nineteen mod and translation maintainers received offers on Steam on December 2. Fresh Workshop downloads confirm the edits to Humanoid Alien Races and Tucked Furniture. The Hot Spring and MuGirl translators acknowledged the suggestions for future review. Arky granted permission to publish and maintain a standalone Russian translation of Slower Pawn Tick Rate. Two Misc. Training entries and 24 Vanilla Cooking Expanded values were offered in GitHub discussions. Four technical suggestions were sent on Steam on December 3. One covers ten descriptions across four Vanilla Furniture Expanded mods, two went to separate Gravship Chapter 2 translators, and one covers the All Production Gives XP menu for a possible 1.7 update. A separate reply gave Arky the published translation link. [Proposal outcomes](community/integration-readback-2026-12-03.json) · [Maintainer outreach](community/outreach.json)
-
-The downloaded Vehicle Framework package passed checks for all 14 strings. The Bulk Load For Transporters release in this repository has 54 strings checked against the current Steam mod. [Vehicle Framework](mods/smashphil.vehicleframework) · [Bulk Load For Transporters](mods/ilarion.bulkloadfortransporters)
-
-<!-- verified-release-summary -->
-On 6 November 2026, **3 new packs** were submitted successfully, listed below. Steam confirmed public visibility and required dependencies; exact downloaded Workshop copies passed isolated game checks. Anonymous access to the new web pages remains unverified because Steam returned HTTP 429. [Current Steam evidence](community/release-status-2026-11-06.json).
-
-The standalone No Burn Metal and Designator Shapes translations were deleted because their originals now contain all corresponding Russian entries. Use the original mods. The old Cooking item is unavailable for an unknown reason; no replacement item was created.
-
-Registry entries include releases, independently authored drafts and work awaiting review. Loading Progress accepted the translation link into its README; it did not integrate the language files. [All contacts](community/outreach.json) · [New PRs and requests](community/outreach-2026-11-06.json) · [All-mod review](community/all-mods-outreach-ledger-2026-11-07.json).
-
-<!-- november7-update -->
-An isolated HAR game check found198of199 prepared fields already translated by the current provider; one scenario caption remains English. No duplicate package was published. [Runtime evidence](mods/erdelf.humanoidalienraces/existing-translation-game-evidence.json).
-
-On 7 November, [WVC Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549) was updated to the two remaining fields; the other21 are now native. The downloaded revision passed an actual23-value game check. [Map Preview included71 entries upstream](community/native-acceptance-2026-11-07.json), and the redundant local copy was archived. Existing translations already cover Sanguophage and51 suspected weapon gaps. [New contributions](community/author-actions-2026-11-07.json) · [Current Steam evidence](community/workshop-state-2026-11-07.json).
-
-The empty Better Traders Guild wrapper was archived, and the stale Prioritize Research ID was replaced with the current ID of the same Workshop item. Main list:360 entries; other settings and logs preserved. [Compatibility audit](community/compatibility-current-2026-11-07.json).
-
-| Mod | Package entries | Steam Workshop |
-|---|---:|---|
-| [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3830000511) | 3 | Public |
-| [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3830035919) | 399 | Public |
-| [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3828883103) | 108 | Public |
-| [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=3830050048) | 12 | Public |
-| [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790822) | 7 | Public |
-| [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) | — | Included upstream; standalone pack deleted |
-| [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3830014953) | 2 | Public |
-| [Reel's Turret Pipeline](https://steamcommunity.com/sharedfiles/filedetails/?id=3830009448) | 21 | Public |
-| [Yet Another Research Tree (YART)](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790757) | 30 | Public |
-| [No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111) | — | Included upstream; standalone pack deleted |
-| [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830022947) | 1 | Public |
-| [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830032379) | 2 | Public |
-| [WVC - Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549) | 2 | Public |
-| [Vanilla Cooking Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830078437) | 24 | Previously published, currently unavailable on Steam. [Translation files](mods/vanillaexpanded.vcooke/payload/) |
-| [Clean Command Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420) | 3 | Submission and installation verified; web access pending |
-| [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3834796180) | 23 | Submission and installation verified; web access pending |
-| [Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3834810607) | 83 | Submission and installation verified; web access pending |
-
-Nine new releases on 30 October: Blood Animations, Turret Pipeline, WVC Work Modes,
-REEL Storage, Achievements, Traits, Loading Progress, Empire and Cooking. All 487 unique values passed actual isolated English
-control/Russian candidate checks on **1.7.4990 rev 1069**. Subscribed byte-exact
-Workshop copies were then actually loaded. The preserved real English control
-was reused only after identical source/context/game/probe verification. Full
-localization-error multisets were unchanged within each pair. Updated Achievements
-passed new checks with Odyssey enabled and disabled, including its actual Workshop
-copy: the title is not injected without DLC, and complete Player.log ERROR/FATAL
-record multisets remain unchanged. An empty language container fixed the
-"mod did not load any content" error without adding a dummy translation key.
-Loading Progress also passed a fresh control/candidate pair for its actual
-early translation cache containing 399 entries; the Workshop run showed Russian transient progress text,
-startup time, tooltip and report empty-state. No saves, colony playthrough or
-extended gameplay were tested.
-
-Cooking passed four fresh local control/candidate pairs:
-neither integration, Alpha Animals alone, Genetics alone and both together.
-They loaded 0/6/18/24 translations respectively; inactive targets were not injected.
-All 24 unique strings, localization-error multisets and complete ERROR/FATAL
-records were verified with no new errors. Its byte-exact Workshop copy then
-passed four fresh boots in those same contexts. The preserved actual English
-controls were reused after verifying identical inputs.
-[Local evidence](mods/vanillaexpanded.vcooke/game-test-evidence.json) ·
-[Workshop evidence](mods/vanillaexpanded.vcooke/workshop-game-test-evidence.json).
-
-These are scoped supplements. Blood Animations adds two captions and a Russian
-settings heading; its existing Russian pack is recommended for other text.
-Turret Pipeline contains 21 core entries, excluding four optional Factory entries.
-WVC requires Biotech and preserves existing Russian. Storage adds two fridge
-fields; mandatory Adaptive Storage Framework still declares versions only through
-1.6, so translation startup does not certify all dependency mechanics.
-Achievements localizes one descriptive Odyssey title, preserving game names and
-acronyms. Traits additionally requires OliveWizard's main Russian pack 2337425872
-and adds two internal effect-stage captions; newly visible ordinary UI text is
-not promised. Third-party Russian is not copied into these supplements.
-Empire adds 12 strings and requires Royalty and the main Russian pack
-[2942002763](https://steamcommunity.com/sharedfiles/filedetails/?id=2942002763).
-Cooking adds 24 captions and descriptions across 12 cheese-making processes and
-requires the main Russian pack [2914375951](https://steamcommunity.com/sharedfiles/filedetails/?id=2914375951).
-Alpha Animals and Vanilla Genetics Expanded are optional for Cooking: each
-translation branch loads only when its corresponding mod is enabled.
-Both main Empire and Cooking Russian packs declare versions only through 1.6;
-their metadata was preserved. These 1.7 supplement tests verify the selected
-strings with the base translation loaded, not the entire base translation or
-all gameplay mechanics.
-Loading Progress is
-a complete provider with 399 independently authored values because its loader does not merge partial packs.
-Disable old ilyvion.loadingprogress.ru 3585898788 if installed; the new pack does
-not disable other mods automatically.
-
-No Burn Metal Russian was accepted into the original; all 19 entries are already
-present in its current Workshop distribution. The standalone item was deleted on 6 November after rechecking the original. ReGrowth was accepted into [community translation PR46](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/46)
-and the accepted variant is in its Workshop copy. On 2 November merthsoft merged the Designator Shapes translation and released the update on Steam. All 208 entries match the Russian text in the current original. New installations only need the original mod. [Merged PR](https://github.com/merthsoft/designator-shapes/pull/15) · [Original on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370)
-YART remains open with no change requests from the author. [YART #6](https://github.com/csh1668/YetAnotherResearchTree/pull/6)
-Sixteen strings for VEF, Gravship Chapter 1, Events and Landmarks were offered to existing community translations in
-[PR47](https://github.com/OneCodeUnit/VanillaRussianExpanded/pull/47); this
-contribution has static QA, with no new game-test claim.
-[Adaptive Storage Framework PR41](https://github.com/bbradson/Adaptive-Storage-Framework/pull/41)
-offers 41 Russian values and retains the `Vanilla` name: 42 IDs in two XML files.
-The PR is open, with static semantic/token QA only; no new game test or 1.7
-compatibility certification is claimed.
-
-The Steam collection is publicly accessible and lists 18 releases as of December 3. [Steam collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3830036321)
+The collection has 18 Russian language packs. Pick the ones that match your mod list. Some translate a whole mod. Others fill in a few missing lines in an existing translation.
 
 ## Installation
 
-Subscribe to the original and the chosen language pack, enable both, load the
-translation after the original, and select Russian. Follow each item's actual
-mod/DLC requirements. Traits, Empire and Cooking also require their specified main
-Russian packs; Empire requires Royalty and WVC requires Biotech. Alpha Animals
-and Genetics remain optional for Cooking. Enable one copy per packageId.
-For manual installation, copy only `mods/<packageId>/payload/` into a separate
-`RimWorld/Mods/` folder. A record without `payload/` is not installable.
+1. Use the Original link in the table to subscribe to the mod and its dependencies.
+2. Select the language pack by name and subscribe to it. If the table lists a required main translation, subscribe to that too.
+3. In RimWorld’s mod list, put the original above its translation. For Empire and Traits, put our supplement below the main Russian pack. Select Russian in the game settings.
 
-## Rights and maintenance
+**Vanilla Expanded Framework (VEF)** uses a different order when you have both Russian packs. Use this order from top to bottom.
 
-[Oskar Potocki permitted independent text translations for 23 named Vanilla Expanded mods](community/vanilla-expanded-text-permission-2026-10-30.json),
-including disclosed AI assistance. No Vanilla Expanded endorsement or association
-is claimed. Original artwork and third-party translations are outside this grant.
-Our covers are original typographic designs with RUSSIAN lettering.
-On 6 November, the full author permission was also matched to 27 additional mods from the same verified publisher. [Exact scope and exclusions](community/vanilla-expanded-text-permission-extension-2026-11-06.json).
-[AOBA permission request](https://github.com/AobaKuma/MechsuitFramework/issues/34)
-remains unanswered; unconfirmed-rights material is held. Credits, changes and
-licenses are recorded per pack; CC BY-NC-SA adaptations retain those terms.
+1. [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+2. [Our supplement](https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645)
+3. [OliveWizard’s main Russian pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2507140407)
 
-The registry dynamically discovers `mods/*/manifest.json`: 166 records from 156 saved
-translation stores and 10 additional batch/draft records, with no fixed size limit.
-Monitoring covers 166 original Workshop IDs, 34 GitHub repositories and recorded PRs.
-Source changes enter review; monitoring is not an autonomous translator/publisher.
-Collection membership updates through the official Steam API are implemented and verified;
-website publication is a separate check. [Maintenance](docs/MAINTENANCE.md).
+This lets RimWorld use the supplement’s combat log rules for animal collisions. If the main pack loads first, the log can leave the English word `and` in a Russian sentence or omit some injuries.
 
-Private 28 October results are historical:3474 values in 42 packs plus 473 new values,
-3947/3947 actual readbacks. All 616 drafts were processed:291 retained,315 revised,
-10 held. This does not make every text release-ready. Following NoBurn/ReGrowth
-updates, the old combined-profile guard correctly refuses launch pending retest;
-its hashes were not weakened. All 9 old version-compatibility warnings remain.
-[Private-batch counts](reports/reviewed-batches-2026-10-28.json).
+## Language packs on Steam
 
-AI-assisted authoring and semantic review are disclosed; independent human
-proofreading is not claimed. Technical checks, actual field readback and colony
-playtesting are distinct. The user's main configuration was backed up and stayed
-unchanged throughout isolated testing.
+| Russian pack | Mod | Coverage and requirements |
+|---|---|---|
+| [Blood Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=3830000511) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321) | Two effect settings and the window title. The [main pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3278851736) covers the other settings. |
+| [Bulk Load For Transporters](https://steamcommunity.com/sharedfiles/filedetails/?id=3835889134) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908) | Batch loading messages. The mod needs Pick Up And Haul or a compatible fork. |
+| [Clean Command Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=3834788420) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3688400757) | Group ability button and two prompts. |
+| [Customize Weapon](https://steamcommunity.com/sharedfiles/filedetails/?id=3834796180) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3550585103) | Ability, job and module text. |
+| [Hospital](https://steamcommunity.com/sharedfiles/filedetails/?id=3834810607) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=2992224079) | Patient list, events and settings. Recent versions already include the translation. |
+| [Loading Progress](https://steamcommunity.com/sharedfiles/filedetails/?id=3830035919) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557) | Loading screen and startup reports. Disable the old `ilyvion.loadingprogress.ru` translation ([3585898788](https://steamcommunity.com/sharedfiles/filedetails/?id=3585898788)). |
+| [Mechanoid Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3828883103) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3365118555) | Mechanoid upgrades, filters and messages. Requires Biotech. |
+| [Performance - Slower Pawn Tick Rate](https://steamcommunity.com/sharedfiles/filedetails/?id=3849999052) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050) | All 16 settings labels for Arky’s mod. |
+| [Reel's Expanded Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=3830014953) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097) | Fridge name and description. Requires Adaptive Storage Framework and Vanilla Furniture Expanded — Props and Decor. |
+| [Reel's Turret Pipeline](https://steamcommunity.com/sharedfiles/filedetails/?id=3830009448) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3424132769) | Core mod text, excluding Factory integration. |
+| [Smart Medicine - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790822) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3526251680) | Patient stabilization and Health tab settings. |
+| [Vanilla Achievements Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830022947) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=2288125657) | One achievement title, «Закладывая основу». Only active with Odyssey. |
+| [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3849690645) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013) | Combat log and six interface strings. See the load order above. |
+| [Vanilla Factions Expanded - Empire](https://steamcommunity.com/sharedfiles/filedetails/?id=3830050048) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=2938820380) | Parades and noble arrivals. Requires Royalty and [Mewn Goddess’s translation](https://steamcommunity.com/sharedfiles/filedetails/?id=2942002763). |
+| [Vanilla Traits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3830032379) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=2296404655) | Two work slowdown stage labels. Requires [OliveWizard’s translation](https://steamcommunity.com/sharedfiles/filedetails/?id=2337425872). |
+| [Vehicle Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3849592957) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404) | Braking, loading, rescue and road travel. |
+| [WVC - Work Modes](https://steamcommunity.com/sharedfiles/filedetails/?id=3830010549) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=2888380373) | Mechanoid work tab and tooltip. Requires Biotech. Recent versions include the translation. |
+| [Yet Another Research Tree (YART)](https://steamcommunity.com/sharedfiles/filedetails/?id=3828790757) | [Original](https://steamcommunity.com/sharedfiles/filedetails/?id=3745434121) | Research tree settings and prerequisites. Recent versions include the translation. |
+
+[No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111) and [Designator Shapes](https://steamcommunity.com/sharedfiles/filedetails/?id=1235181370) already include the Russian text. You only need the original mods.
+
+### Manual installation
+
+[PR #2](https://github.com/Antyhc/RimWorld-Russian-Translations/pull/2) includes the four releases for Slower Pawn Tick Rate, VEF, Vehicle Framework and Bulk Load along with the updated registry. All four are available on Steam.
+
+Find the mod in the [registry](registry.json). Copy the contents of `mods/<packageId>/payload/` into a separate folder such as `RimWorld/Mods/MyTranslation/`. You should see `About/About.xml` directly inside that folder. Enable only one copy of each translation, either local or from Steam. The registry also tracks drafts. Entries without a `payload/` folder have no files to install.
+
+The [Vanilla Cooking Expanded supplement](mods/vanillaexpanded.vcooke/payload/) is available here for manual installation. Load it after the [original](https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519) and the [main Russian pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2914375951). It translates three cheese recipes with Alpha Animals enabled and nine more with Vanilla Genetics Expanded.
+
+## Found a translation issue?
+
+[Open an issue](https://github.com/Antyhc/RimWorld-Russian-Translations/issues) with the mod name, your game version and where you saw the text. A screenshot and the order of your translation mods are especially helpful.
+
+We offer fixes to the original mod authors or existing translation maintainers first. [Proposals and replies](community/outreach.json) · [Contributing](CONTRIBUTING.md) · [Testing](docs/QA.md) · [Maintenance](docs/MAINTENANCE.md) · [Publishing](docs/PUBLISHING.md)
+
+Antyhc prepared the translations with help from OpenAI Codex. [Project status](PROJECT_STATUS.md) links to the available in-game checks.
+
+The [MIT license](LICENSE) covers project tools and documentation. See each pack’s `manifest.json` and `payload/About/` for credits and license terms. [Oskar Potocki’s permission](community/vanilla-expanded-text-permission-2026-10-30.json) for [Vanilla Expanded mods](community/vanilla-expanded-text-permission-extension-2026-11-06.json) covers independently written translations of the text. It excludes third-party translations and artwork. This project is independent of the Vanilla Expanded team.

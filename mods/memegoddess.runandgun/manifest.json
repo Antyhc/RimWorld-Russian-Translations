@@ -35,19 +35,34 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
+    "status": "open",
+    "pr_url": "https://github.com/MemeGoddess/RunAndGun/pull/5",
     "contact_url": null,
     "proposal_review": {
-      "date": "2026-12-02",
+      "date": "2026-12-12",
       "base_sha": "956b6e1d358b56b716d2b32ff76d0c37ede1e943",
       "entries": 4,
       "source": "https://github.com/MemeGoddess/RunAndGun/tree/956b6e1d358b56b716d2b32ff76d0c37ede1e943",
-      "static_checks": "English, native Russian, format arguments and current usage checked; revised Russian text ready for contributor proofreading.",
+      "static_checks": "Checked English and Russian wording and formatting. The contributor read the main entries before submission.",
       "ai_assisted": true,
-      "contributor_proofread": false,
+      "contributor_proofread": true,
       "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193"
-    }
+    },
+    "target_kind": "original_mod",
+    "base_branch": "master",
+    "base_sha": "956b6e1d358b56b716d2b32ff76d0c37ede1e943",
+    "head_sha": "834dc286b16cfab51ec5f95bbdcfc261e6b5c787",
+    "entries_submitted": 4,
+    "ai_disclosed": true,
+    "checked_at": "2026-12-12",
+    "latest_status_evidence": "community/integration-readback-2026-12-12.json",
+    "original_native_accepted": false,
+    "scope": "Translate the Combat Extended setup dialog into Russian",
+    "fresh_game_test_claimed": true,
+    "fresh_game_test_scope": "RimWorld 1.7.5036 rev31 loaded all 4 Russian values as expected. This check covered the dictionaries.",
+    "target_repository_url": "https://github.com/MemeGoddess/RunAndGun",
+    "native_xml_submitted": true,
+    "submitted_at": "2026-12-12T08:53:55Z"
   },
   "original": {
     "author": "MemeGoddess",

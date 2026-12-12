@@ -1,0 +1,3 @@
+Translates all 16 settings strings in Slower Pawn Tick Rate into Russian. Released separately at Arky’s request. On RimWorld 1.7, load after Harmony and the original mod.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050]Performance - Slower Pawn Tick Rate[/url] by Arky (Arkymn). Russian text by Antyhc with help from OpenAI Codex.

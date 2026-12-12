@@ -36,12 +36,36 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
+    "status": "open",
+    "pr_url": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff/pull/21",
     "contact_url": null,
     "prepared_entries": 7,
     "checked_base_sha": "7b64a3434c0c9905402efb9c594212f73c81528e",
-    "candidate_scope": "Four new Russian values and three revisions. Waiting for personal proofreading before submission."
+    "candidate_scope": "Four new Russian values and three revisions.",
+    "target_kind": "original_mod",
+    "base_branch": "master",
+    "base_sha": "7b64a3434c0c9905402efb9c594212f73c81528e",
+    "head_sha": "54510692ac058ce5fb92ee9453c6ab368d52b40c",
+    "entries_submitted": 7,
+    "ai_disclosed": true,
+    "checked_at": "2026-12-12",
+    "latest_status_evidence": "community/integration-readback-2026-12-12.json",
+    "original_native_accepted": false,
+    "scope": "Update Russian text for bridges, vents and replacement settings",
+    "fresh_game_test_claimed": true,
+    "fresh_game_test_scope": "RimWorld 1.7.5036 rev31 loaded all 7 Russian values as expected. This check covered the dictionaries.",
+    "target_repository_url": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff",
+    "native_xml_submitted": true,
+    "submitted_at": "2026-12-12T08:54:04Z",
+    "proposal_review": {
+      "date": "2026-12-12",
+      "base_sha": "7b64a3434c0c9905402efb9c594212f73c81528e",
+      "entries": 7,
+      "source": "https://github.com/MemeGoddess/RimWorld-ReplaceStuff/tree/7b64a3434c0c9905402efb9c594212f73c81528e",
+      "ai_assisted": true,
+      "contributor_proofread": true,
+      "static_checks": "Checked English and Russian wording and formatting. The contributor read the main entries before submission."
+    }
   },
   "original": {
     "author": "Uuugggg",

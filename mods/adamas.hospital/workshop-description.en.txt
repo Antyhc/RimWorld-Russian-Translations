@@ -1,5 +1,3 @@
-Independent Russian localization for Hospital by Adamas, targeting RimWorld 1.7: 83 interface, event and setting entries, including current gaps in the checked alternatives. Requires the original Hospital and Harmony; load after the original. Enable only one Hospital Russian translation. AI-assisted authoring and review with OpenAI Codex; no independent human proofreading is claimed.
+Hospital now includes all 83 Russian strings. You can disable this pack if your version already has them. For older releases on RimWorld 1.7, load after Harmony and Hospital and use only one Russian pack.
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=2992224079
-
-Separate original/translation startups on RimWorld 1.7.5000 rev1275 verified all 83 physical values, including the current original patient landing spot label. Localization errors and logs matched the control run, with no additional errors. Hospital dialog layout, colony gameplay and independent human proofreading were not tested.
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2992224079]Hospital[/url] by Adamas. Russian text by Antyhc with help from OpenAI Codex. GPL-3.0.

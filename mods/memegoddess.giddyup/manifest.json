@@ -35,19 +35,37 @@
     "workshop_status": "not_published"
   },
   "integration": {
-    "status": "not_sent",
-    "pr_url": null,
+    "status": "open",
+    "pr_url": "https://github.com/MemeGoddess/GiddyUp2/pull/32",
     "contact_url": null,
     "proposal_review": {
-      "date": "2026-12-02",
+      "date": "2026-12-12",
       "base_sha": "ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
       "entries": 80,
       "source": "https://github.com/MemeGoddess/GiddyUp2/tree/ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
-      "static_checks": "English, native Russian, format arguments and current usage checked; revised Russian text ready for contributor proofreading.",
+      "static_checks": "Checked English and Russian wording and formatting. The contributor read the main entries before submission.",
       "ai_assisted": true,
-      "contributor_proofread": false,
-      "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193"
-    }
+      "contributor_proofread": true,
+      "maintainer_feedback": "https://github.com/MemeGoddess/RimWorld-SmartMedicine/pull/24#issuecomment-7080539193",
+      "companion_entries": 5,
+      "companion_human_review_claimed": false,
+      "companion_scope": "Codex checked four related messages and a missing key in both languages."
+    },
+    "target_kind": "original_mod",
+    "base_branch": "master",
+    "base_sha": "ccbe93ea4cf623ae88027a5146e32d2a376b2a25",
+    "head_sha": "db08ba4ebca8d183d1f5bba6f4a6d505de00fb9a",
+    "entries_submitted": 85,
+    "ai_disclosed": true,
+    "checked_at": "2026-12-12",
+    "latest_status_evidence": "community/integration-readback-2026-12-12.json",
+    "original_native_accepted": false,
+    "scope": "Add Russian text for riding settings, commands and job reports",
+    "fresh_game_test_claimed": true,
+    "fresh_game_test_scope": "RimWorld 1.7.5036 rev31 loaded all 85 Russian values as expected. This check covered the dictionaries.",
+    "target_repository_url": "https://github.com/MemeGoddess/GiddyUp2",
+    "native_xml_submitted": true,
+    "submitted_at": "2026-12-12T08:53:59Z"
   },
   "original": {
     "author": "Roolo, Owlchemist, dav9670, Meme Goddess",
